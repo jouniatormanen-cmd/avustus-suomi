@@ -1,0 +1,103 @@
+{
+  "maakunta": "Keski-Suomi",
+  "tarkistuspaiva": "2026-11-29",
+  "aineiston_tyyppi": "jatkoerä; täydentää aiempia Keski-Suomen tiedostoja, ei korvaa niitä",
+  "kunnat": [
+    {
+      "kunta": "Jämsä",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "kuusi kategoriaa seulottu; vain asumisneuvonta hyväksytty tässä erässä; ruokakassijako vahvistamaton"
+    },
+    {
+      "kunta": "Kuhmoinen",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "ensimmäinen seulonta; ei uusia hyväksyttyjä jatkuvia avustuspalveluja"
+    },
+    {
+      "kunta": "Kyyjärvi",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "ensimmäinen seulonta; ei uusia hyväksyttyjä jatkuvia avustuspalveluja"
+    }
+  ],
+  "hyvaksytyt": [
+    {
+      "id": "ks-jamsa-asumisneuvonta",
+      "nimi": "Jämsän kaupungin asumisneuvonta",
+      "jarjestaja": "Jämsän kaupunki",
+      "paikka": "Jämsä; henkilökohtainen käynti työpisteellä tai asiakkaan kotona, myös puhelimitse ja sähköpostitse",
+      "aika": "Ajanvaraus ja soittoaika ma–ke klo 9–11 ja 13–15; to–pe suljettu",
+      "maksuttomuus_ja_ehdot": "Kaupungin asumisneuvonta; lähdesivu kuvaa palvelun neuvontana eikä ilmoita asiakasmaksua. Hyväksytty maksuttomana kaupungin neuvontapalveluna; kohderyhmiä ovat mm. vuokralaiset, asunnottomat, pienituloiset, nuoret perheet, ikääntyvät ja vuokranantajat.",
+      "yhteystiedot": "Milja Laakso, asumisneuvoja, 050 463 1033, milja.laakso@jamsa.fi",
+      "lahde": "https://jamsa.fi/asuminen-ja-ymparisto/asuminen/asumisenpalvelut/asumisneuvonta/",
+      "tarkistettu": "2026-11-29",
+      "status": "hyväksytty",
+      "kategoria": "Asuminen"
+    }
+  ],
+  "vahvistamattomat": [
+    {
+      "kohde": "Jämsä / Rauhan Majakka ry:n ruokakassijako",
+      "syy": "Jämsän Jokilaakson vapaaseurakunnan oma sivu ilmoittaa ruokakassit tiistaisin ja perjantaisin klo 12, Piispasentie 6. Maksuttomuutta, ehtoja ja suoraa yhteystietoa ei vahvistettu.",
+      "lahde": "https://jamsa.svk.fi/tyomuodot/"
+    },
+    {
+      "kohde": "Jämsä / vapaaehtoinen kauppa- ja asiointiapu",
+      "syy": "Kaupungin sivu nimeää toimijoita, mutta maksuttomuus ja säännöllinen saatavuus eivät vahvistu.",
+      "lahde": "https://jamsa.fi/ajankohtaista/tiedotteet/vapaaehtoiset-avustavat-asioinnissa/"
+    },
+    {
+      "kohde": "Jämsä / vaate- ja tavara-apu",
+      "syy": "Ei saatu vahvistettua jatkuvaa maksutonta palvelua järjestäjien ensisijaisista lähteistä."
+    }
+  ],
+  "poissuljetut": [
+    {
+      "kohde": "Jämsän seurakunnan kertaluontoinen diakonia-avustus",
+      "syy": "Järjestäjä ilmoittaa avustuksen kertaluontoiseksi; edellyttää ensin Kelan ja/tai hyvinvointialueen toimeentulotuen hakemista.",
+      "lahde": "https://www.jamsanseurakunta.fi/apua-ja-tukea/diakonia/apua-talouden-ja-arjen-hallintaan"
+    },
+    {
+      "kohde": "Kustaankodon keskiviikkoinen keittolounas",
+      "syy": "Säännöllinen aika ilmoitetaan, mutta maksuttomuutta ei vahvisteta järjestäjän sivulla; ei hyväksytty.",
+      "lahde": "https://www.jamsanseurakunta.fi/tapahtumat/2026-11-25/kustaankodon-avoimet-ovet2"
+    },
+    {
+      "kohde": "Kuhmoisten Lähitori 7.10.2026 ilmainen keittolounas",
+      "syy": "Vanhusviikon yksittäinen tapahtuma, ei jatkuva palvelu.",
+      "lahde": "https://www.kuhmoinen.fi/tapahtumat/J%C3%A4rjest%C3%B6jen%20tapahtumat/455%20-%20L%C3%A4hitori%20ja%20SPR-Sylvintupa"
+    },
+    {
+      "kohde": "SPR Kyyjärven Hyvä Joulumieli -lahjakortit",
+      "syy": "Joulun kausiluonteinen avustus, rajattu pois.",
+      "lahde": "https://osastot.punainenristi.fi/osastot/kyyjarven-osasto/toiminta/ruoka-apu"
+    },
+    {
+      "kohde": "Kyyjärven kunnan järjestöavustukset",
+      "syy": "Avustukset kohdistuvat yhdistyksille ja toimijoille, eivät suoraan asukkaille tarjottavaan avustuspalveluun.",
+      "lahde": "https://www.kyyjarvi.fi/artikkeli/sivistys-ja-hyvinvointilautakunnan-toiminta-avustukset-vuodelta-2026"
+    }
+  ],
+  "jatkokohta": "Keski-Suomi / Kuhmoinen / Ruoka-apu; tämän jälkeen Kuhmoisen muut viisi kategoriaa, sitten Kyyjärvi kuusi kategoriaa, sen jälkeen Laukaa. Jämsä kuuluu aakkosjärjestyksessä Hankasalmen jälkeen ja ennen Jyväskylää; aiempi kuntajonon järjestyskorjaus on kirjattu.",
+  "rajaus": "Tarkistettu 2026-11-29. Vain järjestäjän ensisijaisella lähteellä ja maksuttomuuden riittävällä näytöllä hyväksytty palvelu. Avoimia kohteita ei merkitä hyväksytyiksi. Päärekistereitä eikä julkisen sivuston ulkoasua muuteta."
+}
