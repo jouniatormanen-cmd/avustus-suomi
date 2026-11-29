@@ -13,7 +13,7 @@
         "Raha",
         "Asuminen"
       ],
-      "tila": "kuusi kategoriaa seulottu; vain asumisneuvonta hyväksytty tässä erässä; ruokakassijako vahvistamaton"
+      "tila": "kuusi kategoriaa seulottu; maksuttomuudeltaan vahvistettuja uusia palveluja ei hyväksytty tässä erässä"
     },
     {
       "kunta": "Kuhmoinen",
@@ -40,22 +40,13 @@
       "tila": "ensimmäinen seulonta; ei uusia hyväksyttyjä jatkuvia avustuspalveluja"
     }
   ],
-  "hyvaksytyt": [
-    {
-      "id": "ks-jamsa-asumisneuvonta",
-      "nimi": "Jämsän kaupungin asumisneuvonta",
-      "jarjestaja": "Jämsän kaupunki",
-      "paikka": "Jämsä; henkilökohtainen käynti työpisteellä tai asiakkaan kotona, myös puhelimitse ja sähköpostitse",
-      "aika": "Ajanvaraus ja soittoaika ma–ke klo 9–11 ja 13–15; to–pe suljettu",
-      "maksuttomuus_ja_ehdot": "Kaupungin asumisneuvonta; lähdesivu kuvaa palvelun neuvontana eikä ilmoita asiakasmaksua. Hyväksytty maksuttomana kaupungin neuvontapalveluna; kohderyhmiä ovat mm. vuokralaiset, asunnottomat, pienituloiset, nuoret perheet, ikääntyvät ja vuokranantajat.",
-      "yhteystiedot": "Milja Laakso, asumisneuvoja, 050 463 1033, milja.laakso@jamsa.fi",
-      "lahde": "https://jamsa.fi/asuminen-ja-ymparisto/asuminen/asumisenpalvelut/asumisneuvonta/",
-      "tarkistettu": "2026-11-29",
-      "status": "hyväksytty",
-      "kategoria": "Asuminen"
-    }
-  ],
+  "hyvaksytyt": [],
   "vahvistamattomat": [
+    {
+      "kohde": "Jämsä / kaupungin asumisneuvonta",
+      "syy": "Kaupungin ensisijainen sivu vahvistaa palvelun, kohderyhmät, ajanvarausajat ja yhteystiedot, mutta ei sano nimenomaisesti, että palvelu on maksuton. Ei hyväksytä ennen maksuttomuuden varmistusta.",
+      "lahde": "https://jamsa.fi/asuminen-ja-ymparisto/asuminen/asumisenpalvelut/asumisneuvonta/"
+    },
     {
       "kohde": "Jämsä / Rauhan Majakka ry:n ruokakassijako",
       "syy": "Jämsän Jokilaakson vapaaseurakunnan oma sivu ilmoittaa ruokakassit tiistaisin ja perjantaisin klo 12, Piispasentie 6. Maksuttomuutta, ehtoja ja suoraa yhteystietoa ei vahvistettu.",
@@ -99,5 +90,6 @@
     }
   ],
   "jatkokohta": "Keski-Suomi / Kuhmoinen / Ruoka-apu; tämän jälkeen Kuhmoisen muut viisi kategoriaa, sitten Kyyjärvi kuusi kategoriaa, sen jälkeen Laukaa. Jämsä kuuluu aakkosjärjestyksessä Hankasalmen jälkeen ja ennen Jyväskylää; aiempi kuntajonon järjestyskorjaus on kirjattu.",
-  "rajaus": "Tarkistettu 2026-11-29. Vain järjestäjän ensisijaisella lähteellä ja maksuttomuuden riittävällä näytöllä hyväksytty palvelu. Avoimia kohteita ei merkitä hyväksytyiksi. Päärekistereitä eikä julkisen sivuston ulkoasua muuteta."
+  "rajaus": "Tarkistettu 2026-11-29. Vain järjestäjän ensisijaisella lähteellä ja maksuttomuuden riittävällä näytöllä hyväksytty palvelu. Avoimia kohteita ei merkitä hyväksytyiksi. Päärekistereitä eikä julkisen sivuston ulkoasua muuteta.",
+  "rajauksen": "Tarkistettu 2026-11-29. Jämsän kuusi kategoriaa seulottiin; asumisneuvonnan olemassaolo vahvistui mutta maksuttomuus ei, joten se jätettiin vahvistamattomaksi. Ruokakassijako jäi vahvistamattomaksi maksuttomuuden puuttuessa ensisijaisesta lähteestä. Kuhmoisen ja Kyyjärven ensisijaisista verkkolähteistä ei löytynyt tällä kierroksella riittävästi jatkuvia ja yksiselitteisesti maksuttomia palveluja hyväksyttäväksi. Tämä ei todista, ettei paikallista apua olisi olemassa. Päärekistereitä ja julkisen sivuston ulkoasua ei muuteta."
 }
