@@ -1,0 +1,159 @@
+{
+  "maakunta": "Keski-Suomi",
+  "tarkistuspaiva": "2026-11-30",
+  "aineiston_tyyppi": "jatkoerä; täydentää aiempia Keski-Suomen tiedostoja, ei korvaa niitä",
+  "kunnat": [
+    {
+      "kunta": "Kuhmoinen",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "aiemman seulonnan lähdetarkistus täydennetty; ei uusia hyväksyttyjä palveluja"
+    },
+    {
+      "kunta": "Kyyjärvi",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "aiemman seulonnan lähdetarkistus täydennetty; ei uusia hyväksyttyjä palveluja"
+    },
+    {
+      "kunta": "Laukaa",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "ensimmäinen kuuden kategorian lähdeseulonta; ei uusia hyväksyttyjä palveluja"
+    },
+    {
+      "kunta": "Luhanka",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "ensimmäinen kuuden kategorian lähdeseulonta; ei uusia hyväksyttyjä palveluja"
+    },
+    {
+      "kunta": "Multia",
+      "kategoriat": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "tila": "ensimmäinen kuuden kategorian lähdeseulonta; ei uusia hyväksyttyjä palveluja"
+    }
+  ],
+  "hyvaksytyt": [],
+  "vahvistamattomat": [
+    {
+      "kohde": "Multia / Keuruun seurakunnan hävikkiruoan jako",
+      "kategoria": "Ruoka-apu",
+      "jarjestaja": "Keuruun seurakunta, Multian alue",
+      "paikka": "Multian seurakuntakoti, Kirkkoraitti 2, 42600 Multia",
+      "aika": "Useita järjestäjän tapahtumakalenterin torstaita klo 9.00; lisäksi 1.12.2026 tiistai klo 9.00. Säännöllinen rytmi näyttää toistuvan, mutta kalenteri ei yksin vahvista pysyvää viikkorytmiä.",
+      "maksuttomuus": "Ei nimenomaisesti ilmoitettu; ei hyväksytä ennen vahvistusta.",
+      "ehdot": "Järjestäjän mukaan hävikkiruokaa jaetaan vähävaraisille henkilöille ja perheille.",
+      "yhteystiedot": "Keuruun seurakunnan Multian alue; suoraa yhteyshenkilöä ei vahvistettu löydetyissä jakeluilmoituksissa.",
+      "lahteet": [
+        "https://www.keuruunseurakunta.fi/tapahtumat/2026-10-22/ruokajakelu",
+        "https://www.keuruunseurakunta.fi/tapahtumat/2026-10-29/ruokajakelu",
+        "https://www.keuruunseurakunta.fi/tapahtumat/2026-11-05/ruokajakelu",
+        "https://www.keuruunseurakunta.fi/tapahtumat/2026-11-12/ruokajakelu",
+        "https://www.keuruunseurakunta.fi/tapahtumat/2026-12-01/ruokajakelu"
+      ],
+      "tarkistettu": "2026-11-30"
+    },
+    {
+      "kohde": "Laukaa / seurakunnan ja Väentuvan ruoka-apu",
+      "kategoria": "Ruoka-apu",
+      "jarjestaja": "Laukaan seurakunta ja Väentupa ry (historiallinen yhteistyö)",
+      "paikka": "Laukaa",
+      "aika": "Vuoden 2021–2023 hankkeessa kaksi virallista jakelupäivää viikossa ja ruokaa saatavilla päivittäin; nykyistä vuoden 2026 aikataulua ei vahvistettu.",
+      "maksuttomuus": "Vanha hankekuvaus koskee avun jakamista; nykyistä palvelua ja maksuttomuutta ei voida vahvistaa.",
+      "ehdot": "Vanha TUOJA-hanke päättyi 31.12.2023; vuoden 2024 pöytäkirjassa haettiin toiminnan jatkolle tukea. Ei kirjata aktiiviseksi palveluksi.",
+      "yhteystiedot": "Laukaan seurakunnan diakoniatyöntekijät; nykyinen yhteystietosivu https://www.laukaanseurakunta.fi/yhteystiedot/diakonia-ja-lahetys",
+      "lahteet": [
+        "https://www.laukaanseurakunta.fi/apua-ja-tukea",
+        "https://www.laukaanseurakunta.fi/documents/48905216/58542344/KNPTK4-24.pdf/deee52cd-c98f-84c8-bd83-828bafb2d6fd?t=1712918378239"
+      ],
+      "tarkistettu": "2026-11-30"
+    },
+    {
+      "kohde": "Laukaa / seurakunnan diakoniatyö",
+      "kategoria": "Raha; Kotiapu; Tavarat",
+      "jarjestaja": "Laukaan seurakunta",
+      "paikka": "Laukaa, Lievestuore, Leppävesi ja Vihtavuori",
+      "aika": "Avoin vastaanotto tai erikseen sovittu tapaaminen; kotikäyntejä tehdään.",
+      "maksuttomuus": "Yleisen diakoniatyön ja mahdollisen aineellisen avun yksittäisten muotojen maksuttomuus, ehdot ja jatkuvuus eivät ilmene riittävän täsmällisesti palvelusivulta.",
+      "ehdot": "Yhteydenotto diakoniatyöntekijään käytännöllisen tai taloudellisen tuen tarpeessa. Ei vielä yksilöityä jatkuvaa avustuspalvelua kategoriatietueeksi.",
+      "yhteystiedot": "Riikka Eskelinen 0400 653 216; Mirja Hytönen 040 583 2611; Päivi Kivilahti 050 410 9772; Arto Muurikainen 0400 712 111; Jenna Ramirez 040 559 6682.",
+      "lahteet": [
+        "https://www.laukaanseurakunta.fi/yhteystiedot/diakonia-ja-lahetys",
+        "https://www.laukaanseurakunta.fi/apua-ja-tukea"
+      ],
+      "tarkistettu": "2026-11-30"
+    },
+    {
+      "kohde": "Luhanka / kunnan lapsiperheiden ruokalahjakortti",
+      "kategoria": "Ruoka-apu",
+      "jarjestaja": "Luhangan kunta",
+      "paikka": "Luhanka",
+      "aika": "Ei jatkuva; vuoden 2020 poikkeusolojen kampanja.",
+      "maksuttomuus": "Tuolloin maksuton, mutta kampanjan määräaika päättyi 24.5.2020.",
+      "ehdot": "Koronapandemian aikainen lapsiperheille suunnattu kertaluonteinen apu; ei aktiivinen palvelu.",
+      "yhteystiedot": "Historiallisessa ilmoituksessa kunnanjohtaja Tuomo Kärnä.",
+      "lahteet": [
+        "https://www.luhanka.fi/luhankalaisten-lapsiperheiden-ruoka-apu/"
+      ],
+      "tarkistettu": "2026-11-30"
+    }
+  ],
+  "poissuljetut": [
+    {
+      "kohde": "Multian seurakuntakodin aamupala",
+      "syy": "Järjestäjän mukaan vapaaehtoinen maksu; ilmainen vain koululaisille. Ei kaikille kohderyhmille maksuton.",
+      "lahde": "https://www.keuruunseurakunta.fi/tapahtumat/2026-11-11/aamupala"
+    },
+    {
+      "kohde": "Multian seurakunnan joulumyyjäiset 12.12.2026",
+      "syy": "Kertaluonteinen kausitapahtuma, ei avustuspalvelu.",
+      "lahde": "https://www.keuruunseurakunta.fi/"
+    },
+    {
+      "kohde": "Luhangan vuoden 2020 lapsiperheiden ruokalahjakortti",
+      "syy": "Päättynyt poikkeusolojen kampanja; ei jatkuva palvelu.",
+      "lahde": "https://www.luhanka.fi/luhankalaisten-lapsiperheiden-ruoka-apu/"
+    },
+    {
+      "kohde": "Laukaan Vuokrakodit ja Keuruun kaupungin vuokra-asunnot",
+      "syy": "Tavanomaisia vuokranantajan maksullisia vuokra-asuntoja, eivät maksutonta avustuspalvelua.",
+      "lahteet": [
+        "https://www.laukaa.fi/asukkaat/asuminen-ja-ymparisto/asuminen/laukaan-vuokrakodit-oy/",
+        "https://keuruu.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/"
+      ]
+    }
+  ],
+  "jatkokohta": "Keski-Suomi / Laukaa / Ruoka-apu; tämän jälkeen Laukaan muut viisi kategoriaa, sitten Luhanka kuusi kategoriaa, Multia kuusi kategoriaa ja seuraavaksi Muurame. Kuhmoinen ja Kyyjärvi on tässä jatkoerässä uudelleen tarkistettu lähteiden osalta, mutta niitä ei merkitä lopullisesti valmiiksi.",
+  "rajaus": "Tarkistettu 2026-11-30. Viisi kuntaa, 30 kuntakategoriaa seulottu. Ei uusia hyväksyttyjä palveluja, koska tämän kierroksen ensisijaiset lähteet eivät vahvistaneet yhtä aikaa palvelun ajantasaisuutta, maksuttomuutta, ehtoja ja yhteystietoja riittävästi. Alueellisia palveluja ei monisteta. Päärekistereitä ja julkisen sivuston ulkoasua ei muuteta."
+}
