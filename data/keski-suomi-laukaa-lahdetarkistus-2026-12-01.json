@@ -1,0 +1,96 @@
+{
+  "maakunta": "Keski-Suomi",
+  "kunta": "Laukaa",
+  "tarkistettu": "2026-12-01",
+  "status": "osittain_seulottu_ei_valmis",
+  "kategoriat": {
+    "Ruoka-apu": {
+      "status": "poissuljettu_löydetyt_palvelut_maksullisia",
+      "havainnot": [
+        {
+          "nimi": "Laukaan seurakunnan ruokapäivät",
+          "jarjestaja": "Laukaan seurakunta",
+          "paikat": [
+            "Leppäveden seurakuntakoti",
+            "Lievestuoreen kirkko",
+            "Laukaan seurakuntatalo"
+          ],
+          "ajat": "Leppävesi ja Lievestuore keskiviikkoisin klo 11–12; Laukaan seurakuntatalo torstaisin klo 11–12",
+          "maksuttomuus": "Ei maksuton; hinnat eläkeläisille, työttömille ja kotivanhemmille 5,50 €/annos, työssä käyville 8,60 €, 4–12-vuotiaille 3 €",
+          "ehdot": "Aterian ostaminen; kyseessä edullinen ruokapalvelu, ei maksuton ruoka-apu",
+          "yhteystieto": "Jaana Patama, 050 390 6660",
+          "lahde": "https://www.laukaanseurakunta.fi/apua-ja-tukea/ruokapaivat",
+          "tila": "poissuljettu"
+        }
+      ]
+    },
+    "Kotiapu": {
+      "status": "poissuljettu_palvelu_maksullinen",
+      "havainnot": [
+        {
+          "nimi": "Lapsiperheiden kotipalvelu",
+          "jarjestaja": "Keski-Suomen hyvinvointialue",
+          "paikka": "Laukaa; alueellinen palvelu",
+          "ajat": "Tarpeen ja palvelutarpeen arvioinnin mukaan, määräaikainen",
+          "maksuttomuus": "Maksullinen; perheen tulot vaikuttavat maksuun",
+          "ehdot": "Lapsiperheille erityisessä elämäntilanteessa; ei korvaa varhaiskasvatusta eikä työ-/opiskeluaikaista lastenhoitoa",
+          "yhteystieto": "Laukaan palveluohjaus; hyvinvointialueen sivun paikkakuntavalinta",
+          "lahde": "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+          "tila": "poissuljettu"
+        }
+      ]
+    },
+    "Vaatteet": {
+      "status": "ei_vahvistettua_maksutonta_palvelua_tassa_tarkistuksessa",
+      "havainnot": []
+    },
+    "Tavarat": {
+      "status": "poissuljettu_maksullinen_kirpputori",
+      "havainnot": [
+        {
+          "nimi": "Lievestuoreen Kirpputori Majakka",
+          "jarjestaja": "Laukaan seurakunta ja vapaaehtoiset",
+          "paikka": "Liepeentie 9, Lievestuore, Laukaa",
+          "ajat": "Ma–ke ja la klo 10–14",
+          "maksuttomuus": "Ei maksuton; lahjoitetut tuotteet myydään edullisesti",
+          "ehdot": "Tavaroita voi myös lahjoittaa myyntiin; myynti ei ole maksutonta avun jakamista",
+          "yhteystieto": "Diakoniatyöntekijä Mirja Hytönen, 040 583 2611",
+          "lahde": "https://www.laukaanseurakunta.fi/osallistu/majakan-kirpputori-ja-olohuone",
+          "tila": "poissuljettu"
+        }
+      ]
+    },
+    "Raha": {
+      "status": "vahvistamaton_harkinnanvaraisen_tuen_yleiskuvaus",
+      "havainnot": [
+        {
+          "nimi": "Laukaan seurakunnan diakoniatyö – käytännöllinen ja taloudellinen tuki",
+          "jarjestaja": "Laukaan seurakunta",
+          "paikka": "Laukaan seurakunnan lähikirkkoalueet",
+          "ajat": "Vastaanotto ajanvarauksella tai avoimella vastaanotolla; yksittäisen talousavun aikataulua ei julkaistu",
+          "maksuttomuus": "Taloudellisen avun täsmällinen maksuttomuus, määrä ja ehdot eivät käy sivulta ilmi",
+          "ehdot": "Yhteydenotto diakoniatyöntekijään; apu elämäntilanteen mukaan",
+          "yhteystieto": "Päivi Kivilahti 050 410 9772; Arto Muurikainen 0400 712 111; Riikka Eskelinen 0400 653 216; Mirja Hytönen 040 583 2611; Jenna Ramirez 040 559 6682",
+          "lahde": "https://www.laukaanseurakunta.fi/yhteystiedot/diakonia-ja-lahetys",
+          "tila": "vahvistamaton"
+        }
+      ]
+    },
+    "Asuminen": {
+      "status": "ei_loytynyt_erillista_maksutonta_asumisneuvontapalvelua",
+      "havainnot": [
+        {
+          "nimi": "Laukaan Vuokrakodit Oy:n vuokra-asunnot",
+          "jarjestaja": "Laukaan Vuokrakodit Oy",
+          "paikka": "Laukaan eri taajamat",
+          "maksuttomuus": "Maksullinen vuokra ja vakuus; ei avustuspalvelu",
+          "lahde": "https://www.laukaa.fi/asukkaat/asuminen-ja-ymparisto/asuminen/laukaan-vuokrakodit-oy",
+          "tila": "poissuljettu"
+        }
+      ]
+    }
+  },
+  "duplikaattihuomio": "Ei lisätty hyväksyttyjä palveluja; seurakunnan ruokapäivät, kirpputori ja hyvinvointialueen kotipalvelu luokiteltu maksullisiksi, ei sekoiteta maksuttomiin avustuksiin.",
+  "seuraava_jatkokohta": "Keski-Suomi / Luhanka / Ruoka-apu",
+  "tarkistusrajaukset": "Laukaan kuusi kategoriaa käytiin läpi. Kunnan ja seurakunnan ensisijaisia sivuja sekä hyvinvointialueen palvelukuvausta tarkistettiin. Kuntaa ei merkitty lopullisesti valmiiksi."
+}
