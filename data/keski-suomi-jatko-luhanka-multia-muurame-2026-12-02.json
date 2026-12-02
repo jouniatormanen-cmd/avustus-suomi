@@ -1,0 +1,272 @@
+{
+  "maakunta": "Keski-Suomi",
+  "tarkistettu": "2026-12-02",
+  "aineiston_tyyppi": "jatkoerä; täydentää aiempia tiedostoja, ei korvaa niitä",
+  "kunnat": [
+    {
+      "kunta": "Luhanka",
+      "tila": "kuuden kategorian lähdeseulonta; ei valmis",
+      "kategoriat": {
+        "Ruoka-apu": {
+          "tila": "ei_aktiivista_palvelua_vahvistettu",
+          "havainnot": [
+            {
+              "nimi": "Luhankalaisten lapsiperheiden ruokalahjakortti (historiallinen)",
+              "jarjestaja": "Luhangan kunta",
+              "paikka": "Luhanka",
+              "aika": "Määräaikainen kampanja toukokuussa 2020; ei jatkuva",
+              "maksuttomuus": "Oli tuolloin maksuton, mutta kampanja päättynyt 24.5.2020",
+              "ehdot": "Koronapoikkeusolojen lapsiperheavustus; ei aktiivinen palvelu",
+              "yhteystiedot": "Historiallisessa ilmoituksessa kunnanjohtaja Tuomo Kärnä, 040 551 0134",
+              "lahde": "https://www.luhanka.fi/luhankalaisten-lapsiperheiden-ruoka-apu/",
+              "tarkistettu": "2026-12-02",
+              "tila": "poissuljettu"
+            }
+          ]
+        },
+        "Kotiapu": {
+          "tila": "maksullinen_julkinen_palvelu_ei_hyvaksyta",
+          "havainnot": [
+            {
+              "nimi": "Lapsiperheiden kotipalvelu",
+              "jarjestaja": "Keski-Suomen hyvinvointialue",
+              "paikka": "Luhanka; alueellinen Joutsa–Luhanka",
+              "aika": "Tarpeen ja palvelutarpeen arvioinnin mukaan; määräaikainen",
+              "maksuttomuus": "Maksullinen; perheen tulot vaikuttavat maksuun",
+              "ehdot": "Lapsiperheille erityisessä elämäntilanteessa; arviointi ennen myöntämistä",
+              "yhteystiedot": "Yhteinen ohjaus ja neuvonta 014 336 5850, ma–pe klo 8–14",
+              "lahde": "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+              "tarkistettu": "2026-12-02",
+              "tila": "poissuljettu"
+            }
+          ]
+        },
+        "Vaatteet": {
+          "tila": "ei_vahvistettua_maksutonta_jatkuvaa_palvelua",
+          "havainnot": []
+        },
+        "Tavarat": {
+          "tila": "ei_vahvistettua_maksutonta_jatkuvaa_palvelua",
+          "havainnot": []
+        },
+        "Raha": {
+          "tila": "diakonia_avun_yksityiskohdat_vahvistamatta",
+          "havainnot": [
+            {
+              "nimi": "Joutsan seurakunnan Luhangan kappeliseurakunnan diakoniatyö",
+              "jarjestaja": "Joutsan seurakunta",
+              "paikka": "Luhanka",
+              "aika": "Yksilöllinen yhteydenotto; julkisista lähteistä ei varmistunut säännöllistä vastaanottoa",
+              "maksuttomuus": "Mahdollisen taloudellisen avun maksuttomuutta ja ehtoja ei saatu yksilöityä",
+              "ehdot": "Diakoniatyön yhteydenotto; ei hyväksytä ennen palvelukohtaista vahvistusta",
+              "yhteystiedot": "Joutsan seurakunnan vaihde/diakoniatyön yhteystiedot tarkistettava erikseen",
+              "lahde": "https://www.luhanka.fi/",
+              "tarkistettu": "2026-12-02",
+              "tila": "vahvistamaton"
+            }
+          ]
+        },
+        "Asuminen": {
+          "tila": "maksutonta_kuntakohtaista_asumisneuvontaa_ei_vahvistettu",
+          "havainnot": [
+            {
+              "nimi": "Keski-Suomen hyvinvointialueen asumisen ohjaussisältö",
+              "jarjestaja": "Keski-Suomen hyvinvointialue",
+              "paikka": "Alueellinen, Luhanka mukana kuntaluettelossa",
+              "aika": "Verkkosisältö; paikallista vastaanottoa ei yksilöity",
+              "maksuttomuus": "Yleinen neuvontasisältö on julkisesti saatavilla; henkilökohtaisen palvelun ehdot ja paikallinen toteutus eivät selvinneet",
+              "ehdot": "Asumisen haasteisiin liittyvä ohjaus; ei yksilöity Luhangan paikalliseksi säännölliseksi palveluksi",
+              "yhteystiedot": "Hyvinvointialueen palvelukanavat",
+              "lahde": "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen",
+              "tarkistettu": "2026-12-02",
+              "tila": "vahvistamaton"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kunta": "Multia",
+      "tila": "kuuden kategorian lähdeseulonta; ei valmis",
+      "kategoriat": {
+        "Ruoka-apu": {
+          "tila": "vahvistamaton_maksuttomuus_ja_pysyva_aikataulu",
+          "havainnot": [
+            {
+              "nimi": "Multian seurakuntakodin hävikkiruoan jako",
+              "jarjestaja": "Keuruun seurakunta, Multian alue",
+              "paikka": "Multian seurakuntakoti, Kirkkoraitti 2, 42600 Multia",
+              "aika": "Järjestäjän kalenterissa useita torstaita klo 9 sekä 1.12.2026 tiistai klo 9; pysyvää viikkorytmiä ei vahvistettu",
+              "maksuttomuus": "Järjestäjän ilmoitus ei sano yksiselitteisesti, että jako on maksuton; jätetään vahvistamattomaksi",
+              "ehdot": "Järjestäjän mukaan hävikkiruokaa jaetaan vähävaraisille henkilöille ja perheille",
+              "yhteystiedot": "Multian alueen diakoni Hanna-Kaisa Koppelomäki, 040 703 5546",
+              "lahteet": [
+                "https://www.keuruunseurakunta.fi/tapahtumat/2026-10-22/ruokajakelu",
+                "https://www.keuruunseurakunta.fi/tapahtumat/2026-10-29/ruokajakelu",
+                "https://www.keuruunseurakunta.fi/tapahtumat/2026-11-05/ruokajakelu",
+                "https://www.keuruunseurakunta.fi/tapahtumat/2026-11-12/ruokajakelu",
+                "https://www.keuruunseurakunta.fi/tapahtumat/2026-12-01/ruokajakelu",
+                "https://www.keuruunseurakunta.fi/yhteystiedot"
+              ],
+              "tarkistettu": "2026-12-02",
+              "tila": "vahvistamaton"
+            }
+          ]
+        },
+        "Kotiapu": {
+          "tila": "maksullinen_lapsiperheiden_kotipalvelu",
+          "havainnot": [
+            {
+              "nimi": "Lapsiperheiden kotipalvelu",
+              "jarjestaja": "Keski-Suomen hyvinvointialue",
+              "paikka": "Multia",
+              "aika": "Tarpeen ja palvelutarpeen arvioinnin mukaan",
+              "maksuttomuus": "Maksullinen; perheen tulot vaikuttavat maksuun",
+              "ehdot": "Lapsiperheille erityisessä elämäntilanteessa",
+              "yhteystiedot": "Yhteinen ohjaus ja neuvonta 014 336 5850, ma–pe klo 8–14",
+              "lahde": "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+              "tarkistettu": "2026-12-02",
+              "tila": "poissuljettu"
+            }
+          ]
+        },
+        "Vaatteet": {
+          "tila": "ei_vahvistettua_maksutonta_jatkuvaa_palvelua",
+          "havainnot": []
+        },
+        "Tavarat": {
+          "tila": "ei_vahvistettua_maksutonta_jatkuvaa_palvelua",
+          "havainnot": []
+        },
+        "Raha": {
+          "tila": "diakoniatyö_tunnistettu_avun_yksityiskohdat_vahvistamatta",
+          "havainnot": [
+            {
+              "nimi": "Keuruun seurakunnan Multian alueen diakoniatyö",
+              "jarjestaja": "Keuruun seurakunta",
+              "paikka": "Multia, Kirkkoraitti 2",
+              "aika": "Avoin vastaanotto tai sopimuksen mukaan; Multian alueen säännöllistä vastaanottoaikaa ei vahvistettu",
+              "maksuttomuus": "Diakoninen taloudellinen tuki on mahdollinen, mutta palvelukohtaisia ehtoja ja maksuttomuutta ei löytyneellä sivulla yksilöity",
+              "ehdot": "Yhteydenotto diakoniatyöntekijään elämäntilanteen mukaan",
+              "yhteystiedot": "Hanna-Kaisa Koppelomäki, 040 703 5546",
+              "lahde": "https://www.keuruunseurakunta.fi/yhteystiedot/diakonia",
+              "tarkistettu": "2026-12-02",
+              "tila": "vahvistamaton"
+            }
+          ]
+        },
+        "Asuminen": {
+          "tila": "ei_vahvistettua_maksutonta_asumisneuvontaa",
+          "havainnot": []
+        }
+      }
+    },
+    {
+      "kunta": "Muurame",
+      "tila": "kuuden kategorian lähdeseulonta; aiempi ruokapankkitietue säilytetty ilman duplikaattia",
+      "kategoriat": {
+        "Ruoka-apu": {
+          "tila": "aiemmin_hyvaksytty_palvelu_uudelleen_varmistettu_ei_uutta_tietuetta",
+          "havainnot": [
+            {
+              "nimi": "Muuramen Mannatupa – ruokapankki",
+              "jarjestaja": "Muuramen Mannatupa ry yhteistyössä Muuramen seurakunnan kanssa",
+              "paikka": "Virastotie 2, 40950 Muurame",
+              "aika": "Ruokajako ma, ke ja pe klo 10–11; leipäjako la klo 17–17.30",
+              "maksuttomuus": "Ruokakassi maksuton; avoin kaikille muuramelaisille",
+              "ehdot": "Yksi ruokakassi viikossa; asiakaskortti ja keskustelu diakoniatyöntekijän kanssa ensimmäisen kolmen kuukauden aikana",
+              "yhteystiedot": "Mannatupa 050 354 8844; Hanna Forsman 050 594 3226; Kirsti Kataikko 050 594 3225",
+              "lahteet": [
+                "https://www.mannatupa.fi/",
+                "https://www.muuramenseurakunta.fi/apua-ja-tukea"
+              ],
+              "tarkistettu": "2026-12-02",
+              "tila": "hyvaksytty_olemassa_oleva_tietue_ei_lisata_uudelleen"
+            }
+          ]
+        },
+        "Kotiapu": {
+          "tila": "ei_vahvistettua_kategorian_mukaista_maksutonta_kodinhoitoapua",
+          "havainnot": [
+            {
+              "nimi": "Muuramen perhekeskuksen maksuttomat matalan kynnyksen palvelut",
+              "jarjestaja": "Keski-Suomen hyvinvointialue ja yhteistyötoimijat",
+              "paikka": "Virastotie 5, Muurame",
+              "aika": "Palvelukohtaiset ajat; ei jatkuvaa kotona tehtävää kodinhoitoapua",
+              "maksuttomuus": "Perhekeskuksen matalan kynnyksen toiminta maksutonta",
+              "ehdot": "Lapsiperheiden neuvonta, ryhmät ja tuki; ei luokitella kotiavuksi koska ei ole kotona tehtävää avustuspalvelua",
+              "yhteystiedot": "Perhekeskuskoordinaattori Anu Piispanen 050 576 0233",
+              "lahde": "https://www.muurame.fi/perhekeskus/",
+              "tarkistettu": "2026-12-02",
+              "tila": "rajattu_ulos_kategorian_mukaisuudesta"
+            }
+          ]
+        },
+        "Vaatteet": {
+          "tila": "ei_uutta_vahvistettua_maksutonta_vaatejakelua",
+          "havainnot": []
+        },
+        "Tavarat": {
+          "tila": "ei_uutta_vahvistettua_maksutonta_tavaranjakoa",
+          "havainnot": []
+        },
+        "Raha": {
+          "tila": "diakoniatyön_tarkat_avustusehdot_vahvistamatta",
+          "havainnot": [
+            {
+              "nimi": "Muuramen seurakunnan diakoniatyö",
+              "jarjestaja": "Muuramen seurakunta",
+              "paikka": "Muurame",
+              "aika": "Yhteydenotolla; säännöllistä talousavun jakeluaikaa ei vahvistettu",
+              "maksuttomuus": "Taloudellisen avun palvelukohtaisia myöntämisperusteita ja ehtoja ei yksilöity lähteessä",
+              "ehdot": "Yhteys diakoniatyöhön; ei hyväksytä yksilöimättömän yleiskuvauksen perusteella",
+              "yhteystiedot": "Seurakunnan diakoniatyö, yhteystiedot järjestäjän sivulla",
+              "lahde": "https://www.muuramenseurakunta.fi/apua-ja-tukea",
+              "tarkistettu": "2026-12-02",
+              "tila": "vahvistamaton"
+            }
+          ]
+        },
+        "Asuminen": {
+          "tila": "ei_vahvistettua_maksutonta_kuntakohtaista_asumisneuvontaa",
+          "havainnot": []
+        }
+      }
+    }
+  ],
+  "hyvaksytyt_uudet": [],
+  "aiemmin_hyvaksytty_uudelleen_varmistettu": [
+    "Muurame / Muuramen Mannatupa – ruokapankki; ei lisätty uudelleen"
+  ],
+  "vahvistamattomat": [
+    "Multia / hävikkiruoan jako: maksuttomuus ja pysyvä aikataulu vahvistamatta",
+    "Multia / Keuruun seurakunnan diakoniatyö: taloudellisen avun täsmälliset ehdot",
+    "Luhanka / Joutsan seurakunnan Luhangan alueen diakonia: taloudellisen avun palvelukohtaiset ehdot",
+    "Muurame / seurakunnan diakonia: taloudellisen avun palvelukohtaiset ehdot",
+    "Luhanka / henkilökohtainen asumisneuvonta: paikallinen toteutus ja ehdot vahvistamatta"
+  ],
+  "poissuljetut": [
+    {
+      "kohde": "Luhanka / vuoden 2020 lapsiperheiden ruokalahjakortti",
+      "syy": "Päättynyt poikkeusolojen kertaluonteinen kampanja."
+    },
+    {
+      "kohde": "Luhanka ja Multia / lapsiperheiden kotipalvelu",
+      "syy": "Keski-Suomen hyvinvointialue ilmoittaa palvelun maksulliseksi."
+    },
+    {
+      "kohde": "Multia / seurakuntakodin aamupala",
+      "syy": "Vapaaehtoinen maksu; maksuton vain koululaisille."
+    },
+    {
+      "kohde": "Muurame / kirjaston kotipalvelu Tupa",
+      "syy": "Maksuton kirjastoaineiston kotiinkuljetus on kirjastopalvelu, ei kodinhoitoapua eikä aineellista avustuspalvelua tämän rekisterin kategoriassa."
+    },
+    {
+      "kohde": "Muurame / vuoden 2026 joulukeräykset ja Joulupuu",
+      "syy": "Kausiluonteisia joulukeräyksiä, käyttäjän rajauksen ulkopuolella."
+    }
+  ],
+  "jatkokohta": "Keski-Suomi / Muurame / Vaatteet; sitten Tavarat, Raha, Asuminen; tämän jälkeen Petäjävesi / Ruoka-apu.",
+  "rajaus": "Kolmen peräkkäisen kunnan kuusi kategoriaa seulottu 2026-12-02. Uusia hyväksyttyjä palveluja 0. Muuramen Mannatupa tarkistettiin uudelleen ja yhdistettiin aiempaan tietueeseen ilman duplikaattia. Kuntia ei merkitty valmiiksi. Päärekistereitä ja julkisen sivuston ulkoasua ei muuteta."
+}
