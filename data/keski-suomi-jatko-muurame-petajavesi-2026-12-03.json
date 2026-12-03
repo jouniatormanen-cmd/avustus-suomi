@@ -1,0 +1,108 @@
+{
+  "project":"Avustus Suomi",
+  "checked_at":"2026-12-03",
+  "region":"Keski-Suomi",
+  "scope":{
+    "Muurame":["Vaatteet","Tavarat","Raha","Asuminen"],
+    "Petäjävesi":["Ruoka-apu","Kotiapu","Vaatteet","Tavarat","Raha","Asuminen"]
+  },
+  "accepted":[
+    {
+      "id":"petajavesi-spr-ruokajako-teollisuustie-6",
+      "municipality":"Petäjävesi",
+      "category":"Ruoka-apu",
+      "name":"SPR Petäjäveden osaston hävikkiruokajako",
+      "organizer":"Suomen Punainen Risti, Petäjäveden osasto",
+      "place":"Teollisuustie 6, entinen Valon talo, Petäjävesi",
+      "regular_time":"Perjantaisin klo 10–11; järjestäjä varaa oikeuden harventaa jakoa, jos lahjoitusruokaa ei ole riittävästi. Kesällä 2026 jako oli kahden viikon välein.",
+      "free":"Maksuttomaksi ruoka-avuksi kuvattu hävikkiruoan jakelu; ei maksua tai vastiketta ilmoitettu.",
+      "conditions":"Jaettava määrä riippuu kauppojen, koulun ja Petäjäkodin ruokalahjoituksista. Tilapäisesti vaikeassa elämäntilanteessa oleville. Lisäksi seurakunnan henkilökohtainen ruokakaupan ostokortti edellyttää erillistä talousselvitystä, Kela-päätöstä ja viimeisintä tiliotetta; ostokortti ei ole sama palvelu kuin avoin SPR-jakelu.",
+      "contact":"Airi Lindholm, 040 823 9382 (vapaaehtoiset ja jakelu)",
+      "source":"https://www.petajavedenseurakunta.fi/apua-ja-tukea/ruoka-apu",
+      "status":"accepted",
+      "checked_at":"2026-12-03",
+      "notes":"Seurakunnan sivu kuvaa jakelun SPR Petäjäveden osaston järjestämäksi."
+    },
+    {
+      "id":"muurame-spr-ystavatoiminta-arkituki",
+      "municipality":"Muurame",
+      "category":"Kotiapu",
+      "name":"SPR Muuramen ystävätoiminta – arjen tuki ja saattaminen",
+      "organizer":"Suomen Punainen Risti, Muuramen osasto; ystävätoiminta yhteistyössä Muuramen seurakunnan kanssa",
+      "place":"Muurame; tapaamisista sovitaan asiakkaan ja vapaaehtoisen kesken",
+      "regular_time":"Ei kiinteää viikkopäivää; tapaamistiheys sovitaan yksilöllisesti",
+      "free":"Vapaaehtoistoiminta on palkatonta ja asiakkaalle maksutonta; järjestäjäsivu ei ilmoita asiakkaalle maksua.",
+      "conditions":"Seuraa, ulkoilua, yhdessä asiointia ja saattamista sovittuun tapaamiseen. Ei siivousta, lääkitystä, hoitotoimenpiteitä, raha-asioiden hoitamista eikä taksikuljetuksia. Ei saa esittää varsinaisena kodinhoitopalveluna.",
+      "contact":"Päivi Honkonen, 050 594 3229, paivi.honkonen@evl.fi; vaihtoehtoisesti Satu Lodman, satu.lodman@gmail.com, 040 715 6930",
+      "source":"https://www.muurame.fi/vapaaehtoistoiminta/ ; https://www.muuramenseurakunta.fi/apua-ja-tukea",
+      "status":"accepted",
+      "checked_at":"2026-12-03",
+      "notes":"Rajattu arjen tukemiseen ja saattamiseen; ei kotitöihin."
+    }
+  ],
+  "unverified":[
+    {
+      "municipality":"Muurame",
+      "category":"Raha",
+      "name":"Muuramen seurakunnan diakoniatyön taloudellinen apu",
+      "reason":"Diakoniatyöntekijät ja ajanvaraus vahvistettu, mutta tämän palvelun yksityiskohtaisia myöntämisehtoja ja avun maksuttomuuden kuvausta ei saatu riittävän täsmällisesti eriteltyä.",
+      "contact":"Hanna Forsman 050 594 3226; Kirsti Kataikko 050 594 3225",
+      "source":"https://www.muuramenseurakunta.fi/apua-ja-tukea",
+      "checked_at":"2026-12-03"
+    },
+    {
+      "municipality":"Petäjävesi",
+      "category":"Vaatteet",
+      "name":"Paikallinen maksuton vaateapu",
+      "reason":"Tämän haun ensisijaisista lähteistä ei löytynyt riittävästi vahvistettua jatkuvaa maksutonta vaatejakelua."
+    },
+    {
+      "municipality":"Petäjävesi",
+      "category":"Tavarat",
+      "name":"Paikallinen maksuton tavara-apu",
+      "reason":"Tämän haun ensisijaisista lähteistä ei löytynyt riittävästi vahvistettua jatkuvaa maksutonta tavarajakoa."
+    },
+    {
+      "municipality":"Petäjävesi",
+      "category":"Asuminen",
+      "name":"Paikallinen maksuton asumisneuvonta",
+      "reason":"Ei saatu vahvistettua erillistä paikallista palvelua, jonka maksuttomuus, säännöllisyys ja yhteystiedot olisivat lähteessä yksiselitteiset."
+    },
+    {
+      "municipality":"Muurame",
+      "category":"Vaatteet",
+      "name":"Jatkuva maksuton vaatejakelu",
+      "reason":"Ei vahvistettu järjestäjän ensisijaisista lähteistä."
+    },
+    {
+      "municipality":"Muurame",
+      "category":"Tavarat",
+      "name":"Jatkuva maksuton tavarajako",
+      "reason":"Ei vahvistettu järjestäjän ensisijaisista lähteistä."
+    },
+    {
+      "municipality":"Muurame",
+      "category":"Asuminen",
+      "name":"Maksuton asumisneuvonta",
+      "reason":"Ei löytynyt riittävän täsmällistä vahvistusta paikallisesta palvelusta."
+    }
+  ],
+  "excluded":[
+    {
+      "municipality":"Petäjävesi",
+      "category":"Raha",
+      "name":"Seurakunnan harkinnanvarainen taloudellinen avustus",
+      "reason":"Järjestäjän mukaan avustaminen on pääsääntöisesti kertaluontoista; talousselvitys ja ensisijaisten yhteiskunnan tukien hakeminen edellytetään. Ei kirjattu jatkuvaksi palveluksi.",
+      "source":"https://www.petajavedenseurakunta.fi/apua-ja-tukea"
+    },
+    {
+      "municipality":"Muurame",
+      "category":"Tavarat",
+      "name":"Kirjaston kotipalvelu Tupa",
+      "reason":"Maksuton kirjastoaineiston kotiinkuljetus, mutta ei avustuskartoituksen tarkoittamaa tavara-apua tai kotiapua.",
+      "source":"https://www.muurame.fi/kirjaston-kotipalvelu-tupa/"
+    }
+  ],
+  "deduplication":"Muuramen Mannatupa on aiemmassa aineistossa hyväksytty; sitä ei lisätty uudelleen.",
+  "next_checkpoint":"Keski-Suomi / Petäjävesi / Kotiapu; tämän jälkeen Vaatteet, Tavarat, Raha, Asuminen; sitten Pihtipudas / Ruoka-apu."
+}
