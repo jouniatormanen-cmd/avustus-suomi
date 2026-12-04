@@ -25,6 +25,14 @@
       "Tavarat",
       "Raha",
       "Asuminen"
+    ],
+    "Toivakka": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
     ]
   },
   "accepted": [],
@@ -121,6 +129,60 @@
       "reason": "Tässä lähdehaussa ei löytynyt järjestäjän vahvistamaa erillistä maksutonta asumisneuvontaa.",
       "source": "https://www.saarijarvi.fi/",
       "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "name": "Toivakan alueen mahdollinen maksuton avustuspalvelu",
+      "reason": "Kunnan ja Jyväskylän seurakunnan ensisijaisista verkkolähteistä ei tässä seulonnassa vahvistunut kyseiseen kategoriaan säännöllistä maksutonta palvelua, jonka ehdot ja jakeluajat olisi voitu kirjata. Tämä on avoin selvitys, ei väite palvelun puuttumisesta.",
+      "contact": "Jyväskylän seurakunnan Toivakan lähikirkkoalue: diakoni Elina Sarlund 040 716 4221; seurakunnan yhteystiedot https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "source": "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Kotiapu",
+      "name": "Toivakan alueen mahdollinen maksuton avustuspalvelu",
+      "reason": "Kunnan ja Jyväskylän seurakunnan ensisijaisista verkkolähteistä ei tässä seulonnassa vahvistunut kyseiseen kategoriaan säännöllistä maksutonta palvelua, jonka ehdot ja jakeluajat olisi voitu kirjata. Tämä on avoin selvitys, ei väite palvelun puuttumisesta.",
+      "contact": "Jyväskylän seurakunnan Toivakan lähikirkkoalue: diakoni Elina Sarlund 040 716 4221; seurakunnan yhteystiedot https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "source": "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Vaatteet",
+      "name": "Toivakan alueen mahdollinen maksuton avustuspalvelu",
+      "reason": "Kunnan ja Jyväskylän seurakunnan ensisijaisista verkkolähteistä ei tässä seulonnassa vahvistunut kyseiseen kategoriaan säännöllistä maksutonta palvelua, jonka ehdot ja jakeluajat olisi voitu kirjata. Tämä on avoin selvitys, ei väite palvelun puuttumisesta.",
+      "contact": "Jyväskylän seurakunnan Toivakan lähikirkkoalue: diakoni Elina Sarlund 040 716 4221; seurakunnan yhteystiedot https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "source": "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Tavarat",
+      "name": "Toivakan alueen mahdollinen maksuton avustuspalvelu",
+      "reason": "Kunnan ja Jyväskylän seurakunnan ensisijaisista verkkolähteistä ei tässä seulonnassa vahvistunut kyseiseen kategoriaan säännöllistä maksutonta palvelua, jonka ehdot ja jakeluajat olisi voitu kirjata. Tämä on avoin selvitys, ei väite palvelun puuttumisesta.",
+      "contact": "Jyväskylän seurakunnan Toivakan lähikirkkoalue: diakoni Elina Sarlund 040 716 4221; seurakunnan yhteystiedot https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "source": "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Raha",
+      "name": "Toivakan alueen mahdollinen maksuton avustuspalvelu",
+      "reason": "Kunnan ja Jyväskylän seurakunnan ensisijaisista verkkolähteistä ei tässä seulonnassa vahvistunut kyseiseen kategoriaan säännöllistä maksutonta palvelua, jonka ehdot ja jakeluajat olisi voitu kirjata. Tämä on avoin selvitys, ei väite palvelun puuttumisesta.",
+      "contact": "Jyväskylän seurakunnan Toivakan lähikirkkoalue: diakoni Elina Sarlund 040 716 4221; seurakunnan yhteystiedot https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "source": "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Asuminen",
+      "name": "Toivakan alueen mahdollinen maksuton avustuspalvelu",
+      "reason": "Kunnan ja Jyväskylän seurakunnan ensisijaisista verkkolähteistä ei tässä seulonnassa vahvistunut kyseiseen kategoriaan säännöllistä maksutonta palvelua, jonka ehdot ja jakeluajat olisi voitu kirjata. Tämä on avoin selvitys, ei väite palvelun puuttumisesta.",
+      "contact": "Jyväskylän seurakunnan Toivakan lähikirkkoalue: diakoni Elina Sarlund 040 716 4221; seurakunnan yhteystiedot https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "source": "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-04"
     }
   ],
   "excluded": [
@@ -178,8 +240,9 @@
     "Pihtipudas: seurakunnan diakoniatyön kaikki toiminta ilmoitetaan maksuttomaksi; ystävätoiminta on kuitenkin seuraa ja rinnalla kulkemista, ei varsinaista kotitaloustyötä.",
     "Pihtipudas: joulun 2025 ja 2026 avustuskoosteiden kampanjat ja määräaikaiset jaot rajattu pois.",
     "Saarijärvi: diakoniapäivystys Saarijärvellä Urheilutie 5 tiistaisin klo 9–12; lahjoitusvaatteita ja -tavaroita voi kysyä, mutta jakelun jatkuvuus ei vahvistu. Muiden seurakunnan alueiden päivystykset on eritelty järjestäjän sivulla.",
-    "Saarijärven kaupungin ruokakeräys 13.12. on kertaluonteinen keräys, ei avustuspalvelu."
+    "Saarijärven kaupungin ruokakeräys 13.12. on kertaluonteinen keräys, ei avustuspalvelu.",
+    "Toivakka: Toivakan seurakunta liittyi Jyväskylän seurakuntaan vuoden 2025 alusta. Toivakan vanhaa seurakunnan yhteystietoa ei pidä käsitellä itsenäisenä seurakuntana; alueen diakoniayhteys on Jyväskylän seurakunnan Elina Sarlund 040 716 4221. Kuusi kategoriaa alustavasti seulottu, ei palvelua hyväksytty."
   ],
   "deduplication": "Petäjäveden SPR-ruokajako säilytetään aiemmassa 2026-12-03 aineistossa. Muita uusia hyväksyttyjä tietueita ei syntynyt tässä ajossa.",
-  "next_checkpoint": "Keski-Suomi / Saarijärvi / Ruoka-apu; jatka Saarijärven kategoriat aakkosjärjestyksessä Kotiapu, Vaatteet, Tavarat, Raha, Asuminen; sitten Toivakka / Ruoka-apu."
+  "next_checkpoint": "Keski-Suomi / Toivakka / Ruoka-apu; tarkenna Toivakan kuusi kategoriaa järjestyksessä ja jatka sitten Uurainen / Ruoka-apu."
 }
