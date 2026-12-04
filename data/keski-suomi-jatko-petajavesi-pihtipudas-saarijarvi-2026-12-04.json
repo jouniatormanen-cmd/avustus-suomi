@@ -1,0 +1,185 @@
+{
+  "project": "Avustus Suomi",
+  "checked_at": "2026-12-04",
+  "region": "Keski-Suomi",
+  "scope": {
+    "Petäjävesi": [
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Pihtipudas": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Saarijärvi": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ]
+  },
+  "accepted": [],
+  "unverified": [
+    {
+      "municipality": "Petäjävesi",
+      "category": "Vaatteet",
+      "name": "Seurakunnan kautta saatavat lahjoitusvaatteet",
+      "reason": "Järjestäjän ajantasainen sivu ei vahvista säännöllistä jakelua, saatavuutta eikä noutopaikkaa. Ei hyväksytty jatkuvaksi palveluksi.",
+      "contact": "Petäjäveden seurakunnan diakoni Sairi Suominen, 040 765 6176, sairi.suominen@evl.fi",
+      "source": "https://www.petajavedenseurakunta.fi/apua-ja-tukea",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Tavarat",
+      "name": "Seurakunnan aineellinen apu",
+      "reason": "Diakoniatyö ja kotikäynnit vahvistuvat, mutta säännöllistä maksutonta tavarajakoa tai palvelun ehtoja ei kuvata.",
+      "contact": "Sairi Suominen, 040 765 6176, sairi.suominen@evl.fi",
+      "source": "https://www.petajavedenseurakunta.fi/apua-ja-tukea",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta",
+      "reason": "Tässä lähdehaussa ei löytynyt järjestäjän vahvistamaa erillistä maksutonta asumisneuvontapalvelua.",
+      "source": "https://www.petajavesi.fi/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Ruoka-apu",
+      "name": "Pihtiputaan Helluntaiseurakunnan ruoka-apu",
+      "reason": "Seurakunnan omalla sivulla on ruoka-apua koskeva sivu, mutta siinä näkyvä jakelumalli on poikkeusajan koronakäytäntö. Nykyinen säännöllinen rytmi ei vahvistu ensisijaisesta lähteestä. Yhteyssivu ilmoittaa joka toisen torstain klo 11–13, mutta ei ole seurakunnan oma lähde. Ei hyväksytty ennen ajantasaisen rytmin vahvistusta.",
+      "contact": "Seurakunnan sivulla mainittu ruoka-apunumero 044 983 6786 on vanhan poikkeusajan käytännön yhteydessä; ajantasaisuus varmistettava.",
+      "source": "https://vapaus.fi/ruoka-apu/ ; https://yhteyteen.fi/pihtipudas/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Vaatteet",
+      "name": "Pihtiputaan seurakunnan lahjoitusvaatteet",
+      "reason": "Seurakunta vahvistaa saaneensa vaate- ja kodintavaralahjoituksia ja kehottaa ottamaan yhteyttä diakoniatyöntekijään. Säännöllistä jakeluaikaa, varastotilannetta tai jakeluehtoja ei ilmoiteta.",
+      "source": "https://www.pihtiputaanseurakunta.fi/tule-mukaan/diakoniatyo",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Tavarat",
+      "name": "Pihtiputaan seurakunnan lahjoitetut kodintavarat",
+      "reason": "Lahjoitustavaroita voi tiedustella diakoniatyöntekijältä, mutta säännöllinen jakelu ja saatavuus eivät vahvistu.",
+      "source": "https://www.pihtiputaanseurakunta.fi/tule-mukaan/diakoniatyo",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta",
+      "reason": "Kunnan asumissivu käsittelee vuokra-asuntojen hakemista ja erityisryhmien asumispalveluja, ei erillistä maksutonta asumisneuvontaa.",
+      "source": "https://pihtipudas.fi/asuminen-ja-ymparisto/asuminen-ja-asumisen-huolto/asuminen-ja-vapaat-asunnot/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Ruoka-apu",
+      "name": "Säännöllinen maksuton ruoka-apu",
+      "reason": "Kaupungin löydetty ruokakeräys on yksittäinen tapahtuma, ei jatkuva palvelu. Seurakunnan diakoniasivu ei ilmoita säännöllistä ruoan jakelua.",
+      "source": "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Vaatteet",
+      "name": "Seurakunnan lahjoitusvaatteet",
+      "reason": "Lahjoitusvaatteita voi kysyä oman alueen diakoniatyöntekijältä, mutta säännöllistä jakelua tai saatavuutta ei vahvisteta.",
+      "contact": "Saarijärven alueen diakonit: Erja Tammelin 040 596 3449; Krista-Katariina Hänninen 040 537 7182",
+      "source": "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Tavarat",
+      "name": "Seurakunnan lahjoitustavarat",
+      "reason": "Seurakunta kertoo lahjoitustavaroista, joita voi tiedustella diakoniatyöntekijältä; säännöllinen saatavuus ja jakelukäytäntö eivät vahvistu.",
+      "contact": "Erja Tammelin 040 596 3449; Krista-Katariina Hänninen 040 537 7182",
+      "source": "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta",
+      "reason": "Tässä lähdehaussa ei löytynyt järjestäjän vahvistamaa erillistä maksutonta asumisneuvontaa.",
+      "source": "https://www.saarijarvi.fi/",
+      "checked_at": "2026-12-04"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Petäjävesi",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu",
+      "reason": "Hyvinvointialue ilmoittaa palvelun maksulliseksi; perheen tulot vaikuttavat maksuun.",
+      "source": "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Raha",
+      "name": "Petäjäveden seurakunnan taloudellinen diakonia-apu",
+      "reason": "Aiemmin tarkistetun järjestäjätiedon mukaan apu on pääsääntöisesti kertaluontoista, talousselvitykseen perustuvaa ja toissijaista yhteiskunnan tukiin nähden. Ei jatkuva palvelu.",
+      "source": "https://www.petajavedenseurakunta.fi/apua-ja-tukea",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu",
+      "reason": "Palvelu on hyvinvointialueen mukaan maksullinen.",
+      "source": "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Raha",
+      "name": "Pihtiputaan seurakunnan väliaikainen taloudellinen apu",
+      "reason": "Seurakunta kuvaa avun väliaikaiseksi; ei vahvistettu jatkuvaa palvelua. Diakoniatyö itsessään on maksutonta, mutta yksittäinen taloudellinen apu ei täytä tässä käytettyä jatkuvan palvelun rajausta.",
+      "source": "https://www.pihtiputaanseurakunta.fi/tule-mukaan/diakoniatyo",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Asuminen",
+      "name": "Kunnan vuokra-asunnot",
+      "reason": "Tavallinen vuokrasuhde on maksullinen asumisratkaisu, ei maksuton avustuspalvelu.",
+      "source": "https://pihtipudas.fi/asuminen-ja-ymparisto/asuminen-ja-asumisen-huolto/asuminen-ja-vapaat-asunnot/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Raha",
+      "name": "Saarijärven seurakunnan tilapäinen taloudellinen apu",
+      "reason": "Järjestäjä ilmoittaa avun olevan tilapäistä ja akuutin hätätilanteen yli annettavaa. Ei jatkuva palvelu.",
+      "source": "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia",
+      "checked_at": "2026-12-04"
+    }
+  ],
+  "notes": [
+    "Petäjäveden Ruoka-apu: SPR Petäjäveden osaston hävikkiruokajako on jo hyväksytty 2026-12-03 aineistossa; ei luotu kaksoiskappaletta.",
+    "Pihtipudas: seurakunnan diakoniatyön kaikki toiminta ilmoitetaan maksuttomaksi; ystävätoiminta on kuitenkin seuraa ja rinnalla kulkemista, ei varsinaista kotitaloustyötä.",
+    "Pihtipudas: joulun 2025 ja 2026 avustuskoosteiden kampanjat ja määräaikaiset jaot rajattu pois.",
+    "Saarijärvi: diakoniapäivystys Saarijärvellä Urheilutie 5 tiistaisin klo 9–12; lahjoitusvaatteita ja -tavaroita voi kysyä, mutta jakelun jatkuvuus ei vahvistu. Muiden seurakunnan alueiden päivystykset on eritelty järjestäjän sivulla.",
+    "Saarijärven kaupungin ruokakeräys 13.12. on kertaluonteinen keräys, ei avustuspalvelu."
+  ],
+  "deduplication": "Petäjäveden SPR-ruokajako säilytetään aiemmassa 2026-12-03 aineistossa. Muita uusia hyväksyttyjä tietueita ei syntynyt tässä ajossa.",
+  "next_checkpoint": "Keski-Suomi / Saarijärvi / Ruoka-apu; jatka Saarijärven kategoriat aakkosjärjestyksessä Kotiapu, Vaatteet, Tavarat, Raha, Asuminen; sitten Toivakka / Ruoka-apu."
+}
