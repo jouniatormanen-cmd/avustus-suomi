@@ -1,0 +1,189 @@
+{
+  "project": "Avustus Suomi",
+  "checked_at": "2026-12-05",
+  "region": "Keski-Suomi",
+  "scope": {
+    "Toivakka": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Uurainen": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ]
+  },
+  "accepted": [],
+  "unverified": [
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "name": "Jyväskylän seurakunnan Toivakan yhteisöruokailu ja diakonia-avun elintarvikkeet",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Toivakan lähikirkkoalue",
+      "regular_time": "Ei vielä vahvistettua vuoden 2026 säännöllistä aikataulua; kirkkoneuvosto päätti 25.11.2026 rahoittaa yhteisöruokailuja ja diakonia-avun elintarvikkeita vuosina 2027–2028",
+      "free_and_conditions": "Päätöksen mukaan toiminta rahoitetaan testamenttivaroista, mutta palvelun toteutus, avoimuus, ehdot ja maksuttomuus eivät vielä ilmene palvelukohtaisesti",
+      "contact": "Diakoni Elina Sarlund 040 716 4221; Salomonin tie 8, 41660 Toivakka",
+      "source": "https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695 ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Kotiapu",
+      "name": "Toivakan alueen mahdollinen maksuton kotiapu",
+      "organizer": "Ei vahvistettu",
+      "place": "Toivakka",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Kunnan ja hyvinvointialueen lähteistä ei löytynyt tämän rajauksen mukaista maksutonta käytännön kotiapupalvelua; seurakunnan diakoniatyön kotikäyntien tarkoitus ei ole kodinhoito",
+      "contact": "Toivakan hyvinvointipalvelujen ohjaus: Keski-Suomen hyvinvointialue; seurakunnan diakoni Elina Sarlund 040 716 4221",
+      "source": "https://www.toivakka.fi/sosiaali-ja-terveyspalvelut/ ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Vaatteet",
+      "name": "Toivakan alueen mahdollinen lahjoitusvaateapu",
+      "organizer": "Ei vahvistettu",
+      "place": "Toivakka",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Ei löytynyt järjestäjän ensisijaista lähdettä, joka vahvistaisi säännöllisen maksuttoman jakelun ja ehdot",
+      "contact": "Jyväskylän seurakunnan diakoni Elina Sarlund 040 716 4221",
+      "source": "https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Tavarat",
+      "name": "Toivakan alueen mahdollinen lahjoitustavara-apu",
+      "organizer": "Ei vahvistettu",
+      "place": "Toivakka",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Ei löytynyt järjestäjän ensisijaista lähdettä, joka vahvistaisi säännöllisen maksuttoman jakelun ja ehdot",
+      "contact": "Jyväskylän seurakunnan diakoni Elina Sarlund 040 716 4221",
+      "source": "https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Raha",
+      "name": "Jyväskylän seurakunnan Toivakan alueen diakonia-avustus",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Toivakka",
+      "regular_time": "Ajanvarauksella; ei säännöllistä jakeluaikaa",
+      "free_and_conditions": "Seurakunnan diakoniatyö on maksutonta, mutta Toivakan alueen rahallisen avun tarkat myöntämisehdot ja jatkuvuus eivät vahvistu; yleinen diakonia-apu voi olla kriisiluonteista",
+      "contact": "Elina Sarlund 040 716 4221",
+      "source": "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta Toivakassa",
+      "organizer": "Ei vahvistettu",
+      "place": "Toivakka",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Kunnan sosiaali- ja terveyspalvelusivu ohjaa hyvinvointialueen palveluihin ja Pyydä apua -kanavaan, mutta erillistä asumisneuvontapalvelua ei vahvistettu",
+      "contact": "Keski-Suomen hyvinvointialueen Pyydä apua -kanava",
+      "source": "https://www.toivakka.fi/sosiaali-ja-terveyspalvelut/",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Ruoka-apu",
+      "name": "Uuraisten seurakunnan ruoka-apu ennakoimattomissa tilanteissa",
+      "organizer": "Uuraisten seurakunta",
+      "place": "Uuraisten seurakuntakoti, Topintie 1, 41230 Uurainen; diakonian vastaanotto",
+      "regular_time": "Ajanvarauksella; säännöllistä ruokakassijakelun aikataulua ei julkaista",
+      "free_and_conditions": "Seurakunta vahvistaa ruoka-avun ennakoimattomiin tilanteisiin, mutta pääsääntöisesti kertaluonteisen avustamisen yhteydessä; ei säännöllinen jakelupalvelu",
+      "contact": "Diakoni Henna Parhiala 040 869 8730, henna.parhiala@evl.fi",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Vaatteet",
+      "name": "Mahdollinen seurakunnan vaateapu",
+      "organizer": "Uuraisten seurakunta",
+      "place": "Uurainen",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Nykyiseltä järjestäjän sivulta ei löytynyt säännöllistä vaatejakelua tai saatavuustietoa; joululahjakeräys on kausiluonteinen ja rajattu pois",
+      "contact": "Henna Parhiala 040 869 8730",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia ; https://www.uuraistenseurakunta.fi/apua-ja-tukea",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Tavarat",
+      "name": "Mahdollinen seurakunnan tavara-apu",
+      "organizer": "Uuraisten seurakunta",
+      "place": "Uurainen",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Nykyiseltä järjestäjän sivulta ei löytynyt säännöllistä kodintavaroiden jakelua tai saatavuustietoa",
+      "contact": "Henna Parhiala 040 869 8730",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta",
+      "organizer": "Ei vahvistettu",
+      "place": "Uurainen",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Kunnan sivu tarjoaa ikäihmisille palveluohjausta ja kotikäyntiä palvelutarpeen arvioimiseksi, mutta ei asumisneuvontaa asumisen ongelmiin; erillistä asumisneuvontaa ei vahvistettu",
+      "contact": "Uuraisten vanhuspalvelut; kunnan yhteystiedot",
+      "source": "https://uurainen.fi/sosiaali-ja-terveyspalvelut/ikaihmiset/ennaltaehkaiseva-tyo-ja-arjen-tukeminen/",
+      "checked_at": "2026-12-05"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Uurainen",
+      "category": "Raha",
+      "name": "Uuraisten seurakunnan taloudellinen diakonia-apu",
+      "reason": "Järjestäjä vahvistaa avustamisen olevan pääsääntöisesti kertaluontoista, akuuttiin hätätilanteeseen tarkoitettua ja harkinnanvaraista. Ei jatkuva palvelu tämän rekisterin rajauksessa.",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Ruoka-apu",
+      "name": "Uuraisten seurakunnan tiistailounas",
+      "reason": "Ateria maksaa 5 euroa, lapsilta 2 euroa. Maksullinen ruokailu suljetaan pois; lounaan jälkeinen bingo on maksuton mutta ei avustuspalvelu.",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Ruoka-apu",
+      "name": "Uuraisten seurakunnan Yhteinen aamu",
+      "reason": "Säännöllinen torstaitoiminta ja aamupala mainitaan, mutta maksuttomuutta ei vahvisteta järjestäjän yleisellä sivulla; yksittäisiä tapahtumasivuja ei tulkita todisteeksi pysyvästi maksuttomasta palvelusta.",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Vaatteet",
+      "name": "Lahja Lapselle -keräys",
+      "reason": "Joulun kausiluonteinen lahjakeräys, ei jatkuva vaatepalvelu.",
+      "source": "https://www.uuraistenseurakunta.fi/tapahtumat/2026-12-01/perinteinen-lahja-lapselle-kerays-uuraisilla",
+      "checked_at": "2026-12-05"
+    }
+  ],
+  "notes": [
+    "Toivakan ruoka-avun kannalta olennainen uusi tieto: Jyväskylän seurakunnan kirkkoneuvosto päätti 25.11.2026 rahoittaa Toivakan ja Joutsa-Leivonmäen yhteisöruokailuja sekä diakonia-avun elintarvikkeita 4 000 eurolla vuosittain vuosille 2027–2028. Päätös ei vielä yksin vahvista palvelun käynnistymispäivää, jakeluaikoja tai ehtoja.",
+    "Uuraisten vanhat kuntatiedotteet (2022 ja aiemmat) sisältävät EU-ruokakassien jakelua keskiviikkoisin, mutta tätä aikataulua ei löytynyt nykyiseltä seurakunnan sivulta. Vanhaa aikataulua ei siirretty aktiiviseksi palveluksi.",
+    "Uuraisten seurakunnan nykyinen diakoniasivu vahvistaa taloudellisen tuen ja ruoka-avun ennakoimattomiin tilanteisiin, mutta avustaminen on pääsääntöisesti kertaluontoista.",
+    "Uuraisten kunnan ikäihmisten palveluohjaus ja palvelutarpeen arviointiin liittyvä kotikäynti eivät ole käytännön kotiapua eivätkä asumisneuvontaa."
+  ],
+  "next_checkpoint": "Keski-Suomi / Viitasaari / Ruoka-apu",
+  "public_site_changed": false,
+  "main_registry_changed": false
+}
