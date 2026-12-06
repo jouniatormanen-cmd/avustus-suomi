@@ -68,6 +68,18 @@
       "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911",
       "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
       "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Asuminen",
+      "name": "Vanhustyön keskusliiton maksuton asuntojen korjausneuvonta",
+      "organizer": "Vanhustyön keskusliitto; palvelun paikallinen yhteys Äänekoskella",
+      "place": "Keski-Suomi; alueellinen korjausneuvoja Äänekoskella, Jouhikkokuja 6, 44100 Äänekoski",
+      "regular_time": "Puhelinneuvonta arkisin klo 9–15 valtakunnallisesta numerosta 09 350 860 13; alueellinen neuvoja tavoitettavissa yhteystietojen kautta",
+      "free_and_conditions": "Maksuton yli 65-vuotiaille. Neuvoja arvioi asunnon korjaus- ja muutostarpeita ja auttaa korjausavustusten hakemisessa. Itse remontti ja sen kustannukset jäävät asiakkaalle.",
+      "contact": "Keski-Suomen korjausneuvoja Jukka Lampi, 0400 162 494, jukka.lampi@vtkl.fi",
+      "source": "https://www.aanekoski.fi/asuminen-ja-ymparisto/asumisen-palvelut/korjaus-ja-energianneuvonta ; https://www.aanekoski.fi/asuminen-ja-ymparisto/asumisen-palvelut/korjaus-ja-energianneuvonta/VTKL_korjausneuvojat_henkkoht_Jukka_Lampi.pdf",
+      "checked_at": "2026-12-06"
     }
   ],
   "unverified": [
