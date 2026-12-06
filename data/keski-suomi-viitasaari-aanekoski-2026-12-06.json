@@ -1,0 +1,164 @@
+{
+  "project": "Avustus Suomi",
+  "checked_at": "2026-12-06",
+  "region": "Keski-Suomi",
+  "scope": {
+    "Viitasaari": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Äänekoski": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ]
+  },
+  "accepted": [
+    {
+      "municipality": "Viitasaari",
+      "category": "Ruoka-apu",
+      "name": "Viitasaaren seurakunnan ruokajako ja Eväsreppu",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Takatasku, seurakuntatalon alakerta, Viitasaari",
+      "regular_time": "Maanantaisin klo 9–10; perjantaisin Eväsreppu klo 9.30–11",
+      "free_and_conditions": "Kauppojen lahjoittamaa ylijäämäruokaa maksutta. Perjantain aamupala maksuton ja kaikille avoin; ruokajakelun yhteydessä myös pakasteita ja muita elintarvikkeita. Myös diakoniatoimistosta voi kysyä ruokaa.",
+      "contact": "Diakonissa Anneli Palonen 050 5884 906, anneli@evl.fi; diakoni Heidi Syvänen 050 5884 911, heidi@evl.fi",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Vaatteet",
+      "name": "Viitasaaren seurakunnan Takataskun ilmaiskirpputori – vaatteet ja kengät",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Takatasku, seurakuntatalon alakerta, Viitasaari",
+      "regular_time": "Perjantaisin klo 9.30–11 Eväsrepun yhteydessä; muulloin sopimuksen mukaan",
+      "free_and_conditions": "Vaatteita ja kenkiä jaetaan maksutta kaikenikäisille. Säännöllinen viikoittainen aukiolo vahvistettu.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Tavarat",
+      "name": "Viitasaaren seurakunnan Takataskun ilmaiskirpputori – kodin tarvikkeet ja huonekalut",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Takatasku, seurakuntatalon alakerta; huonekalut erillisessä varastossa, Viitasaari",
+      "regular_time": "Perjantaisin klo 9.30–11; muulloin sopimuksen mukaan",
+      "free_and_conditions": "Kodin tarvikkeita ja tarvitseville huonekaluja maksutta. Saatavuus riippuu lahjoituksista.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Raha",
+      "name": "Viitasaaren seurakunnan diakonian aineellisen avun maksukortit",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Diakoniatoimisto, Viitasaari",
+      "regular_time": "Henkilökohtaisissa tapaamisissa; päivystys maanantaisin ja torstaisin klo 9–11",
+      "free_and_conditions": "Pieni erä maksukortteja vähävaraisille. Harkinnanvarainen; elämäntilanne ja talous kartoitetaan ensin. Ensisijainen yhteys sosiaalitoimeen/toimeentulotukeen.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Viitasaari",
+      "category": "Kotiapu",
+      "name": "Viitasaaren seurakunnan kotikäynnit",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Viitasaari",
+      "regular_time": "Sovitaan pyynnöstä",
+      "free_and_conditions": "Kotikäynnit vahvistettu, mutta ne ovat diakoniatyön kohtaamis- ja tukikäyntejä; käytännön kodinhoitoa, siivousta tai asiointiapua ei luvata.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta",
+      "organizer": "Ei vahvistettu",
+      "place": "Viitasaari",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Erillistä maksutonta asumisneuvontaa ei vahvistettu. Hyvinvointialueen perhepalvelut ja ikääntyneiden palveluohjaus eivät sellaisenaan ole asumisneuvontaa.",
+      "contact": "Keski-Suomen hyvinvointialueen palveluohjaus",
+      "source": "https://www.hyvaks.fi/asiointi/kunnat/viitasaari",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Kotiapu",
+      "name": "Äänekosken diakoniatyön kotikäynnit",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Äänekoski, Suolahti, Sumiainen ja Konginkangas",
+      "regular_time": "Sovitaan diakoniatyöntekijän kanssa",
+      "free_and_conditions": "Kotikäynnit ja keskusteluapu vahvistettu, mutta varsinaista kodinhoitoa tai siivousapua ei kuvata. Ei hyväksytä käytännön kotiapuna.",
+      "contact": "Oman alueen diakoniatyöntekijä seurakunnan yhteystietosivun kautta",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Vaatteet",
+      "name": "Mahdollinen seurakunnan vaateapu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Äänekoski ja seurakunnan lähialueet",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Säännöllistä maksutonta vaatejakelua ei vahvistettu ensisijaiselta sivulta.",
+      "contact": "Alueen diakoniatyöntekijä",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Tavarat",
+      "name": "Äänekosken seurakunnan aineellinen apu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Äänekoski ja lähialueet",
+      "regular_time": "Henkilökohtaisen diakoniatapaamisen kautta",
+      "free_and_conditions": "Aineellinen apu vahvistettu yleisellä tasolla, mutta erillistä jatkuvaa tavarajakelua ja saatavuusluetteloa ei ilmoiteta.",
+      "contact": "Alueen diakoniatyöntekijä",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Viitasaari",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu",
+      "reason": "Palvelu on hyvinvointialueen järjestämä sosiaalipalvelu, jonka maksuperusteet voivat johtaa asiakasmaksuun; maksutonta yleispalvelua ei voi hyväksyä.",
+      "source": "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-myontamisperusteet-ja-maksut-yhtenaistyvat",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu",
+      "reason": "Hyvinvointialueen lapsiperheiden kotipalvelu on maksullinen tulosidonnaisin perustein; rajattu pois maksuttomien palveluiden rekisteristä.",
+      "source": "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-myontamisperusteet-ja-maksut-yhtenaistyvat",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "notes": [
+    "Viitasaaren seurakunnan nykyinen ensisijainen sivu vahvistaa viikoittaisen maksuttoman ruokajaon, Eväsrepun, ilmaiskirpputorin sekä aineellisen avun maksukortit. Aiemmin raportoidut samat palvelut deduplikoidaan aiempaan aineistoon; tämä erä täsmentää ja vahvistaa palvelukohtaiset tiedot.",
+    "Äänekosken ruokapankin aiemmin hyväksytty palvelutietue tarkistettiin uudelleen: maksuton jakelu ke ja pe klo 9–11.30, Kauppakatu 12. Ruokapankkilähete edellyttää ensin diakoniatoimistossa asiointia ja taloustilanteen selvittämistä.",
+    "Äänekosken seurakunnan taloudellinen/aineellinen apu on harkinnanvaraista ja edellyttää ensin yhteiskunnan perusturvan selvittämistä. Aiempi hyväksyntä säilytetään vain jos rekisterissä oleva tietue kuvaa oikein palvelun jatkuvuuden ja ehdot; tässä erässä ei luoda duplikaattia.",
+    "Äänekosken kaupungin sivulla kuvattu Vanhustyön keskusliiton korjausneuvonta on maksuton yli 65-vuotiaille ja auttaa asunnon muutostarpeiden arvioinnissa sekä korjausavustusten hakemisessa. Remonttikulut maksaa asiakas. Palvelu voidaan luokitella Asuminen-kategoriaan rajattuna neuvontana.",
+    "Viitasaarella diakoniatyön kotikäynti ei ole sama asia kuin kotiapu. Äänekoskella seurakunnan kotikäynnit eivät myöskään osoita kodinhoitopalvelua.",
+    "Tarkistuspäivä kaikille tämän erän tiedoille: 2026-12-06."
+  ],
+  "next_checkpoint": "Keski-Suomi / Äänekoski / Kotiapu; tämän jälkeen Äänekoski / Vaatteet, Tavarat, Raha ja Asuminen. Viitasaari on käsitelty kaikissa kuudessa kategoriassa, mutta vain neljässä löytyi tässä tarkistuksessa hyväksyttävä palvelukuvaus.",
+  "public_site_changed": false,
+  "main_registry_changed": false
+}
