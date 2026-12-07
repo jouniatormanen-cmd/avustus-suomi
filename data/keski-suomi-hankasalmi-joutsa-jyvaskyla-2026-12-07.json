@@ -1,0 +1,287 @@
+{
+  "project": "Avustus Suomi",
+  "checked_at": "2026-12-07",
+  "region": "Keski-Suomi",
+  "scope": {
+    "Äänekoski": [
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Hankasalmi": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Joutsa": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ],
+    "Jyväskylä": [
+      "Ruoka-apu",
+      "Kotiapu",
+      "Vaatteet",
+      "Tavarat",
+      "Raha",
+      "Asuminen"
+    ]
+  },
+  "accepted": [
+    {
+      "municipality": "Hankasalmi",
+      "category": "Ruoka-apu",
+      "name": "Hankasalmen seurakunnan harkinnanvarainen ruokalahjakortti",
+      "organizer": "Hankasalmen seurakunta",
+      "place": "Diakoniatoimisto, Pappilantie 5, 41520 Hankasalmi",
+      "regular_time": "Diakoniapäivystyksen soittoaika ma–pe klo 9–10; tapaaminen sovitaan",
+      "free_and_conditions": "Diakonian talousselvityksen jälkeen voidaan myöntää ruokalahjakortti tai taloudellista tukea laskuihin. Harkinnanvarainen; hakijan tilitiedot ja Kelan päätökset tarvitaan nähtäväksi. Ei automaattinen etuus.",
+      "contact": "Diakoni Kari Mouhu 040 844 2225, kari.mouhu@evl.fi",
+      "source": "https://www.hankasalmenseurakunta.fi/diakonia-ja-auttaminen",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Hankasalmi",
+      "category": "Raha",
+      "name": "Hankasalmen seurakunnan harkinnanvarainen taloudellinen diakonia-apu",
+      "organizer": "Hankasalmen seurakunta",
+      "place": "Diakoniatoimisto, Pappilantie 5, 41520 Hankasalmi",
+      "regular_time": "Diakoniapäivystyksen soittoaika ma–pe klo 9–10; tapaaminen sovitaan",
+      "free_and_conditions": "Tuloselvityksen perusteella voidaan myöntää tukea laskuihin tai ruokalahjakortti. Hakijan tilitiedot ja Kelan päätökset tarkistetaan. Harkinnanvarainen, ei suoraan hakijan tilille maksettava yleinen etuus.",
+      "contact": "Diakoni Kari Mouhu 040 844 2225, kari.mouhu@evl.fi",
+      "source": "https://www.hankasalmenseurakunta.fi/diakonia-ja-auttaminen",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Joutsa",
+      "category": "Kotiapu",
+      "name": "Jyväskylän seurakunnan Pikkuhelppi – Joutsa-Leivonmäen alue",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Perheen koti, piha, puisto tai seurakunnan tilat Joutsan ja Leivonmäen alueella",
+      "regular_time": "Sovitaan arkisin perheen ja lastenohjaajan kesken; noin 2 tuntia kerrallaan, enintään 3 kertaa puolessa vuodessa",
+      "free_and_conditions": "Maksuton lastenhoitoapu perheille. Ei edellytä erityistä syytä; lapsen hoito sovitaan lastenohjaajan kanssa. Rajattu lastenhoitoon, ei kodinhoitoon tai siivoukseen.",
+      "contact": "Lastenohjaaja Milja Urkko 050 385 5430, Jousitie 25, 19650 Joutsa",
+      "source": "https://www.jyvaskylanseurakunta.fi/fi/pikkuhelppi ; https://www.jyvaskylanseurakunta.fi/tule-mukaan/lapsille-ja-lapsiperheille/alueet/joutsa-leivonmaki/muu-toiminta",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Ruoka-apu",
+      "name": "Ruoka-apu Lyydia – maksuton ruokakassijakelu",
+      "organizer": "Jyväskylän Suvanto ry yhteistyössä Jyväskylän kaupungin, seurakunnan ja järjestöjen kanssa",
+      "place": "Seppälä, Ahjokatu 16 sekä satelliittijakelupisteet Keltinmäessä, Kortepohjassa, Vaajakoskella, Säynätsalossa, Korpilahdella, Tikkakoskella, keskustassa ja Kuokkalassa",
+      "regular_time": "Seppälässä viikoittain keskiviikkoisin klo 11–13; satelliittipisteissä pääosin parillisen tai parittoman viikon mukaiset erikseen ilmoitetut ajat",
+      "free_and_conditions": "Ruokakassi maksuton. Ruokakassin hakemiseen tarvitaan seurakunnan diakoniatyöntekijän myöntämä määräaikainen ruokaseteli; tilanteen arviointi tapaamisessa. Sisältö riippuu ruokalahjoituksista.",
+      "contact": "Ruoka-apuyhteistyö: Kirsi Lepoaho 050 521 5416, Vapaudenkatu 47, 40101 Jyväskylä; ruokaseteli oman alueen diakoniatyöntekijältä",
+      "source": "https://www.jyvaskylanseurakunta.fi/fi/apua-ja-tukea/diakoniasta-apua-arkeen/ruoka-apu",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Kotiapu",
+      "name": "Jyväskylän seurakunnan Pikkuhelppi",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Perheen koti, piha, puisto tai seurakunnan tilat Jyväskylän eri lähikirkkoalueilla",
+      "regular_time": "Sovitaan arkisin perheen ja alueen lastenohjaajan kanssa; noin 2 tuntia kerrallaan, enintään 3 kertaa puolessa vuodessa",
+      "free_and_conditions": "Maksuton lastenhoitoapu perheille. Erityistä syytä ei vaadita. Rajattu lastenhoitoon, ei siivoukseen tai kodinhoitoon.",
+      "contact": "Alueen lastenohjaaja; keskitetty yhteys Ritva Parkkali 050 549 7013",
+      "source": "https://www.jyvaskylanseurakunta.fi/fi/pikkuhelppi",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Raha",
+      "name": "Jyväskylän seurakunnan harkinnanvarainen taloudellinen diakonia-apu",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Oman lähikirkkoalueen diakoniatyön vastaanotto",
+      "regular_time": "Ajanvarauksella oman alueen diakoniatyöntekijälle",
+      "free_and_conditions": "Diakoniatyö on maksutonta eikä edellytä kirkon jäsenyyttä. Taloudellinen apu on tarkoitettu akuuttiin hätätilanteeseen; asiakkaan tilanne ja taloustiedot arvioidaan tapaamisessa. Ei automaattinen tai säännöllinen tulonsiirto.",
+      "contact": "Oman lähikirkkoalueen diakoniatyöntekijä; yhteystiedot seurakunnan diakonia ja auttaminen -sivulla",
+      "source": "https://www.jyvaskylanseurakunta.fi/apua-ja-tukea/diakoniasta-apua-arkeen",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Asuminen",
+      "name": "Jyväskylän kaupungin maksuton asumisen neuvonta",
+      "organizer": "Jyväskylän kaupunki",
+      "place": "Puhelin- ja sähköpostineuvonta; walk-in-vastaanottoja eri kaupungin toimipisteissä",
+      "regular_time": "Puhelin arkisin klo 9–15, 014 569 7000; sähköposti asumisenneuvonta@jyvaskyla.fi",
+      "free_and_conditions": "Maksuton ja luottamuksellinen kaikille Jyväskylässä asuville asumismuodosta riippumatta. Apua mm. asunnon etsintään, hakemuksiin, asumistukiin, vuokranmaksuvaikeuksiin ja vuokralaisen ja vuokranantajan erimielisyyksiin.",
+      "contact": "014 569 7000; asumisenneuvonta@jyvaskyla.fi",
+      "source": "https://www.jyvaskyla.fi/asuminen-rakentaminen-ja-liikenne/asuminen/asumisneuvonta",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Äänekoski",
+      "category": "Kotiapu",
+      "name": "Seurakunnan kotikäynnit",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Äänekoski, Suolahti, Sumiainen ja Konginkangas",
+      "regular_time": "Sovitaan työntekijän kanssa",
+      "free_and_conditions": "Kotikäynnit ja keskusteluapu vahvistuvat, mutta käytännön kodinhoitoa, siivousta tai asiointiapua ei kuvata.",
+      "contact": "Alueen diakoniatyöntekijä",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Vaatteet",
+      "name": "Mahdollinen seurakunnan vaateapu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Äänekoski ja lähialueet",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Säännöllistä maksutonta vaatejakelua ei vahvistettu.",
+      "contact": "Alueen diakoniatyöntekijä",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Tavarat",
+      "name": "Seurakunnan aineellinen apu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Äänekoski ja lähialueet",
+      "regular_time": "Henkilökohtaisen diakoniatapaamisen kautta",
+      "free_and_conditions": "Aineellinen apu yleisellä tasolla vahvistuu, mutta jatkuvaa tavarajakelua ei ole eritelty.",
+      "contact": "Alueen diakoniatyöntekijä",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Raha",
+      "name": "Seurakunnan taloudellinen diakonia-apu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Diakoniatoimistot Äänekoskella, Suolahdessa, Sumiaisissa ja Konginkankaalla",
+      "regular_time": "Alueellisten päivystysten ja ajanvarausten mukaan",
+      "free_and_conditions": "Harkinnanvaraista aineellista apua; erillistä jatkuvaa palvelua ei hyväksytä ilman tarkempaa palvelukohtaista ehtojen kuvausta.",
+      "contact": "Oman alueen diakoniatyöntekijä",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Hankasalmi",
+      "category": "Kotiapu",
+      "name": "Diakonian kotikäynnit",
+      "organizer": "Hankasalmen seurakunta",
+      "place": "Hankasalmi",
+      "regular_time": "Sovitaan pyynnöstä",
+      "free_and_conditions": "Kotikäynnit on vahvistettu keskustelu- ja hengelliseksi tueksi, ei kodinhoidoksi tai siivoukseksi.",
+      "contact": "Kari Mouhu 040 844 2225",
+      "source": "https://www.hankasalmenseurakunta.fi/apua-ja-tukea",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Hankasalmi",
+      "category": "Asuminen",
+      "name": "Maksuton asumisneuvonta",
+      "organizer": "Ei vahvistettu",
+      "place": "Hankasalmi",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Erillistä maksutonta asumisneuvontaa ei vahvistettu.",
+      "contact": "Kunnan palveluohjaus",
+      "source": "https://www.hankasalmi.fi/",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Joutsa",
+      "category": "Ruoka-apu",
+      "name": "Joutsa-Leivonmäen yhteisöruokailujen ja elintarvikeavustusten tuleva rahoitus",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Joutsa ja Leivonmäki",
+      "regular_time": "Rahoituspäätös koskee vuosia 2027–2028; toteutuksen aikataulu ei vahvistettu",
+      "free_and_conditions": "Kirkkoneuvosto päätti 25.11.2026 vuosittaisesta 4 000 euron tuesta yhteisöruokailuihin ja diakonia-avun elintarvikkeisiin. Ei vielä hyväksyttävä aktiivisena palveluna.",
+      "contact": "Nina Siitari 040 508 7023, Jousitie 25, Joutsa",
+      "source": "https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Joutsa",
+      "category": "Ruoka-apu",
+      "name": "Syödään yhdessä / Ystäväruoka",
+      "organizer": "Jyväskylän seurakunta / Joutsa-Leivonmäen lähikirkkoalue",
+      "place": "Itä-Päijänteen Vapaaseurakunnan tila, Yhdystie 1, Joutsa; Leivonmäen seurakuntatalo",
+      "regular_time": "Vuoden 2026 ilmoitetuissa ruokailuissa aikuisen maksu 3 euroa; maksullinen, ei hyväksytä",
+      "free_and_conditions": "Aikuisille maksullinen ruokailu, lapset maksutta. Maksullinen palvelu rajataan pois.",
+      "contact": "Nina Siitari 040 508 7023",
+      "source": "https://www.jyvaskylanseurakunta.fi/tule-mukaan/lapsille-ja-lapsiperheille/alueet/joutsa-leivonmaki/muu-toiminta",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Joutsa",
+      "category": "Raha",
+      "name": "Diakoniatyön taloudellinen apu",
+      "organizer": "Jyväskylän seurakunta, Joutsa-Leivonmäen lähikirkkoalue",
+      "place": "Jousitie 25, Joutsa",
+      "regular_time": "Ajanvarauksella",
+      "free_and_conditions": "Diakoniatyön tuki on maksutonta yleisellä tasolla, mutta Joutsan alueen rahallisen avun ehdot ja käytäntö eivät vielä riittävän täsmällisesti vahvistuneet.",
+      "contact": "Nina Siitari 040 508 7023",
+      "source": "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Vaatteet",
+      "name": "Maksuton vaatejakelu",
+      "organizer": "Ei vahvistettu",
+      "place": "Jyväskylä",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Tämän tarkistuksen ensisijaisista lähteistä ei löytynyt riittävästi näyttöä jatkuvasta maksuttomasta jakelusta.",
+      "contact": "Ei vahvistettu",
+      "source": "https://www.jyvaskylanseurakunta.fi/apua-ja-tukea/diakoniasta-apua-arkeen",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Tavarat",
+      "name": "Maksuton kodintavaroiden jakelu",
+      "organizer": "Ei vahvistettu",
+      "place": "Jyväskylä",
+      "regular_time": "Ei vahvistettu",
+      "free_and_conditions": "Tämän tarkistuksen ensisijaisista lähteistä ei löytynyt riittävästi näyttöä jatkuvasta maksuttomasta jakelusta.",
+      "contact": "Ei vahvistettu",
+      "source": "https://www.jyvaskylanseurakunta.fi/apua-ja-tukea/diakoniasta-apua-arkeen",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Hankasalmi",
+      "category": "Vaatteet ja Tavarat",
+      "name": "Lähetyksen kirpputori ja Lähimmäisen kammari",
+      "reason": "Järjestäjän sivu kertoo tuotteiden myynnistä; kyse ei ole maksuttomasta vaate- tai tavarajaosta. Auki ma–la klo 10–14, Keskustie 35.",
+      "source": "https://www.hankasalmenseurakunta.fi/lahetyksen-kirpputori-ja-lahimmaisen-kammari",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "municipality": "Joutsa",
+      "category": "Ruoka-apu",
+      "name": "Syödään yhdessä / Ystäväruoka",
+      "reason": "Aikuisilta peritään 3 euroa; ei täytä maksuttomuusehtoa.",
+      "source": "https://www.jyvaskylanseurakunta.fi/tule-mukaan/lapsille-ja-lapsiperheille/alueet/joutsa-leivonmaki/muu-toiminta",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "notes": [
+    "Äänekosken kaikki kuusi kategoriaa oli jo 6.12. aineistossa käyty läpi. Tässä ajossa viisi jäljellä ollutta kategoriaa täsmennettiin uudelleen; uutta hyväksyttyä tietuetta ei lisätty. Ruokapankki ja korjausneuvonta säilyvät aiempina hyväksyttyinä tietueina.",
+    "Keski-Suomen kunta-aakkostus oli aiemmissa jatkomuistioissa virheellinen: Hankasalmi, Joutsa, Jyväskylä ja useita muita kuntia oli ohitettu ennen Kivijärveä. Kuntaliiton ajantasaisen kuntaluettelon mukaan Keski-Suomessa on 22 kuntaa. Kuntajono korjataan, eikä aiempaa keskeneräistä työtä merkitä valmiiksi.",
+    "Hankasalmen kirpputori on maksullinen käytettyjen tavaroiden myymälä; sitä ei saa esittää maksuttomana avustuksena. Hankasalmen diakoniatyön talousselvityksen jälkeen myönnettävä ruokalahjakortti ja laskuapu ovat erilliset kategoriat.",
+    "Joutsan yhteisöruokailujen 2027–2028 rahoitus on tuleva päätös, ei vielä aktiivinen palvelu. Aikuisille maksulliset vuoden 2026 ruokailut rajattiin pois.",
+    "Jyväskylän ruoka-apu Lyydia edellyttää diakoniatyöntekijän määräaikaista ruokaseteliä. Jyväskylän asumisneuvonta on maksuton kaikille kaupungissa asuville. Pikkuhelppi on rajattu maksuttomaan lastenhoitoapuun.",
+    "Tarkistuspäivä kaikille tämän erän tiedoille: 2026-12-07."
+  ],
+  "next_checkpoint": "Keski-Suomi / Hankasalmi / Kotiapu; Hankasalmen Ruoka-apu ja Raha on hyväksytty, Vaatteet ja Tavarat poissuljettu maksullisena kirpputorina, Asuminen vahvistamaton. Tämän jälkeen Joutsa, Jyväskylä, Jämsä ja Kannonkoski kuntajonon aakkosjärjestyksessä; tarkista jokaisessa kaikki kuusi kategoriaa. Äänekosken kaikki kuusi kategoriaa on tämän aineiston ja 2026-12-06 aineiston perusteella käsitelty, mutta aiemmat hyväksytyt tietueet on deduplikoitava päärekisteriin.",
+  "public_site_changed": false,
+  "main_registry_changed": false
+}
