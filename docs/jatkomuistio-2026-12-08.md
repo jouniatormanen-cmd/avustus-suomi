@@ -5,14 +5,18 @@ Edellinen 7.12. muistio luettiin GitHubista. Aloituskohta oli Keski-Suomi / Hank
 
 Tässä ajossa tarkistettiin Hankasalmen jäljellä olevat kategoriat sekä Joutsan, Jyväskylän ja Jämsän kuuden kategorian palveluja järjestäjien ensisijaisista lähteistä. Hakutulos ei merkitse, että kaikkien kuntien kaikki kategoriat olisivat valmiit.
 
-## Uudet hyväksytyt tietueet
+## Uusi hyväksytty tietue
+- Jämsä / Ruoka-apu: Jämsän seurakunnan lahjoitusruoan jakelu Jämsän diakoniatoimistossa ti ja to klo 9–11 sekä Jämsänkosken toimistossa ke ja pe klo 9–11. https://www.jamsanseurakunta.fi/apua-ja-tukea/diakonia/lahjoitusruuan-jakelu
+
+## Aiemmin hyväksytyt, ei uudelleen lisättävät tietueet
+- Joutsa / Kotiapu: Pikkuhelppi oli jo hyväksytty 7.12. aineistossa; tarkistettiin nykyinen järjestäjäsivu.
+- Jyväskylä / Ruoka-apu, Kotiapu, Raha ja Asuminen olivat jo 7.12. aineistossa; niitä ei kopioitu tähän erään.
+
+## Aiemmin hyväksytyt tietueet (ei uusia)
 - Joutsa / Kotiapu: Jyväskylän seurakunnan Pikkuhelppi, maksuton lastenhoito arkisin sopimuksen mukaan, noin 2 tuntia, enintään 3 kertaa puolessa vuodessa. Milja Urkko 050 385 5430. https://www.jyvaskylanseurakunta.fi/tule-mukaan/lapsille-ja-lapsiperheille/alueet/joutsa-leivonmaki/muu-toiminta
-- Jyväskylä / Ruoka-apu: Ruoka-apu Lyydia, maksuton ruokakassi; Seppälä keskiviikkoisin klo 11–13 ja alueelliset pisteet järjestäjän sivulla. Ruokaseteli oman alueen diakoniatyöntekijän arvioinnin jälkeen. Kirsi Lepoaho 050 521 5416. https://www.jyvaskylanseurakunta.fi/fi/apua-ja-tukea/diakoniasta-apua-arkeen/ruoka-apu
-- Jyväskylä / Kotiapu: Pikkuhelppi, maksuton lastenhoito arkisin sopimuksen mukaan, noin 2 tuntia, enintään 3 kertaa puolessa vuodessa. Keskitetty yhteys Ritva Parkkali 050 549 7013. https://www.jyvaskylanseurakunta.fi/fi/pikkuhelppi
-- Jyväskylä / Raha: seurakunnan maksuton, harkinnanvarainen diakonia-apu akuuttiin hätätilanteeseen; taloustilanteen arviointi tapaamisessa. https://www.jyvaskylanseurakunta.fi/apua-ja-tukea/diakoniasta-apua-arkeen
-- Jyväskylä / Asuminen: kaupungin maksuton asumisneuvonta Jyväskylässä asuville, arkisin klo 9–15, 014 569 7000, asumisenneuvonta@jyvaskyla.fi. https://www.jyvaskyla.fi/asuminen-rakentaminen-ja-liikenne/asuminen/asumisneuvonta
+- Jyväskylän neljä aiemmin hyväksyttyä tietuetta säilyvät 7.12. aineistossa; niitä ei lisätä uudelleen.
 - Jämsä / Ruoka-apu: seurakunnan lahjoitusruoan jakelu Jämsän diakoniatoimistossa ti ja to klo 9–11 sekä Jämsänkosken toimistossa ke ja pe klo 9–11. https://www.jamsanseurakunta.fi/apua-ja-tukea/diakonia/lahjoitusruuan-jakelu
-- Jämsä / Asuminen: kaupungin maksuton asumisneuvonta; soitto-/ajanvarausaika ma–ke klo 9–11 ja 13–15. Milja Laakso 050 463 1033, milja.laakso@jamsa.fi. https://jamsa.fi/asuminen-ja-ymparisto/asuminen/asumisenpalvelut/asumisneuvonta/
+- Jämsä / Asuminen: palvelun sisältö ja yhteystiedot vahvistuvat, mutta maksuttomuus ei käy lähteestä yksiselitteisesti ilmi; jätetty vahvistamattomaksi. https://jamsa.fi/asuminen-ja-ymparisto/asuminen/asumisenpalvelut/asumisneuvonta/
 
 ## Vahvistamattomat
 - Hankasalmi: kotikäynnit ovat keskustelu-/hengellistä tukea, eivät kodinhoitoa. Maksutonta jatkuvaa vaate- ja tavarajakelua tai erillistä asumisneuvontaa ei vahvistettu.
