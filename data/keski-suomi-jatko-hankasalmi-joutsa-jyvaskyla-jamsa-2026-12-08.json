@@ -12,71 +12,6 @@
   ],
   "accepted": [
     {
-      "municipality": "Joutsa",
-      "category": "Kotiapu",
-      "name": "Jyväskylän seurakunnan Pikkuhelppi, Joutsa-Leivonmäen lähikirkkoalue",
-      "organizer": "Jyväskylän seurakunta",
-      "place": "Perheen koti, piha, puisto tai seurakunnan tilat Joutsan/Leivonmäen alueella",
-      "regular_time": "Arkisin sopimuksen mukaan; noin 2 tuntia kerrallaan, enintään 3 kertaa puolessa vuodessa",
-      "free": true,
-      "conditions": "Maksuton lastenhoitoapu lapsiperheille; sovitaan lastenohjaajan kanssa",
-      "contact": "Milja Urkko, 050 385 5430; Jousitie 25, Joutsa",
-      "source": "https://www.jyvaskylanseurakunta.fi/tule-mukaan/lapsille-ja-lapsiperheille/alueet/joutsa-leivonmaki/muu-toiminta",
-      "status": "accepted"
-    },
-    {
-      "municipality": "Jyväskylä",
-      "category": "Ruoka-apu",
-      "name": "Ruoka-apu Lyydia",
-      "organizer": "Lyydia ry / Jyväskylän seurakunta ja paikalliset jakelupisteet",
-      "place": "Seppälä, Ahjokatu 16 sekä seurakunnan ilmoittamat alueelliset pisteet",
-      "regular_time": "Seppälä keskiviikkoisin klo 11–13; muissa pisteissä viikoittaiset vuorot järjestäjän sivulla",
-      "free": true,
-      "conditions": "Maksuton ruokakassi; ruokaseteli haetaan oman alueen diakoniatyöntekijältä taloudellisen tilanteen arvioinnin jälkeen; ei edellytä kirkon jäsenyyttä",
-      "contact": "Kirsi Lepoaho, 050 521 5416",
-      "source": "https://www.jyvaskylanseurakunta.fi/fi/apua-ja-tukea/diakoniasta-apua-arkeen/ruoka-apu",
-      "status": "accepted"
-    },
-    {
-      "municipality": "Jyväskylä",
-      "category": "Kotiapu",
-      "name": "Pikkuhelppi",
-      "organizer": "Jyväskylän seurakunta",
-      "place": "Perheen koti, piha, puisto tai seurakunnan tilat Jyväskylän alueella",
-      "regular_time": "Arkisin sopimuksen mukaan; noin 2 tuntia kerrallaan, enintään 3 kertaa puolessa vuodessa",
-      "free": true,
-      "conditions": "Maksuton lastenhoitoapu lapsiperheille; ei yleistä siivous- tai kodinhoitoa",
-      "contact": "Alueen lastenohjaaja; keskitetty yhteys Ritva Parkkali 050 549 7013",
-      "source": "https://www.jyvaskylanseurakunta.fi/fi/pikkuhelppi",
-      "status": "accepted"
-    },
-    {
-      "municipality": "Jyväskylä",
-      "category": "Raha",
-      "name": "Jyväskylän seurakunnan taloudellinen diakonia-apu",
-      "organizer": "Jyväskylän seurakunta",
-      "place": "Oman lähikirkkoalueen diakoniatyöntekijän vastaanotto",
-      "regular_time": "Ajanvarauksella",
-      "free": true,
-      "conditions": "Maksuton ja harkinnanvarainen apu akuuttiin hätätilanteeseen; taloustilanne selvitetään tapaamisessa; ei automaattinen etuus",
-      "contact": "Oman lähikirkkoalueen diakoniatyöntekijä",
-      "source": "https://www.jyvaskylanseurakunta.fi/apua-ja-tukea/diakoniasta-apua-arkeen",
-      "status": "accepted"
-    },
-    {
-      "municipality": "Jyväskylä",
-      "category": "Asuminen",
-      "name": "Jyväskylän kaupungin asumisen neuvonta",
-      "organizer": "Jyväskylän kaupunki",
-      "place": "Jyväskylä; puhelin- ja sähköpostineuvonta",
-      "regular_time": "Arkisin klo 9–15",
-      "free": true,
-      "conditions": "Maksuton Jyväskylässä asuville; apua asunnon etsintään, hakemuksiin, asumistukiin, vuokranmaksuvaikeuksiin ja asumisen ongelmiin",
-      "contact": "014 569 7000; asumisenneuvonta@jyvaskyla.fi",
-      "source": "https://www.jyvaskyla.fi/asuminen-rakentaminen-ja-liikenne/asuminen/asumisneuvonta",
-      "status": "accepted"
-    },
-    {
       "municipality": "Jämsä",
       "category": "Ruoka-apu",
       "name": "Jämsän seurakunnan lahjoitusruoan jakelu",
@@ -87,19 +22,6 @@
       "conditions": "Lahjoitusruoan jakelu diakoniatoimistoissa; hakemisen tarkat asiakaskohtaiset ehdot varmistetaan toimistosta",
       "contact": "Jämsän diakoniatoimisto: Johanna Kovalainen 040 8050 037, Pauliina Tyllilä 040 8050 038, Mari Vainio 040 8050 033; Jämsänkoski: Marjo Leppämäki 040 8050 041",
       "source": "https://www.jamsanseurakunta.fi/apua-ja-tukea/diakonia/lahjoitusruuan-jakelu",
-      "status": "accepted"
-    },
-    {
-      "municipality": "Jämsä",
-      "category": "Asuminen",
-      "name": "Jämsän kaupungin asumisneuvonta",
-      "organizer": "Jämsän kaupunki",
-      "place": "Jämsä; henkilökohtainen käynti, kotikäynti, puhelin tai sähköposti",
-      "regular_time": "Ajanvaraus ja soittoaika ma–ke klo 9–11 ja 13–15; to–pe suljettu",
-      "free": true,
-      "conditions": "Neuvonta vuokralaisille, asunnottomille, pienituloisille ja muille asumisvaikeuksia kohtaaville",
-      "contact": "Milja Laakso, 050 463 1033; milja.laakso@jamsa.fi",
-      "source": "https://jamsa.fi/asuminen-ja-ymparisto/asuminen/asumisenpalvelut/asumisneuvonta/",
       "status": "accepted"
     }
   ],
@@ -147,6 +69,11 @@
         "Raha"
       ],
       "note": "Seurakunnan 2026 talousarvio vahvistaa vastaanotoilla jaettavan ruoka-avun, lahjakortteja ja lahjoitustavaraa, mutta kategorioiden säännölliset jakeluajat, maksuttomuusehdot ja saatavuus pitää yksilöidä ennen erillisiä hyväksyntöjä."
+    },
+    {
+      "municipality": "Jämsä",
+      "category": "Asuminen",
+      "note": "Kaupungin asumisneuvonnan sisältö, soittoajat ja yhteystiedot vahvistuvat kaupungin sivulta, mutta maksuttomuutta ei ilmaista lähteessä yksiselitteisesti; ei hyväksytä ennen maksuttomuuden varmistusta."
     }
   ],
   "excluded": [
@@ -166,8 +93,40 @@
       "reason": "Vaatteet ja tavarat myydään; ei maksuton jakelupalvelu."
     }
   ],
-  "deduplication": "Aiemmat Hankasalmen Ruoka-apu ja Raha, Joutsan Pikkuhelppi sekä Jyväskylän aiemmin hyväksytyt tietueet säilytetään; vain aidosti yksilöidyt uudet tietueet lisätään. Ei kopioida samoja palveluja uudelleen.",
-  "next_checkpoint": "Keski-Suomi / Jämsä / Kotiapu (täsmennä ensin seurakunnan 2026 vastaanottojen vaate- ja tavara-avun ehdot); sen jälkeen Kannonkoski / Ruoka-apu.",
+  "deduplication": "Jyväskylän Ruoka-apu Lyydia, Pikkuhelppi, diakonia-apu ja asumisneuvonta sekä Joutsan Pikkuhelppi ovat jo 7.12.2026 aineistossa hyväksyttyjä; niitä ei kopioida tähän erään. Hankasalmen aiemmat Ruoka-apu ja Raha säilytetään aiemmassa aineistossa.",
+  "next_checkpoint": "Keski-Suomi / Jämsä / Kotiapu; selvitä Jämsän seurakunnan 2026 vastaanottojen vaate- ja tavara-avun maksuttomuus ja säännöllisyys. Sen jälkeen Kannonkoski / Ruoka-apu.",
   "public_site_changed": false,
-  "checked_at": "2026-12-08"
+  "checked_at": "2026-12-08",
+  "previously_accepted_confirmed": [
+    {
+      "municipality": "Joutsa",
+      "category": "Kotiapu",
+      "name": "Jyväskylän seurakunnan Pikkuhelppi, Joutsa-Leivonmäen lähikirkkoalue",
+      "note": "Aiemmassa 7.12.2026 aineistossa jo hyväksytty; tässä vain lähde-/tilannetarkistus, ei uusi tietue."
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Ruoka-apu",
+      "name": "Ruoka-apu Lyydia",
+      "note": "Aiemmassa 7.12.2026 aineistossa jo hyväksytty; tässä vain lähde-/tilannetarkistus, ei uusi tietue."
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Kotiapu",
+      "name": "Pikkuhelppi",
+      "note": "Aiemmassa 7.12.2026 aineistossa jo hyväksytty; tässä vain lähde-/tilannetarkistus, ei uusi tietue."
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Raha",
+      "name": "Jyväskylän seurakunnan taloudellinen diakonia-apu",
+      "note": "Aiemmassa 7.12.2026 aineistossa jo hyväksytty; tässä vain lähde-/tilannetarkistus, ei uusi tietue."
+    },
+    {
+      "municipality": "Jyväskylä",
+      "category": "Asuminen",
+      "name": "Jyväskylän kaupungin asumisen neuvonta",
+      "note": "Aiemmassa 7.12.2026 aineistossa jo hyväksytty; tässä vain lähde-/tilannetarkistus, ei uusi tietue."
+    }
+  ]
 }
