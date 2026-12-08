@@ -33,6 +33,6 @@ Tässä ajossa tarkistettiin Hankasalmen jäljellä olevat kategoriat sekä Jout
 Aiemmat Hankasalmen Ruoka-apu ja Raha, Joutsan Pikkuhelppi sekä Jyväskylän aiemmin hyväksytyt tietueet säilytetään; niitä ei lisätä uudelleen. Uudet tietueet ovat kategorian ja kunnan mukaan erillisiä vain silloin, kun palvelumuoto on itsenäinen.
 
 ## Seuraava tarkka jatkokohta
-**Keski-Suomi / Jämsä / Kotiapu.** Selvitä ensin Jämsän seurakunnan 2026 vastaanottojen vaate- ja tavara-avun säännöllisyys, maksuttomuus ja ehdot. Sen jälkeen jatka Kannonkoski / Ruoka-apu ja kuusi kategoriaa. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
+**Keski-Suomi / Jämsä / Kotiapu.** Selvitä ensin Jämsän seurakunnan 2026 vastaanottojen vaate- ja tavara-avun maksuttomuus ja säännöllisyys; Jämsän asumisneuvonnan maksuttomuus jäi vahvistamatta. Sen jälkeen jatka Kannonkoski / Ruoka-apu ja kuusi kategoriaa. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 8.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu tässä erässä.
