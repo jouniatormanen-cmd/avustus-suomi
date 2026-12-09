@@ -1,0 +1,95 @@
+{
+  "checked_on": "2026-12-09",
+  "province": "Keski-Suomi",
+  "scope": "Jämsä (jatko), Kannonkoski, Karstula, Kinnula",
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted": [],
+  "previously_accepted_confirmed": [
+    {
+      "municipality": "Jämsä",
+      "category": "Ruoka-apu",
+      "name": "Jämsän seurakunnan lahjoitusruoan jakelu",
+      "note": "8.12.2026 aineistossa hyväksytty. Järjestäjän ajantasainen yhteystieto- ja vastaanottosivu vahvistaa Jämsän toimiston ti/to 9–11 ja Jämsänkosken toimiston ke/pe 9–11; ei lisätty uudelleen."
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Jämsä",
+      "categories": [
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat"
+      ],
+      "note": "Seurakunnan vuoden 2026 talousarvio kertoo vastaanotoilla jaettavasta lahjoitustavarasta, mutta yksilöityä vaate-/tavaravalikoimaa, maksuttomuutta, säännöllisiä jakeluaikoja ja saatavuutta ei ole vahvistettu palvelukohtaisesti. Diakoniatoimistojen säännölliset vastaanottoajat ovat Jämsä ti/to 9–11, Koskentie 30 C, ja Jämsänkoski ke/pe 9–11, Koivutie 7; Johanna Kovalainen 040 805 0037, Pauliina Tyllilä 040 805 0038, Mari Vainio 040 805 0033, Marjo Leppämäki 040 805 0041."
+    },
+    {
+      "municipality": "Jämsä",
+      "category": "Asuminen",
+      "note": "Kaupungin asumisneuvonnan sisältö ja yhteystiedot löytyvät, mutta maksuttomuutta ei ilmaista lähteessä yksiselitteisesti."
+    },
+    {
+      "municipality": "Kannonkoski",
+      "categories": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "note": "SPR Kannonkosken osaston yhteystiedot löytyvät (Toritie 4C, 040 019 0812, sprkannonkoski@gmail.com), mutta sivu ei vahvista osaston tarjoamaa säännöllistä maksutonta ruoka-, vaate-, tavara-, raha- tai kotiapupalvelua. Saarijärven seurakunnan Kannonkosken kappeliseurakunnan diakoniaan kuuluu ystäväpalvelu yhdessä SPR:n kanssa; toimisto avoinna parittomien viikkojen maanantaisin klo 10–12. Diakoni Mirja Salo 040 520 1451. Tämä on ystävä-/keskustelutukea, ei kodinhoitoa tai vahvistettu aineellisen avun jakelu. Kunnan järjestö- ja vapaaehtoistoimintasivu ei yksilöi maksuttomia avustuspalveluja."
+    },
+    {
+      "municipality": "Karstula",
+      "categories": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "note": "ViaDia ry:n valtakunnallinen ruoka-apusivu nimeää Karstulan vapaaseurakunnan yhteyshenkilöksi Juha Leppäsen (050 581 5426) ja kuvaa ruoka-avun maksuttomaksi yleisellä tasolla, mutta paikallista jakelupaikkaa, säännöllistä aikaa ja paikallisia ehtoja ei vahvisteta. Saarijärven seurakunnan Karstulan kappeliseurakunnassa on diakoniatyötä ja joka toinen keskiviikko kokoontuva Keskiviikkokerho ruokailuineen, mutta aterian maksuttomuutta ei ilmoiteta. Diakoni Marjo Autio 040 586 4120, työpäivät ti–to. Näitä ei hyväksytty ilman palvelukohtaista maksuttomuus- ja aikatauluvahvistusta."
+    },
+    {
+      "municipality": "Kinnula",
+      "categories": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "note": "Seurakunnan diakoniatyö ja henkilökohtainen taloudellinen tuki vahvistuvat; pieni erä aineellisen avun maksukortteja jaetaan harkinnan mukaan tapaamisissa. Maksuttomuutta, korttien tarkkoja ehtoja ja säännöllistä saatavuutta ei ole lähteessä yksilöity, joten korttiapu jää vahvistamattomaksi. Diakoni Hellevi Pekkarinen 040 352 7757; vastaanotto ilman ajanvarausta maanantaisin klo 9–12, Kirkkotie 2. Ruoka-, koti-, vaate-, tavara- ja asumispalvelujen säännöllistä maksutonta tarjontaa ei vahvistettu."
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Jämsä",
+      "name": "Jämsän seurakunnan taloudellinen diakonia-avustus",
+      "reason": "Järjestäjän mukaan kertaluontoinen kriisiapu; ei jatkuva palvelu."
+    },
+    {
+      "municipality": "Kannonkoski",
+      "name": "Kannonkosken diakoniatyön ystäväpalvelu",
+      "reason": "Ystävä- ja keskustelutukea, ei kotihoitoa/kodinhoitoa eikä yksilöityä aineellista avustuspalvelua."
+    },
+    {
+      "municipality": "Karstula",
+      "name": "Keskiviikkokerhon ruokailu",
+      "reason": "Säännöllinen kokoontuminen löytyi, mutta aterian maksuttomuutta ei vahvistettu; ei hyväksytä maksuttomaksi ruoka-avuksi."
+    }
+  ],
+  "deduplication": "Jämsän lahjoitusruoan jakelu säilytetään 8.12.2026 hyväksytyssä tietueessa eikä sitä lisätä uudelleen. Jämsän taloudellinen diakonia-apu on kertaluonteinen ja rajattu pois. Kannonkosken ja Kivijärven yhteinen diakoniatyöntekijä ei muodosta kahta eri palvelua; kuntakohtainen palvelu kirjataan vain, jos paikallinen tarjonta vahvistuu.",
+  "next_checkpoint": "Keski-Suomi / Kinnula / Ruoka-apu. Tämän jälkeen Kivijärvi / Ruoka-apu ja kaikki kuusi kategoriaa. Keski-Suomen maakunta on edelleen kesken.",
+  "public_site_changed": false,
+  "checked_at": "2026-12-09"
+}
