@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-12-10",
+  "province": "Keski-Suomi",
+  "scope": [
+    "Kinnula",
+    "Kivijärvi",
+    "Kyyjärvi"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted": [
+    {
+      "municipality": "Kinnula",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu – maksuton pienituloisille",
+      "organizer": "Keski-Suomen hyvinvointialue",
+      "place": "Palvelu asiakkaan kotiin Kinnulassa; alueellinen palveluohjaus",
+      "regular_time": "Palvelu sovitaan palvelupäätöksellä; palveluohjauksen puhelinaika ma–to klo 8–14 on ilmoitettu hyvinvointialueen Kinnulan palveluoppaassa (päivitetty 9/2025).",
+      "free_conditions": "Maksuton vain, jos perheen kuukausitulot jäävät hyvinvointialueen vuoden 2026 maksutaulukon tulorajan alle. Esimerkiksi 1 henkilö 699 €/kk, 2 henkilöä 1 290 €/kk, 3 henkilöä 2 025 €/kk, 4 henkilöä 2 503 €/kk, 5 henkilöä 3 030 €/kk ja 6 henkilöä 3 481 €/kk. Tulorajan ylittäville palvelu on maksullinen; yksilöllinen harkinta mahdollinen.",
+      "contact": "014 266 3070 (Kinnulan palveluopas 9/2025; soittoaika ma–to 8–14).",
+      "sources": [
+        "https://www.hyvaks.fi/sites/default/files/2025-10/kinnula-palveluopas-2025.pdf",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf"
+      ],
+      "status_note": "Hyväksytty rajattuna maksuttomana palveluna vain tulorajan alittaville perheille; ei yleisesti maksuton kaikille."
+    },
+    {
+      "municipality": "Kivijärvi",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu – maksuton pienituloisille",
+      "organizer": "Keski-Suomen hyvinvointialue",
+      "place": "Palvelu asiakkaan kotiin Kivijärvellä; alueellinen palveluohjaus",
+      "regular_time": "Palvelu sovitaan palvelupäätöksellä; alueellinen puhelinasiointi ma–to klo 8–14 hyvinvointialueen palveluohjauksen mukaan.",
+      "free_conditions": "Maksuton vain, jos perheen kuukausitulot jäävät hyvinvointialueen vuoden 2026 maksutaulukon tulorajan alle. Esimerkiksi 1 henkilö 699 €/kk, 2 henkilöä 1 290 €/kk, 3 henkilöä 2 025 €/kk, 4 henkilöä 2 503 €/kk, 5 henkilöä 3 030 €/kk ja 6 henkilöä 3 481 €/kk. Tulorajan ylittäville palvelu on maksullinen; yksilöllinen harkinta mahdollinen.",
+      "contact": "Alue 1: 014 266 3070 (hyvinvointialueen vuoden 2023 puhelinnumerotiedote; vahvista numero ennen käyttöä nykyiseltä palvelusivulta).",
+      "sources": [
+        "https://www.hyvaks.fi/asiointi/kunnat/kivijarvi",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228-edellisessa-tiedotteessa-vaarat"
+      ],
+      "status_note": "Hyväksytty rajattuna maksuttomana palveluna vain tulorajan alittaville perheille; puhelinnumeron ajantasaisuus tarkistettava."
+    }
+  ],
+  "previously_confirmed": [],
+  "unverified": [
+    {
+      "municipality": "Kinnula",
+      "categories": [
+        "Ruoka-apu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "note": "Seurakunnan diakoniatyö ja pieni erä aineellisen avun maksukortteja vahvistuvat, mutta korttien maksuttomuus, jakelun ehdot ja saatavuus eivät ole yksilöityjä. Ruoka-, vaate- ja tavarajaon säännöllisyyttä ei vahvistettu. Erillistä maksutonta asumisneuvontaa ei löytynyt. Diakoni Hellevi Pekkarinen 040 352 7757; vastaanotto ma klo 9–12 ilman ajanvarausta, Kirkkotie 2."
+    },
+    {
+      "municipality": "Kivijärvi",
+      "categories": [
+        "Ruoka-apu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "note": "Saarijärven seurakunnan diakoniatoimisto on avoinna parillisten viikkojen keskiviikkoisin klo 10–12 Kivijärven seurakuntatalolla. Diakoni Mirja Salo 040 520 1451. Seurakunnan yleiskuvaus kertoo tilapäisestä taloudellisesta avusta ja lahjoitusvaatteiden/-tavaroiden tiedustelusta, mutta Kivijärven paikallisia jakeluehtoja, maksuttomuutta ja säännöllisiä jakeluaikoja ei yksilöidä. Ei hyväksytty erillisiksi ruoka-/vaate-/tavarapalveluiksi."
+    },
+    {
+      "municipality": "Kyyjärvi",
+      "categories": [
+        "Ruoka-apu",
+        "Kotiapu",
+        "Vaatteet",
+        "Tavarat",
+        "Raha",
+        "Asuminen"
+      ],
+      "note": "Saarijärven seurakunnan vuoden 2025 tilinpäätös kertoo koko seurakunnan alueella (Kyyjärvellä 11 diakonia-avustuspäätöstä) osto-osoituksista/lahjakorteista ruokaan, ylijäämä- ja lahjoitusruoan jakamisesta sekä vaatteiden ja kodintavaroiden tarjoamisesta diakoniavarastosta. Kyyjärven diakoniatoimisto: kirkko, Tuliharjuntie 18; keskiviikkoisin klo 9.30–11.30. Diakonissa Riitta Kytölä 045 129 1622. Tilinpäätös ei kuitenkaan erittele Kyyjärven palvelujen paikallisia jakeluaikoja, ehtoja tai maksuttomuutta, joten kaikki aineellinen apu jää vahvistamattomaksi. Kotihoito ja asumisneuvonta eivät vahvistuneet maksuttomiksi avustuspalveluiksi."
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Kinnula",
+      "name": "Hyvinvointialueen lapsiperheiden kotipalvelu tulorajan ylittäville",
+      "reason": "Palvelu on tulorajan ylittäviltä asiakkailta maksullinen; rekisteriin hyväksyttiin vain maksuton tulorajan alittava osa."
+    },
+    {
+      "municipality": "Kivijärvi",
+      "name": "Hyvinvointialueen lapsiperheiden kotipalvelu tulorajan ylittäville",
+      "reason": "Palvelu on tulorajan ylittäviltä asiakkailta maksullinen; rekisteriin hyväksyttiin vain maksuton tulorajan alittava osa."
+    }
+  ],
+  "deduplication": "Kinnulan ja Kivijärven lapsiperheiden kotipalvelu on sama hyvinvointialueen alueellinen palvelu, mutta tietueet on eroteltu kunnan mukaan paikallisen soveltuvuuden ja yhteystietojen vuoksi. Saarijärven seurakunnan Kivijärven ja Kyyjärven diakoniatyöntekijöitä tai koko seurakunnan tilinpäätöksessä kuvattua avustustoimintaa ei monistettu hyväksytyiksi palveluiksi.",
+  "next_checkpoint": "Keski-Suomi / Kyyjärvi / Ruoka-apu. Kyyjärven kaikki kuusi kategoriaa on alustavasti seulottu tässä erässä, mutta vahvistamattomat palvelut vaativat palvelukohtaisen jatkotarkistuksen. Sen jälkeen jatka Laukaaseen aakkosjärjestyksessä ja korjaa kuntajonon kattavuus.",
+  "public_site_changed": false,
+  "checked_at": "2026-12-10"
+}
