@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "region": "Keski-Suomi",
+  "scope": [
+    "Kyyjärvi",
+    "Laukaa",
+    "Luhanka",
+    "Multia"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted": [
+    {
+      "municipality": "Laukaa",
+      "category": "Ruoka-apu",
+      "name": "Väentupa ry:n säännöllinen ruokajako",
+      "organizer": "Väentupa ry",
+      "place": "Retrokeidas, Saravedentie 1, 41340 Laukaa",
+      "schedule": "Maanantaisin ja torstaisin klo 13; järjestäjän sivu kertoo lisäksi akuuttia ruoka-apua päivittäin.",
+      "free": true,
+      "conditions": "Ruokapassi vaaditaan; passin myöntämisestä tiedustellaan numerosta 040 726 2784 tai omalta diakonilta. Toiminta perustuu lahjoitus- ja ylijäämäruokaan.",
+      "contact": "Ruokajako: 040 643 4176; ruokapassit: 040 726 2784",
+      "source": [
+        "https://vaentupa.fi/tyollistaminen/retrokeidas/ruokajako/",
+        "https://vaentupa.fi/wp-content/uploads/Toimintasuunnitelma-2026.pdf"
+      ],
+      "verified_on": "2026-12-11",
+      "notes": "Jatkuvuus ja vuoden 2026 toiminta vahvistuvat järjestäjän vuoden 2026 toimintasuunnitelmasta sekä ajantasaisesta ruokajako-sivusta."
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Kyyjärvi",
+      "category": "Ruoka-apu",
+      "finding": "Saarijärven seurakunnan vuoden 2025 tilinpäätöksessä alueella mainitaan ruoka-apua, mutta Kyyjärven omaa jakeluaikaa, paikkaa ja ehtoja ei ole vahvistettu.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Kyyjärvi",
+      "category": "Vaatteet",
+      "finding": "Tilinpäätöksessä mainitaan diakoniavaraston vaatteet seurakunnan alueella; paikallinen saatavuus ja maksuttomuus eivät ole yksilöityjä.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Kyyjärvi",
+      "category": "Tavarat",
+      "finding": "Tilinpäätöksessä mainitaan kodintavarat diakoniavarastosta; paikalliset ehdot ja säännöllisyys puuttuvat.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Kyyjärvi",
+      "category": "Raha",
+      "finding": "Seurakunnan tilinpäätös mainitsee ruoan osto-osoituksia ja lahjakortteja alueella, mutta Kyyjärven paikallista menettelyä ei vahvistettu.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/tule-mukaan/diakonia"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Kotiapu",
+      "finding": "Seurakunnan kotikäynnit ovat keskustelu- ja tukikäyntejä, eivät osoitus maksuttomasta kodinhoitopalvelusta. Hyvinvointialueen lapsiperheiden kotipalvelu on maksullinen tuloperusteisesti; maksuton vain asiakasmaksutaulukon tulorajan alittavissa tilanteissa, eikä yleistä maksutonta kotiapua voida kirjata.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2026-02/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Vaatteet",
+      "finding": "Retrokeidas on kierrätysmyymälä, jossa lahjoitettuja tuotteita myydään edullisesti; ei maksutonta vaatejakelua.",
+      "source": [
+        "https://vaentupa.fi/tyollistaminen/retrokeidas/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Tavarat",
+      "finding": "Väentuvan Lainaamossa on osin 0 euron pantilla lainattavia tuotteita, mutta useissa tuotteissa on pantti/vuokra ja palautus-/korvausvastuu. Ei luokitella yleiseksi maksuttomaksi tavarajakeluavuksi.",
+      "source": [
+        "https://vaentupa.fi/lainaamo/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Raha",
+      "finding": "Seurakunnan diakoniatyö neuvoo talousasioissa ja tarjoaa tilanteen mukaan apua, mutta yksittäisen rahallisen avun maksuttomia ehtoja ja säännöllistä käytäntöä ei voitu vahvistaa palvelukohtaisesti.",
+      "source": [
+        "https://www.laukaanseurakunta.fi/apua-ja-tukea"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Asuminen",
+      "finding": "Tällä kierroksella ei vahvistettu paikallista jatkuvaa maksutonta asumisneuvontapalvelua järjestäjän palvelukuvauksella.",
+      "source": [
+        "https://www.laukaa.fi/asukkaat/kunta-ja-paatoksenteko/neuvonta-ja-asiointi/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Raha",
+      "finding": "Kunnan virallinen tukipalvelusivu ohjaa perustoimeentulotuen Kelaan sekä täydentävän ja ehkäisevän toimeentulotuen hyvinvointialueelle. Kyse on lakisääteisistä etuuksista, ei erillisestä jatkuvasta paikallisesta rahajakelusta.",
+      "source": [
+        "https://www.luhanka.fi/tukipalvelut/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Asuminen",
+      "finding": "Tällä kierroksella ei vahvistettu ajantasaista jatkuvaa maksutonta asumisneuvontaa. Löytynyt ARA-asumisneuvontaa koskeva uutinen on vuodelta 2020 ja koskee vuoden 2021 avustushakua.",
+      "source": [
+        "https://www.luhanka.fi/asumisen-rahoitus-ja-kehittamiskeskuksen-ara-avustusmaararahaa-haettavana-asumisneuvojatoimintaan/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Ruoka-apu",
+      "finding": "Kunnan sivuilta löytynyt lapsiperheiden ruokalahjakortti koski koronapoikkeusaikaa vuonna 2020; ei nykyinen palvelu.",
+      "source": [
+        "https://www.luhanka.fi/luhankalaisten-lapsiperheiden-ruoka-apu/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Kotiapu",
+      "finding": "Hyvinvointialueen lapsiperheiden kotipalvelu on tuloperusteisesti maksullinen; maksuton vain määrättyjen tulorajojen alittuessa. Ei yleinen maksuton kotiapupalvelu.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/asiakkaana/asiakasmaksut"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Ruoka-apu",
+      "finding": "Tällä kierroksella ei löydetty järjestäjän ensisijaisesta lähteestä vahvistettua paikallista säännöllistä maksutonta ruoka-apujakelua.",
+      "source": [
+        "https://keuruu.fi/"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Kotiapu",
+      "finding": "Hyvinvointialueen lapsiperheiden kotipalvelu on tuloperusteisesti maksullinen; maksuton vain määrättyjen tulorajojen alittuessa.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/asiakkaana/asiakasmaksut"
+      ],
+      "verified_on": "2026-12-11"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Laukaa",
+      "category": "Vaatteet",
+      "name": "Retrokeidas",
+      "reason": "Käytetyt tavarat myydään edullisesti; maksullinen kirpputoritoiminta ei täytä maksuttoman avustuspalvelun kriteeriä.",
+      "source": "https://vaentupa.fi/tyollistaminen/retrokeidas/"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Tavarat",
+      "name": "Väentuvan Lainaamo",
+      "reason": "Lainaus edellyttää tuotekohtaista panttia tai vuokraa; nollapantilliset yksittäiset tuotteet eivät muodosta yleistä maksutonta tavarajakelu- tai avustuspalvelua.",
+      "source": "https://vaentupa.fi/lainaamo/"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Ruoka-apu",
+      "name": "Lapsiperheiden ruokalahjakortti 2020",
+      "reason": "Koronapoikkeusoloihin rajattu ja määräaikainen vuoden 2020 tukitoimi.",
+      "source": "https://www.luhanka.fi/luhankalaisten-lapsiperheiden-ruoka-apu/"
+    },
+    {
+      "municipality": "Laukaa",
+      "category": "Ruoka-apu",
+      "name": "Ruokapäivät",
+      "reason": "Seurakunnan ruokapäivät ovat maksullisia (esim. työttömille ja eläkeläisille 5,50 €/ateria); ei maksuton ruoka-apu.",
+      "source": "https://www.laukaanseurakunta.fi/apua-ja-tukea/ruokapaivat"
+    }
+  ],
+  "coverage_note": "Tämä on rajattu tarkistuserä, ei väite neljän kunnan kaikkien 24 kategorian täydellisestä lähdehausta. Multian ruoka-avun ja muiden kategorioiden sekä Luhangan ruoka-, koti-, vaate- ja tavara-avun selvitys jää osin avoimeksi."
+}
