@@ -26,3 +26,32 @@ Kinnulan ja Kivijärven lapsiperheiden kotipalvelu on sama alueellinen hyvinvoin
 **Keski-Suomi / Kyyjärvi / Ruoka-apu.** Kyyjärven kaikki kuusi kategoriaa seulottiin alustavasti tässä erässä, mutta aineellisen avun havainnot jäivät vahvistamattomiksi. Jatka Kyyjärven ruoka-avun palvelukohtaisesta vahvistamisesta ja sen jälkeen Laukaaseen aakkosjärjestyksessä. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 10.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
+
+
+## Kartoituserä 11.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Edellisen muistion täsmällinen jatkokohta oli Keski-Suomi / Kyyjärvi / Ruoka-apu. Ahvenanmaalle tai Brändöhön ei palattu.
+
+### Uusi hyväksytty palvelu
+- **Laukaa / Ruoka-apu: Väentupa ry:n säännöllinen ruokajako.** Retrokeidas, Saravedentie 1, 41340 Laukaa; maanantaisin ja torstaisin klo 13. Ruokapassi vaaditaan. Ruokapassin myöntämisestä tiedustellaan 040 726 2784 tai omalta diakonilta; jakelun yhteys 040 643 4176. Järjestäjän ajantasainen ruokajako-sivu kertoo myös akuutista ruoka-avusta muina päivinä. Vuoden 2026 toimintasuunnitelma vahvistaa toiminnan jatkuvan vuonna 2026 ja kertoo lahjoitus-/ylijäämäruoan lähteistä. Lähteet: https://vaentupa.fi/tyollistaminen/retrokeidas/ruokajako/ ja https://vaentupa.fi/wp-content/uploads/Toimintasuunnitelma-2026.pdf.
+
+### Vahvistamattomat / avoimet
+- **Kyyjärvi:** seurakunnan vuoden 2025 tilinpäätöksessä alueellisesti mainitut ruoka-apu, lahjakortit/osto-osoitukset, vaatteet ja kodintavarat eivät sisällä riittävää Kyyjärven paikallista jakelupaikkaa, säännöllistä aikaa, maksuttomuuden ehtoja ja yhteystietoja. Ei hyväksyttyjä uusia tietueita.
+- **Laukaa:** seurakunnan diakoniatyö tarjoaa neuvontaa ja tapaamisia, mutta ei tässä tarkistuksessa riittävästi yksilöityä rahallisen avun palveluehtoa. Maksuton jatkuva kotiapu ja asumisneuvonta jäivät vahvistamatta. Retrokeidas ei ole maksuton vaatejakelu; myymälä myy lahjoitustavaraa. Lainaamossa on tuotekohtaisia pantteja ja vuokria, joten sitä ei hyväksytty yleiseksi maksuttomaksi tavara-avuksi. Seurakunnan ruokapäivät ovat maksullisia ja rajattiin pois.
+- **Luhanka:** kunnan tukipalvelusivu ohjaa perustoimeentulotuen Kelaan sekä täydentävän/ehkäisevän toimeentulotuen hyvinvointialueelle. Vuoden 2020 lapsiperheiden ruokalahjakortti oli koronapoikkeusajan määräaikainen toimi, ei nykyinen palvelu. Vanha vuoden 2020 ARA-asumisneuvontauutinen ei osoita nykyistä asumisneuvontaa. Lapsiperheiden kotipalvelu on hyvinvointialueella tuloperusteisesti maksullinen; maksuton vain asiakasmaksutaulukon tulorajan alittuessa.
+- **Multia:** tämän kierroksen haut eivät tuottaneet riittävää järjestäjän ensisijaista näyttöä paikallisesta jatkuvasta maksuttomasta ruoka-avusta. Lapsiperheiden kotipalvelu on tuloperusteisesti maksullinen, maksuton vain määriteltyjen tulorajojen alittuessa. Muut kategoriat jäävät avoimiksi.
+
+### Poissuljetut
+- Laukaan seurakunnan ruokapäivät: ateriat maksullisia (järjestäjän sivulla ilmoitettu mm. 5,50 € eläkeläisille, työttömille ja kotivanhemmille).
+- Laukaan Retrokeidas: käytettyjen tavaroiden myynti edullisesti, ei maksuton vaate-/tavarajako.
+- Väentuvan Lainaamo: tuotteissa pantti tai vuokra; yksittäiset 0 € pantin tuotteet eivät muodosta yleistä maksutonta avustuspalvelua.
+- Luhangan vuoden 2020 koronaruokalahjakortti: määräaikainen ja päättynyt.
+
+### Tallennettu aineisto
+- data/keski-suomi-kyyjarvi-laukaa-luhanka-multia-2026-12-11.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Luhanka / Ruoka-apu.** Tarkista ensin, onko Luhangassa nykyistä seurakunnan, yhdistyksen tai hyvinvointialueen säännöllistä ruoka-apua. Sen jälkeen jatka Luhangan kategoriat järjestyksessä (Ruoka-apu, Kotiapu, Vaatteet, Tavarat, Raha, Asuminen), sitten Multia ja sen jälkeen Muurame. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
+
+Tarkistuspäivä: 11.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
