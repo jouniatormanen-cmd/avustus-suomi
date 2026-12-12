@@ -55,3 +55,42 @@ Edellisen muistion täsmällinen jatkokohta oli Keski-Suomi / Kyyjärvi / Ruoka-
 **Keski-Suomi / Luhanka / Ruoka-apu.** Tarkista ensin, onko Luhangassa nykyistä seurakunnan, yhdistyksen tai hyvinvointialueen säännöllistä ruoka-apua. Sen jälkeen jatka Luhangan kategoriat järjestyksessä (Ruoka-apu, Kotiapu, Vaatteet, Tavarat, Raha, Asuminen), sitten Multia ja sen jälkeen Muurame. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 11.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
+
+
+## Kartoituserä 12.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Edellisen muistion jatkokohta oli Keski-Suomi / Luhanka / Ruoka-apu. Ahvenanmaalle tai Brändöhön ei palattu.
+
+### Uusi hyväksytty palvelu
+- **Muurame / Ruoka-apu: Muuramen Mannatupa ry:n maksuton ruokajako ja Ruthin leipäjako.** Mannatupa, Virastotie 2, 40950 Muurame. Ruokakassijako ma, ke ja pe klo 10–11; ovet klo 9.45, jolloin tarjolla maksuton puuro ja kahvi. Ruthin ylijäämäleipä lauantaisin klo 17–17.30. Ylijäämäruokaa kaupoista ja koululta. Ruokakassi kerran viikossa valittuna jakopäivänä; jokaiselle tehdään asiakaskortti ja ensimmäisten kolmen kuukauden aikana käydään keskustelu diakoniatyöntekijän kanssa. Tulotietoja ei kysytä. Yhteydet: Hanna Forsman 050 594 3226, hanna.forsman@evl.fi; Kirsti Kataikko 050 594 3225, kirsti.kataikko@evl.fi; Mannatuvan kehittäjä Kirsi Myyrä 040 352 5662, kirsi.myyra@evl.fi. Lähde: https://www.mannatupa.fi/toiminta/ sekä Muuramen seurakunnan diakoniatyön sivu https://www.muuramenseurakunta.fi/apua-ja-tukea.
+
+### Luhanka
+- Ruoka-apu: Jyväskylän seurakunnan 25.11.2026 päätöksen mukaan Luhangan alueen ruoka-avun tarve on pieni ja siihen pystytään vastaamaan seurakunnan budjettivaroin. Lyydia toimii vain Jyväskylän kaupungin alueella. Luhangan alueelle ei löytynyt julkista säännöllistä jakeluaikaa tai jakelupaikkaa, joten ei hyväksytty säännöllisenä palveluna. Paikallinen yhteys: Korpilahti–Luhangan diakoniatyöntekijä Taru Nyppynen, 050 557 9003, Kirkonmäentie 1, 41800 Korpilahti. Lähteet: https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695 ja https://www.jyvaskylanseurakunta.fi/fi/yhteystiedot.
+- Kotiapu: hyvinvointialueen lapsiperheiden kotipalvelu on käytettävissä Luhangassa, mutta maksuttomuus on tuloperusteista eikä palvelu ole kaikille maksuton. Palvelunumero alueelle 3 on 014 266 3072; puhelinaika ma–to klo 8–14. Ei hyväksytty yleiseksi maksuttomaksi palveluksi tässä vaiheessa.
+- Raha: kunnan tukipalvelusivu ohjaa lakisääteisen perustoimeentulotuen Kelaan sekä täydentävän/ehkäisevän tuen hyvinvointialueelle. Ei paikallinen erillinen avustuspalvelu.
+- Vaatteet, tavarat ja asuminen: tämän kierroksen ensisijaisista lähteistä ei saatu riittävästi näyttöä jatkuvasta maksuttomasta palvelusta; jäävät avoimiksi.
+
+### Multia
+- Hyvinvointialueen lapsiperheiden kotipalvelu on saatavilla, mutta maksuttomuus on tuloperusteista. Alue 3:n palvelunumero 014 266 3072, soittoaika ma–to klo 8–14. Ei hyväksytty yleiseksi maksuttomaksi palveluksi.
+- Ruoka-apu, vaatteet, tavarat, raha ja asuminen: tämän erän järjestäjien ensisijaisista lähteistä ei löytynyt riittävästi yksilöityä, jatkuvaa maksutonta palvelua. Nämä kategoriat jäävät vahvistamattomiksi, ei merkitty olemattomiksi.
+
+### Muurame
+- Ruoka-apu hyväksyttiin yllä kuvattuna Mannatuvan palveluna.
+- Kotiapu: hyvinvointialueen lapsiperheiden kotipalvelu on tuloperusteisesti maksullinen; vuoden 2026 palvelusetelin sääntökirjassa lapsiperheiden siivouspalvelun omavastuu vaihtelee 0–11 €/tunti. Ei hyväksytty yleiseksi maksuttomaksi palveluksi.
+- Vaatteet ja tavarat: maksutonta jatkuvaa jakelua ei tässä erässä vahvistettu.
+- Raha: seurakunnan diakonia on yksilöllistä kriisiapua, ei jatkuva etuus; maksuttomuus ja ehdot tulee selvittää suoraan ennen mahdollista erillistä hyväksyntää.
+- Asuminen: ajantasaista jatkuvaa maksutonta asumisneuvontaa ei vahvistettu.
+
+### Poissuljetut / rajatut
+- Luhangan vuoden 2020 ruokalahjakorttitoimi on päättynyt eikä sitä kirjata nykyiseksi palveluksi.
+- Hyvinvointialueen kotipalvelun maksulliset osat eivät täytä maksuttomuuskriteeriä; mahdollinen 0 euron omavastuu koskee vain ehtojen täyttyessä yksilöityä osuutta.
+- Muuramen Mannatuvan ruokajako ja leipäjako ovat samaa järjestäjän ruokapankkitoimintaa; ne pidetään yhtenä palvelutietueena, jossa on kaksi jakeluaikamuotoa.
+
+### Tallennettu aineisto
+- data/keski-suomi-luhanka-multia-muurame-2026-12-12.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Muurame / Kotiapu.** Selvitä Muuramen kotipalvelun 0 euron omavastuun tulorajat ja ehdot sekä tarkista erikseen Muuramen vaate-, tavara-, raha- ja asumispalvelut. Sen jälkeen jatka maakunnan kuntajärjestyksessä seuraavaan M-kuntaan eli Petäjävesi (Muurame jälkeen), kuusi kategoriaa järjestyksessä. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
+
+Tarkistuspäivä: 12.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
