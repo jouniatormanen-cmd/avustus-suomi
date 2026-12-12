@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-12",
+  "region": "Keski-Suomi",
+  "scope": [
+    "Luhanka",
+    "Multia",
+    "Muurame"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted": [
+    {
+      "municipality": "Muurame",
+      "category": "Ruoka-apu",
+      "name": "Muuramen Mannatupa ry:n maksuton ruokajako ja Ruthin leipäjako",
+      "organizer": "Muuramen Mannatupa ry",
+      "place": "Mannatupa, Virastotie 2, 40950 Muurame",
+      "schedule": "Ruokakassijako maanantaisin, keskiviikkoisin ja perjantaisin klo 10–11; ovet klo 9.45, maksuton puuro ja kahvi. Ruthin ylijäämäleipä lauantaisin klo 17–17.30.",
+      "free": true,
+      "conditions": "Kauppojen ja koulun ylijäämäruokaa. Ruokakassi kerran viikossa valittuna jakopäivänä. Jokaiselle tehdään asiakaskortti; kävijän tulee keskustella diakoniatyöntekijän kanssa ensimmäisen kolmen kuukauden aikana. Tulotietoja ei kysytä.",
+      "contact": "Hanna Forsman 050 594 3226, hanna.forsman@evl.fi; Kirsti Kataikko 050 594 3225, kirsti.kataikko@evl.fi; Kirsi Myyrä 040 352 5662, kirsi.myyra@evl.fi",
+      "source": [
+        "https://www.mannatupa.fi/toiminta/",
+        "https://www.muuramenseurakunta.fi/apua-ja-tukea"
+      ],
+      "verified_on": "2026-12-12",
+      "notes": "Ruokakassijako ja lauantain leipäjako ovat saman järjestäjän samaa ruokapankkitoimintaa, yksi palvelutietue."
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Luhanka",
+      "category": "Ruoka-apu",
+      "finding": "Jyväskylän seurakunnan 25.11.2026 päätöksen mukaan Luhangan alueen pieneen ruoka-avun tarpeeseen pystytään vastaamaan budjettivaroin, mutta julkista säännöllistä jakelupaikkaa ja aikaa ei ilmoiteta. Lyydia toimii vain Jyväskylän kaupungin alueella. Ei hyväksytty säännöllisenä jakeluna.",
+      "contact": "Taru Nyppynen, Korpilahti–Luhangan diakoniatyöntekijä, 050 557 9003, Kirkonmäentie 1, 41800 Korpilahti",
+      "source": [
+        "https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695",
+        "https://www.jyvaskylanseurakunta.fi/fi/yhteystiedot"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Kotiapu",
+      "finding": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu on saatavilla, mutta maksuttomuus riippuu perheen tuloista ja yksilöllisestä päätöksestä. Ei yleisesti maksuton palvelu.",
+      "contact": "Alue 3: 014 266 3072, soittoaika ma–to klo 8–14",
+      "source": [
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228",
+        "https://www.hyvaks.fi/sites/default/files/2026-01/Sosiaalihuoltolain%20mukaisten%20tukipalveluiden%20palvelusetelin%20s%C3%A4%C3%A4nt%C3%B6kirja%202026.pdf"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Vaatteet",
+      "finding": "Tämän tarkistuserän järjestäjien ensisijaisista lähteistä ei saatu riittävästi tietoa jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://www.luhanka.fi/tukipalvelut/",
+        "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Tavarat",
+      "finding": "Tämän tarkistuserän järjestäjien ensisijaisista lähteistä ei saatu riittävästi tietoa jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://www.luhanka.fi/tukipalvelut/",
+        "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Raha",
+      "finding": "Tämän tarkistuserän järjestäjien ensisijaisista lähteistä ei saatu riittävästi tietoa jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://www.luhanka.fi/tukipalvelut/",
+        "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Luhanka",
+      "category": "Asuminen",
+      "finding": "Tämän tarkistuserän järjestäjien ensisijaisista lähteistä ei saatu riittävästi tietoa jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://www.luhanka.fi/tukipalvelut/",
+        "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Kotiapu",
+      "finding": "Hyvinvointialueen lapsiperheiden kotipalvelu on saatavilla, mutta maksuttomuus on tuloperusteista; ei yleisesti maksuton.",
+      "contact": "Alue 3: 014 266 3072, soittoaika ma–to klo 8–14",
+      "source": [
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228",
+        "https://www.hyvaks.fi/sites/default/files/2026-01/Sosiaalihuoltolain%20mukaisten%20tukipalveluiden%20palvelusetelin%20s%C3%A4%C3%A4nt%C3%B6kirja%202026.pdf"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Ruoka-apu",
+      "finding": "Tässä erässä ei löytynyt riittävästi järjestäjän ensisijaista näyttöä jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://keuruu.fi/",
+        "https://www.keuruunseurakunta.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Vaatteet",
+      "finding": "Tässä erässä ei löytynyt riittävästi järjestäjän ensisijaista näyttöä jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://keuruu.fi/",
+        "https://www.keuruunseurakunta.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Tavarat",
+      "finding": "Tässä erässä ei löytynyt riittävästi järjestäjän ensisijaista näyttöä jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://keuruu.fi/",
+        "https://www.keuruunseurakunta.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Raha",
+      "finding": "Tässä erässä ei löytynyt riittävästi järjestäjän ensisijaista näyttöä jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://keuruu.fi/",
+        "https://www.keuruunseurakunta.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Multia",
+      "category": "Asuminen",
+      "finding": "Tässä erässä ei löytynyt riittävästi järjestäjän ensisijaista näyttöä jatkuvasta maksuttomasta palvelusta. Avoin selvityskohde, ei väite palvelun puuttumisesta.",
+      "source": [
+        "https://keuruu.fi/",
+        "https://www.keuruunseurakunta.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Muurame",
+      "category": "Kotiapu",
+      "finding": "Hyvinvointialueen lapsiperheiden kotipalvelu on tuloperusteisesti maksullinen. Vuoden 2026 palvelusetelin sääntökirjassa lapsiperheiden siivouspalvelun omavastuu 0–11 €/tunti; maksuton osuus riippuu tuloista ja päätöksestä. Ei yleisesti maksuton.",
+      "source": [
+        "https://www.hyvaks.fi/sites/default/files/2026-01/Sosiaalihuoltolain%20mukaisten%20tukipalveluiden%20palvelusetelin%20s%C3%A4%C3%A4nt%C3%B6kirja%202026.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Muurame",
+      "category": "Vaatteet",
+      "finding": "Tämän erän ensisijaisista lähteistä ei vahvistettu jatkuvaa maksutonta palvelua. Avoin selvityskohde.",
+      "source": [
+        "https://www.muuramenseurakunta.fi/apua-ja-tukea",
+        "https://www.muurame.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Muurame",
+      "category": "Tavarat",
+      "finding": "Tämän erän ensisijaisista lähteistä ei vahvistettu jatkuvaa maksutonta palvelua. Avoin selvityskohde.",
+      "source": [
+        "https://www.muuramenseurakunta.fi/apua-ja-tukea",
+        "https://www.muurame.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Muurame",
+      "category": "Raha",
+      "finding": "Tämän erän ensisijaisista lähteistä ei vahvistettu jatkuvaa maksutonta palvelua. Avoin selvityskohde.",
+      "source": [
+        "https://www.muuramenseurakunta.fi/apua-ja-tukea",
+        "https://www.muurame.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    },
+    {
+      "municipality": "Muurame",
+      "category": "Asuminen",
+      "finding": "Tämän erän ensisijaisista lähteistä ei vahvistettu jatkuvaa maksutonta palvelua. Avoin selvityskohde.",
+      "source": [
+        "https://www.muuramenseurakunta.fi/apua-ja-tukea",
+        "https://www.muurame.fi/"
+      ],
+      "verified_on": "2026-12-12"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Luhanka",
+      "category": "Ruoka-apu",
+      "name": "Lapsiperheiden ruokalahjakortti 2020",
+      "reason": "Koronapoikkeusaikaan rajattu ja määräaikainen vuoden 2020 toimi; ei nykyinen palvelu.",
+      "source": "https://www.luhanka.fi/luhankalaisten-lapsiperheiden-ruoka-apu/"
+    },
+    {
+      "municipality": "Muurame",
+      "category": "Kotiapu",
+      "name": "Hyvinvointialueen lapsiperheiden kotipalvelun maksullinen osuus",
+      "reason": "Palvelu on maksullinen tulorajojen ja omavastuun perusteella; vain erikseen määräytyvä 0 euron omavastuu voi olla maksuton.",
+      "source": "https://www.hyvaks.fi/sites/default/files/2026-01/Sosiaalihuoltolain%20mukaisten%20tukipalveluiden%20palvelusetelin%20s%C3%A4%C3%A4nt%C3%B6kirja%202026.pdf"
+    }
+  ],
+  "coverage_note": "18 kuntakategoriaa käsiteltiin Luhangassa, Multiassa ja Muuramessa. Yksi uusi palvelutietue hyväksyttiin. Vain Muuramen ruokapalvelu täytti tässä ajossa riittävän tarkasti jatkuvuuden, maksuttomuuden, paikan, ajan ja ehtojen vaatimukset. Muiden avoimien kategorioiden selvitys jatkuu; niitä ei merkitä palveluttomiksi."
+}
