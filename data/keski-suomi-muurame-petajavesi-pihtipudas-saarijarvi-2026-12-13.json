@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-13",
+  "region": "Keski-Suomi",
+  "scope": [
+    "Muurame",
+    "Petäjävesi",
+    "Pihtipudas",
+    "Saarijärvi"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted": [
+    {
+      "municipality": "Muurame",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu – maksuton tulorajan alittuessa",
+      "organizer": "Keski-Suomen hyvinvointialue",
+      "place": "Asiakkaan koti Muuramessa",
+      "schedule": "Yksilöllisen palvelutarpeen arvioinnin ja päätöksen mukaan; ei kiinteää yleistä jakeluaikaa.",
+      "free": true,
+      "conditions": "Maksuton, jos perheen tulot jäävät vuoden 2026 maksuttomuuden tulorajan alle. Rajat €/kk: 1 hlö 699; 2 hlöä 1 290; 3 hlöä 2 025; 4 hlöä 2 503; 5 hlöä 3 030; 6 hlöä 3 481; lisähenkilö +416. Maksuttomuus voidaan arvioida myös yksilökohtaisesti. Muutoin palvelu on maksullinen. Palvelu on suunnitelmallista ja määräaikaista, tarpeen arviointi vaaditaan.",
+      "contact": "Alue 4 (Jyväskylä ja Muurame): 014 266 3501, ma–to klo 8–14.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
+      "verified_on": "2026-12-13",
+      "notes": "Korjaa 12.12.2026 tietueen: Muurame kuuluu alueeseen 4 ja oikea palvelunumero on 014 266 3501, ei alueen 3 numero. Maksuttomuus on rajattu tuloperusteinen osuus; palvelun yleissivu kuvaa palvelun maksulliseksi."
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu – maksuton tulorajan alittuessa",
+      "organizer": "Keski-Suomen hyvinvointialue",
+      "place": "Asiakkaan koti Petäjävedellä",
+      "schedule": "Yksilöllisen palvelutarpeen arvioinnin ja päätöksen mukaan.",
+      "free": true,
+      "conditions": "Maksuton, jos perheen tulot jäävät vuoden 2026 maksuttomuuden tulorajan alle; rajat 699/1 290/2 025/2 503/3 030/3 481 €/kk perhekoon 1–6 mukaan, lisähenkilö +416 €. Muutoin maksullinen. Arviointi ja palvelupäätös vaaditaan.",
+      "contact": "Alue 2 (Hankasalmi, Jämsä, Laukaa, Petäjävesi): 014 266 3071, ma–to klo 8–14.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu – maksuton tulorajan alittuessa",
+      "organizer": "Keski-Suomen hyvinvointialue",
+      "place": "Asiakkaan koti Pihtiputaalla",
+      "schedule": "Yksilöllisen palvelutarpeen arvioinnin ja päätöksen mukaan.",
+      "free": true,
+      "conditions": "Maksuton, jos perheen tulot jäävät vuoden 2026 maksuttomuuden tulorajan alle; rajat 699/1 290/2 025/2 503/3 030/3 481 €/kk perhekoon 1–6 mukaan, lisähenkilö +416 €. Muutoin maksullinen. Arviointi ja palvelupäätös vaaditaan.",
+      "contact": "Alue 1 (mm. Pihtipudas): 014 266 3070, ma–to klo 8–14.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Kotiapu",
+      "name": "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelu – maksuton tulorajan alittuessa",
+      "organizer": "Keski-Suomen hyvinvointialue",
+      "place": "Asiakkaan koti Saarijärvellä",
+      "schedule": "Yksilöllisen palvelutarpeen arvioinnin ja päätöksen mukaan.",
+      "free": true,
+      "conditions": "Maksuton, jos perheen tulot jäävät vuoden 2026 maksuttomuuden tulorajan alle; rajat 699/1 290/2 025/2 503/3 030/3 481 €/kk perhekoon 1–6 mukaan, lisähenkilö +416 €. Muutoin maksullinen. Arviointi ja palvelupäätös vaaditaan.",
+      "contact": "Alue 1 (mm. Saarijärvi): 014 266 3070, ma–to klo 8–14.",
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
+      "verified_on": "2026-12-13"
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Petäjävesi",
+      "category": "Ruoka-apu",
+      "finding": "SPR Petäjäveden osasto jakaa kauppojen, koulun ja Petäjäkodin lahjoittamaa hävikkiruokaa. Seurakunnan virallinen sivu ilmoittaa jakopaikaksi Teollisuustie 6 ja normaaliksi ajaksi perjantaisin klo 10–11; kesällä 2026 jako oli kahden viikon välein ja jakoväli voi muuttua lahjoitusten mukaan. Maksuttomuutta ei sivulla sanota nimenomaisesti, joten ei vielä hyväksytty.",
+      "contact": "Airi Lindholm 040 823 9382; Petäjäveden diakoni Sairi Suominen 040 765 6176, sairi.suominen@evl.fi.",
+      "source": [
+        "https://www.petajavedenseurakunta.fi/apua-ja-tukea/ruoka-apu",
+        "https://www.petajavedenseurakunta.fi/apua-ja-tukea"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Vaatteet",
+      "finding": "Seurakunnan sivu kertoo diakonian kautta saatavasta taloudellisesta ja ruoka-avusta, mutta jatkuvaa maksutonta vaatejakelua, jakelupaikkaa tai aikaa ei vahvisteta.",
+      "contact": "Diakoni Sairi Suominen 040 765 6176, Papintie 6, 41900 Petäjävesi; ajanvarauksella.",
+      "source": [
+        "https://www.petajavedenseurakunta.fi/apua-ja-tukea",
+        "https://www.petajavedenseurakunta.fi/yhteystiedot2"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Tavarat",
+      "finding": "Aineellisen avun maksukortteja voi tiedustella diakonilta, mutta jatkuvaa maksutonta tavarajakelua ja ehtoja ei vahvisteta.",
+      "contact": "Sairi Suominen 040 765 6176.",
+      "source": [
+        "https://www.petajavedenseurakunta.fi/apua-ja-tukea/ruoka-apu",
+        "https://www.petajavedenseurakunta.fi/apua-ja-tukea"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Raha",
+      "finding": "Seurakunnan diakoniatyö voi myöntää taloudellista tukea Petäjäveden asukkaille talousselvityksen perusteella. Tuki on pääsääntöisesti kertaluonteista eikä jatkuva etuus; ei hyväksytty säännöllisenä palveluna.",
+      "contact": "Sairi Suominen 040 765 6176, ajanvarauksella.",
+      "source": [
+        "https://www.petajavedenseurakunta.fi/apua-ja-tukea"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Asuminen",
+      "finding": "Hyvinvointialue ohjaa kuntakohtaiseen asumisneuvontaan, mutta Petäjäveden kunnan sivulta ei tässä tarkistuksessa saatu yksilöityä palvelukuvausta, yhteystietoa ja säännöllistä asiointiaikaa. Avoin.",
+      "source": [
+        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen",
+        "https://www.petajavesi.fi/asuminen/asuminen"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Ruoka-apu",
+      "finding": "Pihtiputaan helluntaiseurakunnan ruoka-apusivu ilmoittaa jaon joka toinen torstai klo 11–13. Jakoon pitää soittaa edeltävänä maanantaina klo 10–15. Maksuttomuutta, tarkkaa osoitetta ja hakuehtoja ei saatu ensisijaisesta lähteestä vahvistettua; yhteyssivu ei ole riittävä hyväksymisperuste.",
+      "contact": "Ruoka-avun järjestäjä Pihtiputaan helluntaiseurakunta; yhteyssivun seurakuntakontakti tarkistettava seurakunnan omalta sivulta.",
+      "source": [
+        "https://yhteyteen.fi/pihtipudas/"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Vaatteet",
+      "finding": "SPR-osaston ja seurakuntien ensisijaisista lähteistä ei löytynyt riittävästi näyttöä jatkuvasta maksuttomasta vaatejakelusta.",
+      "contact": "SPR Pihtiputaan osasto 040 705 2433, pihtiputaanosasto@gmail.com; ruoka-avun yhteyshenkilö Mari Paananen 040 761 0268.",
+      "source": [
+        "https://osastot.punainenristi.fi/osastot/pihtiputaan-osasto/yhteystiedot"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Tavarat",
+      "finding": "Jatkuvaa maksutonta tavarajakelua ei vahvistettu järjestäjän ensisijaisesta lähteestä.",
+      "contact": "SPR Pihtiputaan osasto 040 705 2433.",
+      "source": [
+        "https://osastot.punainenristi.fi/osastot/pihtiputaan-osasto/yhteystiedot"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Raha",
+      "finding": "SPR:n Kotimaan avun yhteyshenkilö on nimetty, mutta paikallisen avustuksen maksuttomia ehtoja, säännöllistä vastaanottoa ja saatavuutta ei ole yksilöity. Ei hyväksytty.",
+      "contact": "Piipe Onninen-Kokko 040 772 9293, piipeok@hotmail.com.",
+      "source": [
+        "https://osastot.punainenristi.fi/osastot/pihtiputaan-osasto/yhteystiedot"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Pihtipudas",
+      "category": "Asuminen",
+      "finding": "Hyvinvointialue ohjaa Pihtiputaan kuntakohtaiseen asumisneuvontaan, mutta kunnan sivulta ei saatu yksilöityä maksutonta palvelua, ehtoja ja yhteystietoa. Avoin.",
+      "source": [
+        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen",
+        "https://pihtipudas.fi/asuminen-ja-elaminen/asuminen-kaavoitus-ja-rakentaminen/"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Ruoka-apu",
+      "finding": "Saarijärven seurakunnan diakoniatyö kertoo ruoka-avun osana diakoniaa, mutta sivun säännöllinen tiistain päivystysaika ei yksin vahvista ruoan jakelua Saarijärvellä. Pylkönmäellä on erillinen keskiviikon ruokajako, mutta sitä ei saa kirjata Saarijärven kaupungin keskustan palveluksi.",
+      "contact": "Saarijärven diakoniatoimisto, Urheilutie 5, tiistaisin klo 9–12; Krista-Katariina Hänninen 040 537 7182; Erja Tammelin 040 596 3449.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/fi/tule-mukaan/diakonia",
+        "https://www.saarijarvenseurakunta.fi/yhteystiedot/diakonit",
+        "https://www.saarijarvenseurakunta.fi/pylkonmaen-kappeliseurakunta"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Vaatteet",
+      "finding": "Seurakunta kertoo lahjoitusvaatteita voivan tiedustella alueen diakoniatyöntekijältä, mutta Saarijärven jakeluaikaa, paikkaa ja ehtoja ei yksilöidä.",
+      "contact": "Krista-Katariina Hänninen 040 537 7182; Saarijärven diakoniatoimisto tiistaisin klo 9–12, Urheilutie 5.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/fi/tule-mukaan/diakonia",
+        "https://www.saarijarvenseurakunta.fi/yhteystiedot/diakonit"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Tavarat",
+      "finding": "Seurakunta kertoo lahjoitustavaroita voivan tiedustella diakoniatyöntekijältä; paikallista tavaravalikoimaa, maksuttomuutta, jakelupaikkaa ja aikaa ei ole täsmennetty.",
+      "contact": "Krista-Katariina Hänninen 040 537 7182.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/fi/tule-mukaan/diakonia"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Raha",
+      "finding": "Seurakunnan diakonia tarjoaa tilapäistä taloudellista apua akuutin hätätilanteen yli. Kyse ei ole säännöllisestä jatkuvasta rahapalvelusta; hakemisen ehdot arvioidaan yksilöllisesti. Ei hyväksytty jatkuvana palveluna.",
+      "contact": "Diakoniatyöntekijät; Saarijärven toimisto tiistaisin klo 9–12, Urheilutie 5. Krista-Katariina Hänninen 040 537 7182; Erja Tammelin 040 596 3449.",
+      "source": [
+        "https://www.saarijarvenseurakunta.fi/fi/tule-mukaan/diakonia",
+        "https://www.saarijarvenseurakunta.fi/yhteystiedot/diakonit"
+      ],
+      "verified_on": "2026-12-13"
+    },
+    {
+      "municipality": "Saarijärvi",
+      "category": "Asuminen",
+      "finding": "Hyvinvointialue ohjaa Saarijärven kuntakohtaiseen asumisneuvontaan, mutta kaupungin löydetty asuntotoimiston sivu käsittelee kaupungin vuokra-asuntojen asiakaspalvelua, ei maksutonta asumisneuvontaa. Avoin.",
+      "contact": "Asuntotoimisto, Sivulantie 11; palveluajat ma–to 9–11 ja 12–15, pe 9–12. Tämä on vuokra-asuntojen asiakaspalvelu, ei hyväksytty avustuspalvelu.",
+      "source": [
+        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen",
+        "https://saarijarvi.fi/asuminen-ja-ymparisto/vuokra-asuminen/yhteystiedot-ja-asiakaspalvelu/"
+      ],
+      "verified_on": "2026-12-13"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Saarijärvi",
+      "category": "Ruoka-apu",
+      "name": "Lions-klubien ruokakeräys 13.12.2026",
+      "reason": "Yksittäinen kertaluonteinen lahjoituskeräys, ei avun saajille tarkoitettu säännöllinen maksuton palvelu.",
+      "source": "https://saarijarvi.fi/tapahtumakalenteri/ruokakerays-saarijarven-kaupoissa/"
+    },
+    {
+      "municipality": "Petäjävesi",
+      "category": "Raha",
+      "name": "Seurakunnan kertaluonteinen diakonia-avustus",
+      "reason": "Avustus on pääsääntöisesti kertaluonteinen eikä täytä jatkuvan säännöllisen palvelun rajauskriteeriä.",
+      "source": "https://www.petajavedenseurakunta.fi/apua-ja-tukea"
+    }
+  ],
+  "coverage_note": "23 kuntakategoriaa tarkasteltiin Muuramessa, Petäjävedellä, Pihtiputaalla ja Saarijärvellä. Neljä kunnittaista tietuetta hyväksyttiin samasta Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelusta, rajattuna maksuttomaan tulorajan alittavaan osaan. Petäjäveden ruoka-apu ja Pihtiputaan helluntaiseurakunnan ruoka-apu jäivät vahvistamattomiksi, koska maksuttomuus ja osa käytännön ehdoista eivät vahvistuneet. Muut kategoriat jäivät avoimiksi tai rajattiin pois kertaluonteisina."
+}
