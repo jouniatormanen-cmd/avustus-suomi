@@ -94,3 +94,52 @@ Edellisen muistion jatkokohta oli Keski-Suomi / Luhanka / Ruoka-apu. Ahvenanmaal
 **Keski-Suomi / Muurame / Kotiapu.** Selvitä Muuramen kotipalvelun 0 euron omavastuun tulorajat ja ehdot sekä tarkista erikseen Muuramen vaate-, tavara-, raha- ja asumispalvelut. Sen jälkeen jatka maakunnan kuntajärjestyksessä seuraavaan M-kuntaan eli Petäjävesi (Muurame jälkeen), kuusi kategoriaa järjestyksessä. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 12.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
+
+
+## Kartoituserä 13.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Edellisen muistion jatkokohta oli Keski-Suomi / Muurame / Kotiapu. Ahvenanmaalle tai Brändöhön ei palattu.
+
+### Uudet hyväksytyt tietueet
+- **Muurame / Kotiapu:** Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelun aidosti maksuton osuus hyväksyttiin rajattuna perheille, joiden tulot alittavat vuoden 2026 maksuttomuuden tulorajan. Rajat €/kk perhekoon 1–6 mukaan: 699, 1 290, 2 025, 2 503, 3 030 ja 3 481; lisähenkilö +416 €. Maksuttomuus voidaan arvioida myös yksilökohtaisesti. Muutoin palvelu on maksullinen. Muurame kuuluu palveluohjauksen alueeseen 4: 014 266 3501, ma–to klo 8–14. Tämä korjaa aiemmassa 12.12. tietueessa olleen väärän alueen 3 puhelinnumeron.
+- **Petäjävesi / Kotiapu:** sama hyvinvointialueen palvelu ja sama rajattu tuloperusteinen maksuttomuus. Alue 2: 014 266 3071, ma–to klo 8–14.
+- **Pihtipudas / Kotiapu:** sama hyvinvointialueen palvelu ja sama rajattu tuloperusteinen maksuttomuus. Alue 1: 014 266 3070, ma–to klo 8–14.
+- **Saarijärvi / Kotiapu:** sama hyvinvointialueen palvelu ja sama rajattu tuloperusteinen maksuttomuus. Alue 1: 014 266 3070, ma–to klo 8–14.
+- Kaikissa neljässä tietueessa palvelu edellyttää yksilöllistä palvelutarpeen arviointia ja päätöstä. Hyvinvointialueen yleinen palvelusivu kuvaa palvelun maksulliseksi, mutta virallinen vuoden 2026 asiakasmaksutaulukko sanoo, ettei maksua peritä tulorajan alittuessa. Rekisteriin hyväksyttiin vain tämä rajattu maksuton osa. Lähteet: https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu ; https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf ; https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228.
+
+### Petäjävesi
+- Ruoka-apu: SPR Petäjäveden osasto jakaa kauppojen, koulun ja Petäjäkodin lahjoittamaa hävikkiruokaa osoitteessa Teollisuustie 6 perjantaisin klo 10–11. Kesällä 2026 jako oli kahden viikon välein ja jakoväli voi muuttua lahjoitusten mukaan. Maksuttomuutta ei sivulla sanota nimenomaisesti, joten jätetty vahvistamattomaksi. Yhteys vapaaehtoistoimintaan Airi Lindholm 040 823 9382; diakoni Sairi Suominen 040 765 6176.
+- Diakonia: taloudellinen avustus on harkinnanvaraista ja pääsääntöisesti kertaluonteista; ei hyväksytty jatkuvana rahapalveluna. Seurakunta ilmoittaa myös aineellisen avun maksukorteista, mutta tarkat maksuttomuus- ja käyttöehdot puuttuvat.
+- Vaatteet ja tavarat: jatkuvaa paikallista jakelua ja ehtoja ei vahvistettu.
+- Asuminen: hyvinvointialueen kuntalistalla on Petäjäveden asumisneuvonta, mutta kunnan sivulta ei löytynyt riittävästi yksilöityä palvelukuvausta ja yhteystietoja.
+
+### Pihtipudas
+- Ruoka-apu: Pihtiputaan helluntaiseurakunnan yhteyssivu ilmoittaa jaon joka toinen torstai klo 11–13 ja pyytää soittamaan jakoa edeltävänä maanantaina klo 10–15. Maksuttomuutta, tarkkaa osoitetta ja ehtoja ei vahvistettu seurakunnan omasta lähteestä; jätetty vahvistamattomaksi.
+- SPR-osaston ruoka-avun yhteyshenkilö Mari Paananen 040 761 0268; osaston yhteys 040 705 2433, pihtiputaanosasto@gmail.com. Osaston yhteystiedot eivät yksin vahvista ruoka-avun jakelun ehtoja tai aikataulua.
+- Vaatteet, tavarat, raha ja asuminen: ei riittävää ensisijaista näyttöä jatkuvasta maksuttomasta palvelusta tässä erässä.
+
+### Saarijärvi
+- Seurakunnan diakonia tarjoaa tilapäistä taloudellista apua akuutin hätätilanteen yli; lahjoitusvaatteita ja -tavaroita voi tiedustella omalta diakoniatyöntekijältä. Saarijärven diakoniatoimisto, Urheilutie 5, tiistaisin klo 9–12. Yhteydet Krista-Katariina Hänninen 040 537 7182 ja johtava diakoni Erja Tammelin 040 596 3449.
+- Säännöllistä ruoka-, vaate- tai tavarajakelua Saarijärven keskustassa ei voitu vahvistaa. Pylkönmäen keskiviikon ruokajako on eri paikallinen palvelu, eikä sitä kirjattu Saarijärven keskustan tietueeksi.
+- Kaupungin asuntotoimiston sivu käsittelee vuokra-asuntojen asiakaspalvelua, ei maksutonta asumisneuvontaa. Asuntotoimisto Sivulantie 11; palveluajat ma–to 9–11 ja 12–15, pe 9–12. Ei hyväksytty avustuspalveluksi.
+- 13.12.2026 järjestetty lionsklubien ruokakeräys on kertaluonteinen lahjoitustapahtuma, ei säännöllinen avunsaajapalvelu; poissuljettu.
+
+### Lähteet
+- Petäjäveden seurakunta: https://www.petajavedenseurakunta.fi/apua-ja-tukea/ruoka-apu ; https://www.petajavedenseurakunta.fi/apua-ja-tukea ; https://www.petajavedenseurakunta.fi/yhteystiedot2
+- Pihtiputaan helluntaiseurakunnan ruoka-apusivu: https://yhteyteen.fi/pihtipudas/ ; SPR Pihtiputaan osasto: https://osastot.punainenristi.fi/osastot/pihtiputaan-osasto/yhteystiedot
+- Saarijärven seurakunnan diakonia: https://www.saarijarvenseurakunta.fi/fi/tule-mukaan/diakonia ; diakonit: https://www.saarijarvenseurakunta.fi/yhteystiedot/diakonit ; kaupungin asuntotoimisto: https://saarijarvi.fi/asuminen-ja-ymparisto/vuokra-asuminen/yhteystiedot-ja-asiakaspalvelu/
+- Hyvinvointialueen asumisneuvonta: https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen
+
+### Poissuljetut
+- Saarijärven Lions-klubien ruokakeräys 13.12.2026: kertaluonteinen lahjoitusten keräystapahtuma, ei avunsaajille tarkoitettu säännöllinen palvelu.
+- Petäjäveden seurakunnan pääsääntöisesti kertaluonteinen diakonia-avustus: ei jatkuva säännöllinen raha-apupalvelu.
+- Saarijärven asuntotoimisto: vuokra-asuntojen hallinnollinen asiakaspalvelu, ei vahvistettu maksuttomaksi asumisneuvonnaksi.
+
+### Tallennettu aineisto
+- data/keski-suomi-muurame-petajavesi-pihtipudas-saarijarvi-2026-12-13.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Toivakka / Ruoka-apu.** Muuramen kaikki kuusi kategoriaa on nyt käsitelty (ruoka-apu hyväksyttiin 12.12.; kotiapu hyväksyttiin nyt rajattuna; muut kategoriat jäivät avoimiksi). Petäjävesi, Pihtipudas ja Saarijärvi käsiteltiin kuuden kategorian osalta tässä erässä. Jatka Toivakan kuudella kategorialla järjestyksessä, sitten Uurainen, Viitasaari ja Äänekoski. Keski-Suomen maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
+
+Tarkistuspäivä: 13.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
