@@ -2,8 +2,20 @@
   "schema_version": 1,
   "checked_on": "2026-12-14",
   "region": "Keski-Suomi",
-  "scope": ["Toivakka", "Uurainen", "Viitasaari", "Äänekoski"],
-  "categories": ["Ruoka-apu", "Kotiapu", "Vaatteet", "Tavarat", "Raha", "Asuminen"],
+  "scope": [
+    "Toivakka",
+    "Uurainen",
+    "Viitasaari",
+    "Äänekoski"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
   "accepted": [
     {
       "municipality": "Toivakka",
@@ -15,7 +27,11 @@
       "free": true,
       "conditions": "Maksuton vuoden 2026 asiakasmaksutaulukon tulorajan alittuessa. Perhekoon 1–6 rajat €/kk: 699, 1290, 2025, 2503, 3030, 3481; lisähenkilö +416 €. Muutoin maksullinen. Palvelutarpeen arviointi ja päätös vaaditaan.",
       "contact": "014 266 3072",
-      "source": ["https://www.hyvaks.fi/sites/default/files/2025-10/toivakka-palveluopas-2025.pdf", "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf", "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"],
+      "source": [
+        "https://www.hyvaks.fi/sites/default/files/2025-10/toivakka-palveluopas-2025.pdf",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -28,7 +44,11 @@
       "free": true,
       "conditions": "Maksuton vuoden 2026 asiakasmaksutaulukon tulorajan alittuessa. Perhekoon 1–6 rajat €/kk: 699, 1290, 2025, 2503, 3030, 3481; lisähenkilö +416 €. Muutoin maksullinen. Palvelutarpeen arviointi ja päätös vaaditaan.",
       "contact": "014 266 3072",
-      "source": ["https://www.hyvaks.fi/sites/default/files/2025-10/uurainen-palveluopas-2025.pdf", "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf", "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"],
+      "source": [
+        "https://www.hyvaks.fi/sites/default/files/2025-10/uurainen-palveluopas-2025.pdf",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -41,7 +61,11 @@
       "free": true,
       "conditions": "Maksuton vuoden 2026 asiakasmaksutaulukon tulorajan alittuessa. Perhekoon 1–6 rajat €/kk: 699, 1290, 2025, 2503, 3030, 3481; lisähenkilö +416 €. Muutoin maksullinen. Palvelutarpeen arviointi ja päätös vaaditaan.",
       "contact": "014 266 3070",
-      "source": ["https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu", "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf", "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"],
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -54,7 +78,11 @@
       "free": true,
       "conditions": "Maksuton vuoden 2026 asiakasmaksutaulukon tulorajan alittuessa. Perhekoon 1–6 rajat €/kk: 699, 1290, 2025, 2503, 3030, 3481; lisähenkilö +416 €. Muutoin maksullinen. Palvelutarpeen arviointi ja päätös vaaditaan.",
       "contact": "014 266 3070",
-      "source": ["https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu", "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf", "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"],
+      "source": [
+        "https://www.hyvaks.fi/palvelumme/lapsiperheiden-kotipalvelu",
+        "https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf",
+        "https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -67,37 +95,11 @@
       "free": true,
       "conditions": "Seurakunnan mukaan jaossa kauppojen lahjoittamaa ylijäämäruokaa; perjantaisin ilmainen aamupala ja mukaan otettavaa ruokaa. Kaikki ovat tervetulleita. Ruokaa voi tiedustella muulloinkin diakoniatyöntekijöiltä.",
       "contact": "Diakonissa Anneli Palonen 050 588 4906; diakoni Heidi Syvänen 050 588 4911.",
-      "source": ["https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
       "verified_on": "2026-12-14",
       "notes": "Maanantai- ja perjantairuokajako sekä Eväsreppu kirjataan yhdeksi järjestäjän palvelukokonaisuudeksi, ei erillisiksi kaksoiskappaleiksi."
-    },
-    {
-      "municipality": "Viitasaari",
-      "category": "Vaatteet",
-      "name": "Viitasaaren seurakunnan Takataskun ilmaiskirpputori",
-      "organizer": "Viitasaaren seurakunta",
-      "place": "Seurakuntatalon alakerta, Takatasku, Pappilantie 6, 44500 Viitasaari",
-      "schedule": "Perjantaisin klo 9.30–11 Eväsrepun yhteydessä; muulloin sopimuksen mukaan.",
-      "free": true,
-      "conditions": "Seurakunnan sivun mukaan kaikenikäisille sopivia vaatteita ja kenkiä jaetaan maksutta. Erillistä varallisuustodistusta ei ilmoiteta.",
-      "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
-      "source": ["https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
-      "verified_on": "2026-12-14",
-      "notes": "Source URL is Äänekosken seurakunnan page; this is not valid for Viitasaari. Record held pending correction." 
-    },
-    {
-      "municipality": "Viitasaari",
-      "category": "Tavarat",
-      "name": "Viitasaaren seurakunnan Takataskun ilmaiskirpputori",
-      "organizer": "Viitasaaren seurakunta",
-      "place": "Seurakuntatalon alakerta, Takatasku, Pappilantie 6, 44500 Viitasaari",
-      "schedule": "Perjantaisin klo 9.30–11 Eväsrepun yhteydessä; muulloin sopimuksen mukaan.",
-      "free": true,
-      "conditions": "Seurakunnan sivun mukaan jaossa kodin tarvikkeita; huonekaluja tarvitseville erillisestä varastosta. Maksuttomuus käy ilmi ilmaiskirpputori-nimestä ja jakokuvauksesta.",
-      "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
-      "source": ["https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
-      "verified_on": "2026-12-14",
-      "notes": "Source URL is Äänekosken seurakunnan page; this is not valid for Viitasaari. Record held pending correction."
     },
     {
       "municipality": "Äänekoski",
@@ -109,7 +111,9 @@
       "free": true,
       "conditions": "Maksuton ruoka-apu tilapäisesti vaikeassa elämäntilanteessa oleville kotitalouksille. Ensin asiointi diakoniatoimistossa ja taloustilanteen selvitys; ruokakassilähete vaaditaan. Kassi haetaan henkilökohtaisesti.",
       "contact": "Asiointi oman alueen diakoniatyöntekijän kanssa; seurakunnan diakoniatyöntekijöiden yhteystiedot seurakunnan sivulla.",
-      "source": ["https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
+      "source": [
+        "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -122,7 +126,9 @@
       "free": true,
       "conditions": "Seurakunnan aikuistoiminnan sivulla ilmoitettu maksuttomaksi aamupuuroksi. Avoin aamupalapalvelu, ei tarveharkintaa ilmoitettu.",
       "contact": "Äänekosken seurakunnan vaihde / diakoniatyö.",
-      "source": ["https://www.aanekoskenseurakunta.fi/tule-mukaan/aikuisille"],
+      "source": [
+        "https://www.aanekoskenseurakunta.fi/tule-mukaan/aikuisille"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -135,7 +141,9 @@
       "free": true,
       "conditions": "Maksutonta asuntojen korjaus- ja muutostarpeiden arviointia sekä korjausavustusten hakemisessa auttamista yli 65-vuotiaille ja muille sivulla mainituille kohderyhmille. Itse remontit ja materiaalit ovat asiakkaan maksettavia.",
       "contact": "Jukka Lampi 0400 162 494, jukka.lampi@vtkl.fi.",
-      "source": ["https://www.aanekoski.fi/asuminen-ja-ymparisto/asumisen-palvelut/korjaus-ja-energianneuvonta"],
+      "source": [
+        "https://www.aanekoski.fi/asuminen-ja-ymparisto/asumisen-palvelut/korjaus-ja-energianneuvonta"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -148,7 +156,9 @@
       "free": true,
       "conditions": "Maksuton, ilman ajanvarausta. Kohderyhmä maahanmuuttaneet; neuvontaa mm. asumisesta, työstä, koulutuksesta, sosiaaliturvasta ja terveydenhoidosta.",
       "contact": "Almira Pakarinen 040 831 5073, immigrant.info@aanekoski.fi; lisätiedot Titta Veijanen 040 701 8642.",
-      "source": ["https://app.aanekoski.fi/maahanmuuttaneet/maahanmuuttaneiden-neuvontapiste"],
+      "source": [
+        "https://app.aanekoski.fi/maahanmuuttaneet/maahanmuuttaneiden-neuvontapiste"
+      ],
       "verified_on": "2026-12-14"
     }
   ],
@@ -158,14 +168,19 @@
       "category": "Ruoka-apu",
       "finding": "Toivakan seurakunnan vanhoissa vuosien 2020–2021 kunnan ilmoitusliitteissä kuvataan EU-ruokajakoa, mutta toiminta-aika on historiallinen eikä nykyistä säännöllistä jakelua vahvistettu. Nykyinen seurakuntarakenne ja toiminnan jatkuminen on selvitettävä Jyväskylän seurakunnalta.",
       "contact": "Toivakan seurakunnan historiallinen yhteys 0400 358 834; kunnan seurakuntaluettelo: https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/",
-      "source": ["https://www.toivakka.fi/wp-content/uploads/2019/09/Perhevakka-palveluesite.pdf", "https://www.toivakka.fi/wp-content/uploads/2021/06/Toivakka_Toimii_-2021_1.pdf"],
+      "source": [
+        "https://www.toivakka.fi/wp-content/uploads/2019/09/Perhevakka-palveluesite.pdf",
+        "https://www.toivakka.fi/wp-content/uploads/2021/06/Toivakka_Toimii_-2021_1.pdf"
+      ],
       "verified_on": "2026-12-14"
     },
     {
       "municipality": "Toivakka",
       "category": "Raha",
       "finding": "Toivakan seurakunnan diakoniatyöstä löytyi historiallinen yhteystieto, mutta nykyistä jatkuvaa maksutonta raha-apupalvelua ja ehtoja ei vahvistettu. Kertaluonteinen harkinnanvarainen kriisiapu ei täytä säännöllisen palvelun hyväksymiskriteeriä.",
-      "source": ["https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/"],
+      "source": [
+        "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -173,7 +188,9 @@
       "category": "Ruoka-apu",
       "finding": "Uuraisten seurakunnan diakonia vahvistaa ruoka-avun ennakoimattomissa kriisitilanteissa ja ESR+ aineellisen avun hankkeen, mutta palvelu on pääsääntöisesti kertaluonteista eikä säännöllistä jakeluaikaa tai jakelupaikkaa ilmoiteta. Ei hyväksytty jatkuvana ruoka-apupalveluna.",
       "contact": "Diakoni Henna Parhiala 040 869 8730, Topintie 1, 41230 Uurainen.",
-      "source": ["https://www.uuraistenseurakunta.fi/ryhmat/diakonia"],
+      "source": [
+        "https://www.uuraistenseurakunta.fi/ryhmat/diakonia"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -181,7 +198,9 @@
       "category": "Raha",
       "finding": "Seurakunnan taloudellinen tuki on kaikille kunnan asukkaille mahdollinen, mutta harkinnanvaraista ja pääsääntöisesti kertaluonteista. Ei hyväksytty jatkuvaksi raha-apupalveluksi.",
       "contact": "Henna Parhiala 040 869 8730.",
-      "source": ["https://www.uuraistenseurakunta.fi/ryhmat/diakonia"],
+      "source": [
+        "https://www.uuraistenseurakunta.fi/ryhmat/diakonia"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -189,7 +208,9 @@
       "category": "Raha",
       "finding": "Seurakunnan diakoniatyö tarjoaa taloustilanteen selvittelyä, mutta jatkuvaa rahallista avustuspalvelua ei vahvistettu. Yksilöllinen kriisiapu ei ole säännöllinen rahaetuus.",
       "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
-      "source": ["https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -197,30 +218,18 @@
       "category": "Raha",
       "finding": "Seurakunnan diakonia tarjoaa aineellista apua harkinnanvaraisesti akuutissa tilanteessa, mutta kyse ei ole jatkuvasta rahaetuudesta. Ei hyväksytty säännölliseksi raha-avuksi.",
       "contact": "Seurakunnan diakoniatyöntekijät; yhteystiedot seurakunnan sivulla.",
-      "source": ["https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
-      "verified_on": "2026-12-14"
-    },
-    {
-      "municipality": "Äänekoski",
-      "category": "Vaatteet",
-      "finding": "Seurakunnan virallinen sivu vahvistaa ilmaiskirpputorin, josta saa vaatteita, kenkiä ja kodin tarvikkeita. Tämä palvelu sijaitsee Äänekoskella, ei Viitasaarella. Kirjattu erikseen Äänekosken paikalliseksi palveluksi.",
-      "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
-      "source": ["https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
-      "verified_on": "2026-12-14"
-    },
-    {
-      "municipality": "Äänekoski",
-      "category": "Tavarat",
-      "finding": "Seurakunnan ilmaiskirpputorilla jaetaan kodin tarvikkeita ja tarvittaessa huonekaluja erillisestä varastosta. Palvelu vahvistuu samasta lähteestä kuin vaatejakelu; nämä ovat saman ilmaiskirpputorin kaksi kategoriaa, eivät erillisiä palveluja.",
-      "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
-      "source": ["https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"],
+      "source": [
+        "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
       "verified_on": "2026-12-14"
     },
     {
       "municipality": "Toivakka",
       "category": "Vaatteet",
       "finding": "Tämän kierroksen nykyisistä järjestäjälähteistä ei vahvistettu jatkuvaa maksutonta jakelua. Vanhojen seurakuntailmoitusten kirpputoritiedot eivät riitä nykyisen palvelun hyväksymiseen.",
-      "source": ["https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/"],
+      "source": [
+        "https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/jarjestot/seurakunnat/"
+      ],
       "verified_on": "2026-12-14"
     },
     {
@@ -258,6 +267,24 @@
       "category": "Asuminen",
       "finding": "Tämän kierroksen virallisista kunta- ja seurakuntalähteistä ei vahvistettu yleistä jatkuvaa maksutonta asumisneuvontaa. Vanhustyön keskusliiton korjausneuvonta on kirjattu erikseen Äänekosken maakunnallisena palveluna.",
       "verified_on": "2026-12-14"
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Vaatteet",
+      "finding": "Ruoka-aputietokanta kertoo Takataskun ilmaiskirpputorista, mutta Viitasaaren seurakunnan omalta sivulta ei tässä tarkistuksessa löytynyt vahvistusta vaatejakelulle. Ei hyväksytty.",
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-14"
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Tavarat",
+      "finding": "Paikallisessa ruoka-aputietokannassa mainitaan ilmaiskirpputori, mutta järjestäjän omalta sivulta ei saatu vahvistusta maksuttomasta tavarajakeluista. Ei hyväksytty.",
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-14"
     }
   ],
   "excluded": [
@@ -276,5 +303,5 @@
       "source": "https://www.toivakka.fi/wp-content/uploads/2021/06/Toivakka_Toimii_-2021_1.pdf"
     }
   ],
-  "coverage_note": "24 kuntakategoriaa seulottiin Toivakassa, Uuraisilla, Viitasaarella ja Äänekoskella. Hyväksytyt kunnittaiset kotipalvelut ovat sama Keski-Suomen hyvinvointialueen palvelu ja maksuttomia vain vuoden 2026 tulorajan alittuessa. Viitasaaren seurakunnan ruokajako ja ilmaiskirpputori sekä Äänekosken seurakunnan ruokapankki, maksuton aamupuuro ja ilmaiskirpputori vahvistuivat järjestäjien omilta sivuilta. Äänekoskella vahvistuivat lisäksi maksuton, rajatulle kohderyhmälle tarkoitettu korjausneuvonta ja maahanmuuttaneiden asumisneuvonta. Toivakan nykyinen ruoka-apu jäi avoimeksi: löydetyt EU-jakotiedot ovat vuosilta 2020–2021. Uuraisilla seurakunnan ruoka- ja raha-apu on pääsääntöisesti kertaluonteista eikä jatkuva jakelupalvelu. Maakuntaa ei merkitä valmiiksi."
+  "coverage_note": "24 kuntakategoriaa seulottiin Toivakassa, Uuraisilla, Viitasaarella ja Äänekoskella. Hyväksytyt kunnittaiset kotipalvelut ovat sama Keski-Suomen hyvinvointialueen palvelu ja maksuttomia vain vuoden 2026 tulorajan alittuessa. Viitasaaren seurakunnan ruokajako vahvistui järjestäjän omalta sivulta. Äänekosken seurakunnan ruokapankki, maksuton aamupuuro ja ilmaiskirpputori vahvistuivat järjestäjien omilta sivuilta. Äänekoskella vahvistuivat lisäksi maksuton, rajatulle kohderyhmälle tarkoitettu korjausneuvonta ja maahanmuuttaneiden asumisneuvonta. Viitasaaren ilmaiskirpputoria ei hyväksytty, koska sen paikallinen toissijainen hakemistotieto ei saanut vahvistusta järjestäjän omalta sivulta. Toivakan nykyinen ruoka-apu jäi avoimeksi: löydetyt EU-jakotiedot ovat vuosilta 2020–2021. Uuraisilla seurakunnan ruoka- ja raha-apu on pääsääntöisesti kertaluonteista eikä jatkuva jakelupalvelu. Maakuntaa ei merkitä valmiiksi."
 }
