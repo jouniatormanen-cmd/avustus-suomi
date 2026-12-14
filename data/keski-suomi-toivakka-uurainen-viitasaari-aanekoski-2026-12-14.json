@@ -106,7 +106,7 @@
       "category": "Ruoka-apu",
       "name": "Äänekosken seurakunnan Ruokapankki",
       "organizer": "Äänekosken seurakunta",
-      "place": "Äänekoski; Ruokapankin noutopaikka, tarkka osoite varmistettava diakoniatoimistosta",
+      "place": "Kirkon OLKKARI / ruokapankin sisäänkäynti, Kauppakatu 12, 44100 Äänekoski",
       "schedule": "Keskiviikkoisin ja perjantaisin klo 9–11.30.",
       "free": true,
       "conditions": "Maksuton ruoka-apu tilapäisesti vaikeassa elämäntilanteessa oleville kotitalouksille. Ensin asiointi diakoniatoimistossa ja taloustilanteen selvitys; ruokakassilähete vaaditaan. Kassi haetaan henkilökohtaisesti.",
@@ -160,6 +160,38 @@
         "https://app.aanekoski.fi/maahanmuuttaneet/maahanmuuttaneiden-neuvontapiste"
       ],
       "verified_on": "2026-12-14"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Vaatteet",
+      "name": "Äänekosken seurakunnan ilmaiskirpputori",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Seurakuntatalon alakerta; kirpputorin tarkka sisäänkäynti tiedustellaan paikalla, Äänekoski",
+      "schedule": "Perjantaisin Eväsrepun yhteydessä klo 9.30–11; muulloin sopimuksen mukaan.",
+      "free": true,
+      "conditions": "Kaikenikäisille sopivia vaatteita ja kenkiä jaetaan maksutta. Huonekaluja tarvitseville erillisestä varastosta.",
+      "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
+      "source": [
+        "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-14",
+      "notes": "Vaatteet ja kodin tarvikkeet kirjataan saman ilmaiskirpputoripalvelun eri kategorioiksi."
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Tavarat",
+      "name": "Äänekosken seurakunnan ilmaiskirpputori",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Seurakuntatalon alakerta; huonekalut erillisessä varastossa, Äänekoski",
+      "schedule": "Perjantaisin Eväsrepun yhteydessä klo 9.30–11; muulloin sopimuksen mukaan.",
+      "free": true,
+      "conditions": "Kodintarvikkeita ja tarvittaessa huonekaluja jaetaan maksutta tarvitseville.",
+      "contact": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911.",
+      "source": [
+        "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-14",
+      "notes": "Sama ilmaiskirpputoripalvelu kuin vaatejaossa; ei erillinen palvelu."
     }
   ],
   "unverified": [
@@ -303,5 +335,5 @@
       "source": "https://www.toivakka.fi/wp-content/uploads/2021/06/Toivakka_Toimii_-2021_1.pdf"
     }
   ],
-  "coverage_note": "24 kuntakategoriaa seulottiin Toivakassa, Uuraisilla, Viitasaarella ja Äänekoskella. Hyväksytyt kunnittaiset kotipalvelut ovat sama Keski-Suomen hyvinvointialueen palvelu ja maksuttomia vain vuoden 2026 tulorajan alittuessa. Viitasaaren seurakunnan ruokajako vahvistui järjestäjän omalta sivulta. Äänekosken seurakunnan ruokapankki, maksuton aamupuuro ja ilmaiskirpputori vahvistuivat järjestäjien omilta sivuilta. Äänekoskella vahvistuivat lisäksi maksuton, rajatulle kohderyhmälle tarkoitettu korjausneuvonta ja maahanmuuttaneiden asumisneuvonta. Viitasaaren ilmaiskirpputoria ei hyväksytty, koska sen paikallinen toissijainen hakemistotieto ei saanut vahvistusta järjestäjän omalta sivulta. Toivakan nykyinen ruoka-apu jäi avoimeksi: löydetyt EU-jakotiedot ovat vuosilta 2020–2021. Uuraisilla seurakunnan ruoka- ja raha-apu on pääsääntöisesti kertaluonteista eikä jatkuva jakelupalvelu. Maakuntaa ei merkitä valmiiksi."
+  "coverage_note": "24 kuntakategoriaa seulottiin Toivakassa, Uuraisilla, Viitasaarella ja Äänekoskella. Hyväksytyt kunnittaiset kotipalvelut ovat sama Keski-Suomen hyvinvointialueen palvelu ja maksuttomia vain vuoden 2026 tulorajan alittuessa. Viitasaaren seurakunnan ruokajako vahvistui järjestäjän omalta sivulta. Äänekosken seurakunnan ruokapankki, maksuton aamupuuro ja ilmaiskirpputori vahvistuivat järjestäjien omilta sivuilta; lisäksi Äänekoskella vahvistuivat maksuton, rajatulle kohderyhmälle tarkoitettu korjausneuvonta ja maahanmuuttaneiden asumisneuvonta. Viitasaaren vaate- ja tavarajakelua ei hyväksytty, koska toissijainen hakemistotieto ei saanut vahvistusta järjestäjän omalta sivulta. Toivakan nykyinen ruoka-apu jäi avoimeksi: löydetyt EU-jakotiedot ovat vuosilta 2020–2021. Uuraisilla seurakunnan ruoka- ja raha-apu on pääsääntöisesti kertaluonteista eikä jatkuva jakelupalvelu. Maakuntaa ei merkitä valmiiksi."
 }
