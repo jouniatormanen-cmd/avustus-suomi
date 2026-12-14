@@ -143,3 +143,46 @@ Edellisen muistion jatkokohta oli Keski-Suomi / Muurame / Kotiapu. Ahvenanmaalle
 **Keski-Suomi / Toivakka / Ruoka-apu.** Muuramen kaikki kuusi kategoriaa on nyt käsitelty (ruoka-apu hyväksyttiin 12.12.; kotiapu hyväksyttiin nyt rajattuna; muut kategoriat jäivät avoimiksi). Petäjävesi, Pihtipudas ja Saarijärvi käsiteltiin kuuden kategorian osalta tässä erässä. Jatka Toivakan kuudella kategorialla järjestyksessä, sitten Uurainen, Viitasaari ja Äänekoski. Keski-Suomen maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 13.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
+
+
+## Kartoituserä 14.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Edellisen muistion täsmällinen jatkokohta oli Keski-Suomi / Toivakka / Ruoka-apu. Ahvenanmaalle tai Brändöhön ei palattu.
+
+### Uudet hyväksytyt tietueet
+- **Toivakka / Kotiapu:** Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelun tuloperusteisesti maksuton osuus. Vuoden 2026 rajat €/kk perhekoon 1–6 mukaan 699, 1 290, 2 025, 2 503, 3 030 ja 3 481; lisähenkilö +416 €. Muutoin maksullinen. Palvelutarpeen arviointi ja päätös vaaditaan. Yhteys 014 266 3072, ma–to klo 8–14. Lähteet: Toivakan palveluopas https://www.hyvaks.fi/sites/default/files/2025-10/toivakka-palveluopas-2025.pdf ; asiakasmaksut 2026 https://www.hyvaks.fi/sites/default/files/2025-12/Sosiaali-ja%20terveydenhuollon%20sek%C3%A4%20pelastustoimen%20asiakasmaksut%201.1.2026%20alkaen.pdf ; aluejako https://www.hyvaks.fi/uutiset/lapsiperheiden-kotipalvelun-puhelinnumerot-muuttuvat-228.
+- **Uurainen / Kotiapu:** sama rajattu tuloperusteisesti maksuton palvelu, yhteys 014 266 3072 ma–to klo 8–14. Uuraisten palveluopas https://www.hyvaks.fi/sites/default/files/2025-10/uurainen-palveluopas-2025.pdf sekä vuoden 2026 asiakasmaksutaulukko ja aluejakotiedote yllä.
+- **Viitasaari / Kotiapu:** sama rajattu maksuton palvelu, yhteys 014 266 3070 ma–to klo 8–14.
+- **Äänekoski / Kotiapu:** sama rajattu maksuton palvelu, yhteys 014 266 3070 ma–to klo 8–14.
+- **Viitasaari / Ruoka-apu:** Viitasaaren seurakunnan Takataskun ruokajako, Pappilantie 6. Maanantaisin klo 9–10 ja perjantaisin klo 9.30–11 Eväsreppu. Seurakunnan sivu kertoo kauppojen lahjoittaman ylijäämäruoan jakelusta; perjantaisin ilmainen aamupala ja mukaan otettavaa ruokaa, kaikki tervetulleita. Diakonissa Anneli Palonen 050 588 4906; diakoni Heidi Syvänen 050 588 4911. Lähde https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat.
+- **Äänekoski / Ruoka-apu:** Äänekosken seurakunnan maksuton Ruokapankki, keskiviikkoisin ja perjantaisin klo 9–11.30. Tilapäisesti vaikeassa tilanteessa oleville kotitalouksille; ensin diakoniatoimistossa taloustilanteen selvitys ja ruokapankkilähete, kassi haetaan henkilökohtaisesti. Seurakunnan sivu vahvistaa myös sijaintivihjeen Kauppakatu 12 (ruokapankin ovikello Kirkon OLKKARissa); osoite ja yhteystiedot varmistetaan tarvittaessa diakoniatoimistosta. Lähde https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat.
+- **Äänekoski / Ruoka-apu:** seurakunnan maksuton aamupuuro torstaisin klo 7.30–10 seurakuntakeskuksella, Vellamontie 1 A. Lähde https://www.aanekoskenseurakunta.fi/tule-mukaan/aikuisille.
+- **Äänekoski / Vaatteet ja Tavarat:** Äänekosken seurakunnan ilmaiskirpputori, seurakuntatalon alakerrassa. Perjantaisin Eväsrepun yhteydessä klo 9.30–11, muulloin sopimuksen mukaan. Vaatteita, kenkiä ja kodin tarvikkeita; huonekaluja tarvitseville erillisestä varastosta. Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911. Lähde https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat. Vaatteet ja tavarat ovat saman palvelun kaksi kategoriaa.
+- **Äänekoski / Asuminen:** Vanhustyön keskusliiton maksuton korjausneuvonta yli 65-vuotiaille ja muille sivulla mainituille kohderyhmille. Asunnon korjaustarpeiden arviointi ja avustusten hakemisen tuki maksutonta, remonttikulut asiakkaalle. Keski-Suomen alueen korjausneuvoja Jukka Lampi 0400 162 494, Jouhikkukuja 6, Äänekoski. Lähde https://www.aanekoski.fi/asuminen-ja-ymparisto/asumisen-palvelut/korjaus-ja-energianneuvonta.
+- **Äänekoski / Asuminen:** kaupungin maahanmuuttaneiden neuvontapisteen maksuton asumisneuvonta rajatulle kohderyhmälle. Tiistaisin klo 13.30–15.30 Koskelassa, Rautatienkatu 25, Suolahti; keskiviikkoisin klo 14–16 Perhekeskus Kerkässä, Koulunmäenkatu 6A, Äänekoski. Almira Pakarinen 040 831 5073, immigrant.info@aanekoski.fi. Lähde https://app.aanekoski.fi/maahanmuuttaneet/maahanmuuttaneiden-neuvontapiste.
+
+### Vahvistamattomat / avoimet
+- **Toivakka:** vuosien 2020–2021 kunnan ilmoitusliitteissä kuvattu EU-ruokajako ei vahvista nykyistä palvelua. Toivakan seurakunta liittyi Jyväskylän seurakuntaan vuoden 2025 alussa; nykyinen Toivakan ruoka-avun järjestely ja säännöllinen aikataulu on tarkistettava Jyväskylän seurakunnan ajantasaisista lähteistä. Vaatteet, tavarat, raha ja asuminen jäivät avoimiksi.
+- **Uurainen:** Uuraisten seurakunnan diakonia vahvistaa ruoka-avun ja aineellisen avun ennakoimattomissa kriisitilanteissa sekä ESR+ aineellisen avun hankkeen. Avustaminen on järjestäjän mukaan pääsääntöisesti kertaluonteista; säännöllistä ruokajakoaikoja tai jakelupaikkaa ei ilmoiteta. Diakoni Henna Parhiala 040 869 8730. Vaatteet, tavarat ja asuminen jäivät avoimiksi. Lähde https://www.uuraistenseurakunta.fi/ryhmat/diakonia.
+- **Viitasaari:** vaate- ja tavarajakelu esiintyy toissijaisessa ruoka-apuhakemistossa, mutta seurakunnan omalta sivulta ei saatu sille vahvistusta; ei hyväksytty. Raha-apu on diakonian harkinnanvaraista kriisiapua, ei jatkuva etuus. Asumisen yleistä maksutonta neuvontaa ei tässä erässä vahvistettu.
+- **Äänekoski:** raha-avustus on diakonian harkinnanvaraista kriisiapua, ei jatkuva etuus.
+
+### Poissuljetut
+- Toivakan EU-ruokajako 2020–2021: vanhentunut aikataulu, nykyistä jatkuvuutta ei vahvistettu.
+- Uuraisten seurakunnan pääsääntöisesti kertaluonteinen taloudellinen ja ruoka-apu: ei kirjata jatkuvaksi säännölliseksi raha- tai jakelupalveluksi.
+
+### Duplikaattien esto
+- Toivakan, Uuraisten, Viitasaaren ja Äänekosken lapsiperheiden kotipalvelut ovat saman hyvinvointialueen alueellinen palvelu; kunnittaiset soveltuvuustietueet pidetään erillisinä. Palvelun maksuton osa on rajattu tulorajan alittaville.
+- Viitasaaren seurakunnan maanantai- ja perjantairuokajako on yksi palvelukokonaisuus.
+- Äänekosken seurakunnan vaate- ja tavarajako on yksi ilmaiskirpputoripalvelu kahdessa kategoriassa.
+- Äänekosken Ruokapankki ja torstain aamupuuro ovat eri palvelumuodot eri aikatauluin.
+- Vanhustyön keskusliiton korjausneuvonta palvelee koko Keski-Suomea; tämä kirjattiin maakunnalliseksi palveluksi Äänekosken toimipisteen kautta eikä sitä kopioida joka kuntaan.
+
+### Tallennettu aineisto
+- data/keski-suomi-toivakka-uurainen-viitasaari-aanekoski-2026-12-14.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Toivakka / Vaatteet.** Toivakan ruoka-apu on seulottu mutta nykyinen tilanne jäi avoimeksi. Jatka Toivakan jäljellä olevien kategorioiden täydentämisestä (Kotiapu on hyväksytty; Vaatteet, Tavarat, Raha, Asuminen avoinna), sitten Uurainen, Viitasaari ja Äänekoski aiempien avoimien kohtien täydennyksenä. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
+
+Tarkistuspäivä: 14.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
