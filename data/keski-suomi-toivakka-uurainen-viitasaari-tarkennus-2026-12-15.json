@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-15",
+  "region": "Keski-Suomi",
+  "scope": [
+    "Toivakka",
+    "Uurainen",
+    "Viitasaari",
+    "Äänekoski"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted": [
+    {
+      "municipality": "Viitasaari",
+      "category": "Vaatteet",
+      "name": "Viitasaaren seurakunnan Takataskun ilmaiskirpputori – vaatteet ja kengät",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Seurakuntatalon alakerta, Takatasku, Pappilantie 6, 44500 Viitasaari",
+      "schedule": "Perjantaisin klo 9.30–11 Eväsrepun yhteydessä; muulloin sopimuksen mukaan.",
+      "free": true,
+      "conditions": "Järjestäjän sivun mukaan kaikenikäisille sopivia vaatteita ja kenkiä jaetaan maksutta. Huonekalut ovat erillisessä varastossa tarvitseville. Käynti Takataskun kautta; sijaintia voi kysyä paikan päällä.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911.",
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-15",
+      "notes": "Vahvistaa aiemman vahvistamattoman hakemistohavainnon. Sama ilmaiskirpputori kirjataan vain yhtenä palveluna kategoriassa Vaatteet."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Tavarat",
+      "name": "Viitasaaren seurakunnan Takataskun ilmaiskirpputori – kodintarvikkeet ja huonekalut",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Seurakuntatalon alakerta, Takatasku, Pappilantie 6, 44500 Viitasaari; huonekalut erillisessä varastossa",
+      "schedule": "Perjantaisin klo 9.30–11 Eväsrepun yhteydessä; muulloin sopimuksen mukaan.",
+      "free": true,
+      "conditions": "Järjestäjän sivun mukaan kodin tarvikkeita ja huonekaluja jaetaan maksutta tarvitseville. Huonekalut erillisestä varastosta. Saatavuus vaihtelee lahjoitusten mukaan.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911.",
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-15",
+      "notes": "Sama ilmaiskirpputori kuin vaatejaossa; eri kategoria, ei erillinen palvelu."
+    }
+  ],
+  "unverified": [
+    {
+      "municipality": "Toivakka",
+      "category": "Vaatteet",
+      "finding": "Tämän tarkistuksen nykyisistä kunnan, seurakunnan ja hyvinvointialueen ensisijaisista lähteistä ei vahvistunut jatkuvaa maksutonta vaatejakelua. Jyväskylän seurakunnan Toivakan diakoniatyöntekijä voi olla oikea lisäselvityksen yhteyshenkilö, mutta julkista jakeluaikaa tai ehtoja ei ole julkaistu.",
+      "contact": "Elina Sarlund, diakoni, 040 716 4221; Salomonin tie 8, 41660 Toivakka.",
+      "source": [
+        "https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+        "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Tavarat",
+      "finding": "Jatkuvaa maksutonta tavarajakelua ei vahvistettu ensisijaisista lähteistä. Diakoniatyöntekijältä voi tiedustella yksilöllistä apua, mutta sitä ei kirjata palveluksi ilman julkisia ehtoja ja toistuvaa toimintaa.",
+      "contact": "Elina Sarlund 040 716 4221.",
+      "source": [
+        "https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Raha",
+      "finding": "Diakoniatyöntekijä on tavoitettavissa, mutta jatkuvaa säännöllistä raha-apupalvelua tai sen ehtoja ei vahvistettu. Yksilöllistä kriisiapua ei lasketa jatkuvaksi rahaetuudeksi.",
+      "contact": "Elina Sarlund 040 716 4221.",
+      "source": [
+        "https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+        "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Asuminen",
+      "finding": "Hyvinvointialueen yleinen asumissivu ohjaa kuntien asumisneuvontaan, mutta Toivakan paikallisen maksuttoman asumisneuvonnan palvelukuvausta, yhteystietoa ja aukioloa ei saatu yksilöityä tässä tarkistuksessa.",
+      "source": [
+        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Ruoka-apu",
+      "finding": "Uuraisten seurakunnan diakonia kuvaa ruoka-apua kriisitilanteissa ja aineellisen avun hankkeen yhteydessä, mutta säännöllistä jakeluaikaa ja kaikille tai määritellylle kohderyhmälle jatkuvasti avointa jakelupistettä ei vahvistettu. Ei hyväksytä jatkuvaksi ruokajakeluksi.",
+      "contact": "Henna Parhiala 040 869 8730; Topintie 1, 41230 Uurainen.",
+      "source": [
+        "https://www.uuraistenseurakunta.fi/ryhmat/diakonia"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Vaatteet",
+      "finding": "Jatkuvaa maksutonta vaatejakelua ei vahvistettu järjestäjien ajantasaisista ensisijaisista lähteistä.",
+      "source": [
+        "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+        "https://www.hyvaks.fi/hyvinvointialue/tietoa-hyvinvointialueesta/viestintamateriaalit/palveluopas"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Tavarat",
+      "finding": "Jatkuvaa maksutonta tavarajakelua ei vahvistettu järjestäjien ajantasaisista ensisijaisista lähteistä.",
+      "source": [
+        "https://www.uuraistenseurakunta.fi/ryhmat/diakonia"
+      ],
+      "verified_on": "2026-12-15"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Asuminen",
+      "finding": "Hyvinvointialueen asumissivu ohjaa Uuraisten kunnan asumisneuvontaan, mutta varsinaista paikallista palvelukuvausta, yhteystietoa ja aukioloa ei saatu vahvistettua tässä erässä.",
+      "source": [
+        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen"
+      ],
+      "verified_on": "2026-12-15"
+    }
+  ],
+  "excluded": [
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "name": "Toivakan seurakuntakodin maksuton keittopäivä 11.12.2026",
+      "reason": "Yksittäinen päiväkohtainen tapahtumailmoitus, ei vahvistettu jatkuvaksi säännölliseksi palveluksi; käyttäjän rajauksen mukaan kertaluonteiset tapahtumat jätetään pois.",
+      "source": "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-12-11/keittopaiva-seurakuntakodilla"
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "name": "Soppaa ja seurustelua Nisulassa 2.11.2026",
+      "reason": "Ilmoitettu hinta 10 euroa; maksullinen ruokailu ei täytä maksuttomuuskriteeriä.",
+      "source": "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-11-02/soppaa-ja-seurustelua-nisulassa"
+    }
+  ],
+  "coverage_note": "Tässä erässä tarkennettiin Toivakan ja Uuraisten avoimia kategorioita sekä korjattiin Viitasaaren aiempi luokittelu. Viitasaaren seurakunnan oma ajantasainen Arjen ongelmat -sivu vahvistaa Takataskun ilmaiskirpputorin, josta jaetaan maksutta vaatteita, kenkiä, kodin tarvikkeita ja huonekaluja. Tämä korjaa aiemman vahvistamattoman merkinnän. Toivakan joulukuun 11. päivän maksuton keittopäivä on kertaluonteinen tapahtuma eikä kelpaa rekisteriin; marraskuun ruokailu oli maksullinen. Toivakan vaate-, tavara-, raha- ja asumispalvelut jäivät osin avoimiksi. Uuraisten ruoka-apu on kriisitilanteissa harkinnanvaraista eikä säännöllinen julkinen jakelu; muut avoimet kategoriat eivät saaneet riittävää ensisijaista vahvistusta. Keski-Suomea ei merkitä valmiiksi."
+}
