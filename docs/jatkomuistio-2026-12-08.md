@@ -186,3 +186,39 @@ Edellisen muistion täsmällinen jatkokohta oli Keski-Suomi / Toivakka / Ruoka-a
 **Keski-Suomi / Toivakka / Vaatteet.** Toivakan ruoka-apu on seulottu mutta nykyinen tilanne jäi avoimeksi. Jatka Toivakan jäljellä olevien kategorioiden täydentämisestä (Kotiapu on hyväksytty; Vaatteet, Tavarat, Raha, Asuminen avoinna), sitten Uurainen, Viitasaari ja Äänekoski aiempien avoimien kohtien täydennyksenä. Maakuntaa ei merkitä valmiiksi ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 14.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
+
+
+## Kartoituserä 15.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Edellisen 14.12. muistion täsmällinen jatkokohta oli Keski-Suomi / Toivakka / Vaatteet. Ahvenanmaalle tai Brändöhön ei palattu.
+
+### Uudet hyväksytyt tietueet ja korjaus
+- **Viitasaari / Vaatteet:** Viitasaaren seurakunnan Takataskun ilmaiskirpputori jakaa maksutta kaikenikäisille sopivia vaatteita ja kenkiä. Seurakuntatalon alakerta, Takatasku, Pappilantie 6, 44500 Viitasaari. Avoinna perjantaisin klo 9.30–11 Eväsrepun yhteydessä; muulloin sopimuksen mukaan. Yhteydet Anneli Palonen 050 5884 906 ja Heidi Syvänen 050 5884 911.
+- **Viitasaari / Tavarat:** sama Takataskun ilmaiskirpputori jakaa kodin tarvikkeita ja erillisestä varastosta huonekaluja maksutta tarvitseville. Sama paikka, aika ja yhteyshenkilöt kuin vaatejaossa. Tämä on saman palvelun toinen kategoria, ei erillinen palvelu.
+- **Korjaus aiempaan 14.12. aineistoon:** Viitasaaren vaate- ja tavarajako oli merkitty vahvistamattomaksi. Järjestäjän oma sivu vahvistaa molemmat. Aiempi status korjataan näiden kategorioiden osalta hyväksytyksi; ei luoda duplikaattia.
+
+### Toivakka
+- Vaatteet ja tavarat: ajantasaisista ensisijaisista lähteistä ei vahvistettu jatkuvaa maksutonta jakelua. Diakoni Elina Sarlund 040 716 4221, Salomonin tie 8, 41660 Toivakka, on nykyinen paikallinen yhteyshenkilö, mutta julkisia jakeluaikoja/ehtoja ei ole.
+- Raha: diakoniatyöstä voi saada yksilöllistä apua, mutta jatkuvaa säännöllistä raha-apupalvelua ei vahvistettu.
+- Asuminen: hyvinvointialueen asumissivu ohjaa kuntien asumisneuvontaan, mutta Toivakan paikallista palvelukuvausta ja yhteystietoja ei yksilöity.
+- Ruoka-apu: Jyväskylän seurakunnan 11.12.2026 maksuton keittopäivä oli yksittäinen tapahtuma, ei säännöllinen palvelu. Nisulan 2.11.2026 ruokailu maksoi 10 euroa. Molemmat jätettiin pois rekisterin hyväksytyistä palveluista.
+- Kotiapu: aiemmin hyväksytty hyvinvointialueen lapsiperheiden kotipalvelun tuloperusteisesti maksuton osuus pysyy hyväksyttynä vain tulorajan alittuessa ja palvelupäätöksellä.
+
+### Uurainen
+- Ruoka-apu: seurakunnan diakonia vahvistaa ruoka-apua kriisitilanteissa ja aineellisen avun hankkeen, mutta säännöllistä jakeluaikaa ja kaikille tai määritellylle kohderyhmälle jatkuvasti avointa jakelupistettä ei vahvistettu. Ei hyväksytty jatkuvaksi ruokajakeluksi.
+- Vaatteet ja tavarat: jatkuvaa maksutonta jakelua ei vahvistettu ajantasaisista ensisijaisista lähteistä.
+- Asuminen: hyvinvointialueen asumissivu linkittää Uuraisten kunnan asumisneuvontaan, mutta palvelun kuvaus, yhteystieto ja aukiolo on vielä yksilöitävä.
+- Kotiapu: aiemmin hyväksytty lapsiperheiden kotipalvelun tulorajan alittuessa maksuton osuus pysyy rajattuna hyväksyttynä.
+
+### Poissuljetut
+- Toivakan seurakuntakodin maksuton keittopäivä 11.12.2026: kertaluonteinen tapahtuma, ei jatkuva palvelu.
+- Toivakan Nisulan ruokailu 2.11.2026: maksullinen (10 €).
+
+### Tallennettu aineisto
+- data/keski-suomi-toivakka-uurainen-viitasaari-tarkennus-2026-12-15.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Toivakka / Tavarat** on tarkistettu tässä erässä eikä maksutonta jatkuvaa palvelua vahvistettu. Jatka Toivakan Asuminen-kategorian kuntakohtaisen asumisneuvonnan selvittämisestä ja varmista myös, että Toivakan Kotiapu- ja Ruoka-apu-tietueiden lähteet ovat nykyiset. Sen jälkeen tarkista Uuraisten avoin Asuminen sekä aiempien kuntien avoimet kategoriat. Keski-Suomen kaikki 22 kuntaa on jo käyty läpi ainakin alustavasti, mutta maakuntaa ei merkitä valmiiksi ennen kaikkien kuuden kategorian lähde- ja palvelutietojen riittävää tarkistusta. Seuraava maakunta on Etelä-Karjala vasta Keski-Suomen tarkistusten valmistuttua.
+
+Tarkistuspäivä: 15.12.2026. Julkisen sivuston ulkoasua tai päärekistereitä ei muutettu.
