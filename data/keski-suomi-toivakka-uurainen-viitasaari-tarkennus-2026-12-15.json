@@ -84,15 +84,6 @@
       "verified_on": "2026-12-15"
     },
     {
-      "municipality": "Toivakka",
-      "category": "Asuminen",
-      "finding": "Hyvinvointialueen yleinen asumissivu ohjaa kuntien asumisneuvontaan, mutta Toivakan paikallisen maksuttoman asumisneuvonnan palvelukuvausta, yhteystietoa ja aukioloa ei saatu yksilöityä tässä tarkistuksessa.",
-      "source": [
-        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen"
-      ],
-      "verified_on": "2026-12-15"
-    },
-    {
       "municipality": "Uurainen",
       "category": "Ruoka-apu",
       "finding": "Uuraisten seurakunnan diakonia kuvaa ruoka-apua kriisitilanteissa ja aineellisen avun hankkeen yhteydessä, mutta säännöllistä jakeluaikaa ja kaikille tai määritellylle kohderyhmälle jatkuvasti avointa jakelupistettä ei vahvistettu. Ei hyväksytä jatkuvaksi ruokajakeluksi.",
@@ -120,15 +111,6 @@
         "https://www.uuraistenseurakunta.fi/ryhmat/diakonia"
       ],
       "verified_on": "2026-12-15"
-    },
-    {
-      "municipality": "Uurainen",
-      "category": "Asuminen",
-      "finding": "Hyvinvointialueen asumissivu ohjaa Uuraisten kunnan asumisneuvontaan, mutta varsinaista paikallista palvelukuvausta, yhteystietoa ja aukioloa ei saatu vahvistettua tässä erässä.",
-      "source": [
-        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen"
-      ],
-      "verified_on": "2026-12-15"
     }
   ],
   "excluded": [
@@ -147,5 +129,27 @@
       "source": "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-11-02/soppaa-ja-seurustelua-nisulassa"
     }
   ],
-  "coverage_note": "Tässä erässä tarkennettiin Toivakan ja Uuraisten avoimia kategorioita sekä korjattiin Viitasaaren aiempi luokittelu. Viitasaaren seurakunnan oma ajantasainen Arjen ongelmat -sivu vahvistaa Takataskun ilmaiskirpputorin, josta jaetaan maksutta vaatteita, kenkiä, kodin tarvikkeita ja huonekaluja. Tämä korjaa aiemman vahvistamattoman merkinnän. Toivakan joulukuun 11. päivän maksuton keittopäivä on kertaluonteinen tapahtuma eikä kelpaa rekisteriin; marraskuun ruokailu oli maksullinen. Toivakan vaate-, tavara-, raha- ja asumispalvelut jäivät osin avoimiksi. Uuraisten ruoka-apu on kriisitilanteissa harkinnanvaraista eikä säännöllinen julkinen jakelu; muut avoimet kategoriat eivät saaneet riittävää ensisijaista vahvistusta. Keski-Suomea ei merkitä valmiiksi."
+  "coverage_note": "Tässä erässä tarkennettiin Toivakan ja Uuraisten avoimia kategorioita sekä korjattiin Viitasaaren aiempi luokittelu. Viitasaaren seurakunnan oma ajantasainen Arjen ongelmat -sivu vahvistaa Takataskun ilmaiskirpputorin, josta jaetaan maksutta vaatteita, kenkiä, kodin tarvikkeita ja huonekaluja. Tämä korjaa aiemman vahvistamattoman merkinnän. Toivakan joulukuun 11. päivän maksuton keittopäivä on kertaluonteinen tapahtuma eikä kelpaa rekisteriin; marraskuun ruokailu oli maksullinen. Toivakan vaate-, tavara-, raha- ja asumispalvelut jäivät osin avoimiksi. Uuraisten ruoka-apu on kriisitilanteissa harkinnanvaraista eikä säännöllinen julkinen jakelu; muut avoimet kategoriat eivät saaneet riittävää ensisijaista vahvistusta. Keski-Suomea ei merkitä valmiiksi. Lisäksi Vanhustyön keskusliiton maksuton korjausneuvonta palvelee koko Keski-Suomea, joten se kattaa myös Toivakan ja Uuraisten yli 65-vuotiaat. Palvelu on jo kirjattu maakunnallisena tietueena Äänekosken yhteydessä eikä sitä duplikoida.",
+  "cross_municipal_coverage": [
+    {
+      "municipalities": [
+        "Toivakka",
+        "Uurainen"
+      ],
+      "category": "Asuminen",
+      "name": "Vanhustyön keskusliiton Keski-Suomen korjausneuvonta",
+      "organizer": "Vanhustyön keskusliitto",
+      "service_area": "Koko Keski-Suomi, mukaan lukien Toivakka ja Uurainen",
+      "contact": "Jukka Lampi 0400 162 494; valtakunnallinen neuvontanumero 09 350 860 13 arkisin klo 9–15",
+      "schedule": "Yhteydenotto sopimuksen mukaan; valtakunnallinen puhelinpalvelu arkisin klo 9–15.",
+      "free": true,
+      "conditions": "Maksuton kodin korjaus- ja muutostarpeiden arviointi sekä avustusten hakemisessa auttaminen yli 65-vuotiaille. Korjaustyöt ja materiaalit eivät kuulu maksuttomaan neuvontaan.",
+      "source": [
+        "https://vtkl.fi/kaytannon-ohjeita-iakkaille-ihmisille-koti-ja-puhelinmyyntiin/",
+        "https://vtkl.fi/wp-content/uploads/2024/11/VTKL_n_korjausneuvojat_eri_paikkakunnilla_syksy2024.pdf"
+      ],
+      "verified_on": "2026-12-15",
+      "deduplication": "Tämä on sama maakunnallinen palvelu, joka on jo hyväksytty Äänekosken yhteydessä aiemmassa aineistossa. Ei luoda Toivakalle tai Uuraisille uusia erillisiä hyväksyttyjä tietueita."
+    }
+  ]
 }
