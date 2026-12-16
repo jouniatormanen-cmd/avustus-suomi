@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-16",
+  "region": "Keski-Suomi",
+  "scope": [
+    "Toivakka",
+    "Uurainen",
+    "Viitasaari",
+    "Äänekoski"
+  ],
+  "categories": [
+    "Ruoka-apu",
+    "Kotiapu",
+    "Vaatteet",
+    "Tavarat",
+    "Raha",
+    "Asuminen"
+  ],
+  "accepted_additions": [
+    {
+      "municipality": "Viitasaari",
+      "category": "Raha",
+      "name": "Viitasaaren seurakunnan diakonian aineellisen avun maksukortit",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Diakoniatoimisto, Viitasaaren seurakuntatalo; tarkka katuosoite tarkistettava ennen asiointia",
+      "schedule": "Henkilökohtaiset tapaamiset ajanvarauksella tai diakoniatoimiston päivystys maanantaisin ja torstaisin klo 9–11.",
+      "free": true,
+      "conditions": "Pieni erä vähävaraisille tarkoitettuja aineellisen avun maksukortteja. Myönnetään harkinnan mukaan henkilökohtaisessa tapaamisessa elämäntilanteen ja talouden kartoituksen jälkeen. Seurakunta ilmoittaa mahdollisuuden saada ruokakaupan lahjakortti muutaman kerran vuodessa; ei yleinen eikä automaattinen etuus. Ensisijainen auttaja on sosiaalitoimi.",
+      "contact": "Anneli Palonen 050 5884 906; Heidi Syvänen 050 5884 911.",
+      "source": [
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+        "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/diakonian-yhteystiedot"
+      ],
+      "verified_on": "2026-12-16",
+      "notes": "Hyväksytty rajattuna säännöllisesti ylläpidettynä harkinnanvaraisen aineellisen avun palveluna, ei jatkuvana rahallisena toimeentuloetuutena. Ei duplikoida ruoka-apua."
+    }
+  ],
+  "unverified_updates": [
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "finding": "Jyväskylän seurakunnan kirkkoneuvosto päätti 25.11.2026 kohdentaa Toivakan ja Joutsa-Leivonmäen yhteisöruokailuihin ja diakonia-avustuksena annettaviin elintarvikkeisiin vuosittain 4 000 euroa vuosille 2027–2028. Päätös vahvistaa toiminnan rahoituksen, mutta julkinen lähde ei yksilöi Toivakan säännöllistä jakelu-/ruokailuaikaa, paikkaa eikä avunsaajan ehtoja. Ei vielä hyväksytä palvelukohtaiseksi tietueeksi.",
+      "contact": "Toivakan diakoni Elina Sarlund 040 716 4221; Salomonin tie 8, 41660 Toivakka.",
+      "source": [
+        "https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695",
+        "https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot"
+      ],
+      "verified_on": "2026-12-16",
+      "status": "vahvistamaton – jatkoselvitys tarvitaan jakelupaikasta, säännöllisestä ajasta ja ehdoista"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Raha",
+      "finding": "Seurakunnan diakonia tarjoaa aineellista apua yllättävän elämäntilanteen muutoksen jälkeen, kun Kelan ja hyvinvointialueen perusturva ei riitä. Julkinen sivu ei kuitenkaan yksilöi säännöllistä rahallista avustusta tai sen myöntämisrytmiä. Ei hyväksytä jatkuvaksi rahaetuudeksi.",
+      "contact": "Diakoniatoimistojen yhteystiedot ja päivystysajat seurakunnan omalla sivulla.",
+      "source": [
+        "https://www.aanekoskenseurakunta.fi/apua-ja-tukea/arjen-ongelmat"
+      ],
+      "verified_on": "2026-12-16",
+      "status": "vahvistamaton – yksilöllinen kriisiapu, ei osoitettua jatkuvaa raha-apupalvelua"
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Asuminen",
+      "finding": "Hyvinvointialueen asumissivu luettelee Uuraisten kuntakohtaisen asumisneuvonnan, mutta tällä tarkistuksella ei saatu kunnan omasta lähteestä palvelun sisältöä, yhteystietoa, säännöllistä saatavuutta eikä maksuttomuusehtoja riittävästi yksilöityä. Vanhustyön keskusliiton maakunnallinen korjausneuvonta kattaa Uuraisten yli 65-vuotiaat ja on jo kirjattu maakunnallisena tietueena; sitä ei duplikoida.",
+      "source": [
+        "https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen",
+        "https://uurainen.fi/sosiaali-ja-terveyspalvelut/ikaihmiset/ennaltaehkaiseva-tyo-ja-arjen-tukeminen/"
+      ],
+      "verified_on": "2026-12-16",
+      "status": "vahvistamaton – paikallinen asumisneuvonta vaatii palvelukuvauksen ja yhteystiedon"
+    }
+  ],
+  "exclusions_confirmed": [
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "name": "Yksittäiset seurakunnan keittopäivät ja maksulliset ruokailut",
+      "reason": "Kertaluonteinen tapahtuma ei ole jatkuva palvelu; maksullinen ruokailu ei täytä maksuttomuuskriteeriä."
+    }
+  ],
+  "deduplication": [
+    "Viitasaaren Takataskun vaate- ja tavarajako on yksi palvelu kahdessa kategoriassa.",
+    "Viitasaaren maksukortit ovat erillinen diakonian aineellisen avun muoto; niitä ei kirjata ruoka-apujakeluksi tai yleiseksi toimeentuloetuudeksi.",
+    "Vanhustyön keskusliiton Keski-Suomen korjausneuvonta on yksi maakunnallinen palvelu, joka kattaa Toivakan, Uuraisten ja Äänekosken yli 65-vuotiaat; ei kuntakohtaisia kaksoiskappaleita.",
+    "Keski-Suomen hyvinvointialueen lapsiperheiden kotipalvelun kuntakohtaiset rajatut maksuttomuustietueet säilytetään aiemmassa aineistossa; niitä ei kopioida tähän lisäerään."
+  ],
+  "coverage_note": "Tässä erässä tarkistettiin 16.12.2026 järjestäjien omia ajantasaisia sivuja ja 25.11.2026 seurakunnan päätös. Uusi hyväksytty palvelutietue: Viitasaaren seurakunnan harkinnanvaraiset aineellisen avun maksukortit (rajattu, pieni erä, henkilökohtainen arviointi; lahjakorttimahdollisuus muutaman kerran vuodessa). Toivakan ruoka-avun rahoitus vuosille 2027–2028 vahvistui, mutta jakeluaikaa, paikkaa ja ehtoja ei ole julkaistu, joten palvelu jää vahvistamattomaksi. Äänekosken diakonia-avun aineellisuus vahvistuu mutta jatkuvaa raha-avustusta ei osoiteta. Uuraisten asumisneuvonnan kuntakohtainen palvelukuvaus jäi puutteelliseksi. Julkisen sivuston ulkoasua ei muutettu. Keski-Suomi pysyy keskeneräisenä.",
+  "next_checkpoint": "Keski-Suomi / Toivakka / Ruoka-apu: pyydä tai etsi järjestäjän virallisista kanavista 2027–2028 yhteisöruokailun ja elintarvikeavun konkreettiset säännölliset ajat, paikka, saantiehdot ja yhteyshenkilö. Sen jälkeen Toivakka / Kotiapu, Vaatteet, Tavarat, Raha, Asuminen; jatka Uurainen, Viitasaari ja Äänekoski avoimien kategorioiden täydennyksenä. Älä siirry Etelä-Karjalaan ennen Keski-Suomen 22 kunnan kuuden kategorian asianmukaista tarkistusta."
+}
