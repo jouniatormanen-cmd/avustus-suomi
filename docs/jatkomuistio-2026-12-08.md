@@ -281,3 +281,34 @@ Edellisen muistion viimeisin täsmällinen jatko ohjasi Toivakan ja Uuraisten se
 **Keski-Suomi / Toivakka / Ruoka-apu.** Etsi ja vahvista Jyväskylän seurakunnan vuosien 2027–2028 rahoittamien Toivakan yhteisöruokailujen ja elintarvikeavun konkreettiset säännölliset ajat, paikka, saantiehdot ja yhteyshenkilö. Sen jälkeen Toivakan muut kategoriat järjestyksessä, sitten Uurainen, Viitasaari ja Äänekoski avoimien kategorioiden täydennyksenä. Keski-Suomi pysyy keskeneräisenä; älä siirry Etelä-Karjalaan ennen kaikkien 22 kunnan kuuden kategorian asianmukaista tarkistusta.
 
 Tarkistuspäivä: 16.12.2026. Julkisen sivuston ulkoasua ei muutettu.
+
+
+## Kartoituserä 17.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Muistion viimeisin täsmällinen jatkokohta oli **Keski-Suomi / Toivakka / Ruoka-apu**. Repo ja muistio luettiin ennen työtä. Ahvenanmaalle/Brändöhön ei palattu.
+
+### Tarkistetut ensisijaiset lähteet ja muutokset
+- **Toivakka / Ruoka-apu – edelleen vahvistamaton.** Jyväskylän seurakunnan kirkkoneuvoston 25.11.2026 päätös vahvistaa Toivakan yhteisöruokailujen ja diakonia-avustuksena annettavien elintarvikkeiden rahoituksen 4 000 €/vuosi vuosiksi 2027–2028. Päätös ei kerro Toivakan palvelun tarkkaa jakelupaikkaa, säännöllistä aikaa eikä avunsaajan ehtoja, joten hyväksyttyä palvelutietuetta ei vielä luoda. Diakoni Elina Sarlund 040 716 4221, Salomonin tie 8, Toivakka. Lähteet: https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695 ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot.
+- **Toivakka / Raha – vahvistamaton, ei jatkuva etuus.** Jyväskylän seurakunnan diakonia kertoo maksuttomasta neuvonnasta ja tilapäisestä harkinnanvaraisesta talous-/ruoka-avusta akuutteihin tilanteisiin; paikallinen yhteyshenkilö Elina Sarlund 040 716 4221. Ei hyväksytty säännölliseksi raha-avuksi. Lähteet: https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot.
+- **Uurainen / Raha – poissuljettu jatkuvien palvelujen luokasta.** Uuraisten seurakunnan diakonia tarjoaa harkinnanvaraista kriisiapua ja ESR+ aineellista apua; apu pääsääntöisesti kertaluontoista eikä makseta käteisenä tai asiakkaan tilille. Henna Parhiala 040 869 8730, henna.parhiala@evl.fi. Lähde: https://www.uuraistenseurakunta.fi/ryhmat/diakonia.
+- **Uurainen / Ruoka-apu – vahvistamaton.** Sama seurakunnan lähde vahvistaa kriisitilanteiden ruoka-/aineellista apua, mutta ei säännöllistä jakelupistettä, aikaa eikä jatkuvan palvelun ehtoja. Ei hyväksytty säännölliseksi ruoka-avuksi.
+- **Viitasaari / Raha – rajattu hyväksyntä säilyy ja ensisijainen lähde tarkistettiin.** Viitasaaren seurakunta jakaa pienen erän aineellisen avun maksukortteja henkilökohtaisessa harkinnassa taloustilanteen kartoituksen jälkeen; erittäin tiukassa tilanteessa ruokakaupan lahjakortti mahdollisesti muutaman kerran vuodessa. Päivystys ma/to klo 9–11 tai ajanvaraus; Anneli Palonen 050 588 4906, Heidi Syvänen 050 588 4911. Ei automaattinen eikä jatkuva toimeentuloetuus. Lähteet: https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat ; https://www.viitasaarenseurakunta.fi/apua-ja-tukea/diakonian-yhteystiedot.
+- **Viitasaari / Ruoka-apu, Vaatteet ja Tavarat – olemassa olevat hyväksynnät vahvistettiin järjestäjän omalta sivulta.** Takatasku/Eväsreppu, Pappilantie 6: ruokajako ma 9–10 ja pe 9.30–11; vaatteet, kengät ja kodintavarat maksutta pe 9.30–11, muulloin sopimuksen mukaan; huonekaluja erillisestä varastosta. Anneli Palonen ja Heidi Syvänen yllä. Vaatteet ja Tavarat ovat sama ilmaiskirpputoripalvelu kahdessa kategoriassa. Lähde: https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat.
+- **Äänekoski / Raha – vahvistamaton.** Seurakunnan diakonia kuvaa aineellista apua kriisitilanteisiin, mutta julkinen lähde ei vahvista säännöllistä myöntämisrytmiä tai jatkuvaa rahaetuuden ehtoa. Ei hyväksytty jatkuvaksi raha-avuksi. Lähde: https://www.aanekoskenseurakunta.fi/apua-ja-tukea.
+- **Keski-Suomi / Asuminen – VTKL:n korjausneuvonnan alueellinen kattavuus vahvistettiin, duplikaattia ei luotu.** Neuvonta ja korjaustarpeen arviointi maksutonta kohderyhmään kuuluville (mm. 65+); korjauskulut eivät ole maksuttomia. Jukka Lampi 0400 162 494; valtakunnallinen 09 350 860 13 arkisin klo 9–15. Lähteet: https://vtkl.fi/kaytannon-ohjeita-iakkaille-ihmisille-koti-ja-puhelinmyyntiin/ ; https://vtkl.fi/wp-content/uploads/2024/11/VTKL_n_korjausneuvojat_eri_paikkakunnilla_syksy2024.pdf. Tietue on jo maakunnallinen.
+- Hyvinvointialueen kuntakohtainen asumisneuvontaluettelo (https://www.hyvaks.fi/hyvinvointisi-tueksi/asuminen) listaa Toivakan, Uuraisten, Viitasaaren ja Äänekosken, mutta listaus yksin ei riitä hyväksyntään ilman paikallista palvelusisältöä, yhteystietoja, aikoja ja ehtoja.
+
+### Luokittelu ja duplikaattien esto
+- Hyväksyttyjä uusia palveluita ei lisätty tällä ajolla; Viitasaaren jo hyväksytty rajattu raha-apu ja Takataskun ruoka-/vaate-/tavarapalvelut tarkistettiin ja pysyvät hyväksyttyinä.
+- Uuraisten seurakunnan yleisesti kertaluonteinen harkinnanvarainen kriisiapu rajattiin pois jatkuvan raha-avun listasta, mutta informatiivinen tieto säilytetään.
+- VTKL korjausneuvontaa ei kopioitu kunta kerrallaan.
+- Toivakan rahoituspäätöstä ei muutettu hyväksytyksi ruokapalveluksi puuttuvien palvelukohtaisten tietojen vuoksi.
+
+### Tallennettu aineisto
+- data/keski-suomi-toivakka-uurainen-viitasaari-aanekoski-2026-12-17.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Toivakka / Ruoka-apu:** hanki järjestäjältä tai julkaistusta ensisijaisesta lähteestä rahoitettujen 2027–2028 yhteisöruokailujen/ruoka-avun säännölliset ajat, paikka ja saantiehdot. Sen jälkeen Toivakan avoimet kategoriat, Uurainen, Viitasaari ja Äänekoski avoimien kohtien täydennyksenä. Keski-Suomi on keskeneräinen; älä siirry Etelä-Karjalaan tai merkitse maakuntaa valmiiksi.
+
+Tarkistuspäivä: 17.12.2026. Julkisen sivuston ulkoasua ei muutettu.
