@@ -1,0 +1,181 @@
+{
+  "batch": "2026-12-18",
+  "region": "Keski-Suomi",
+  "checked_at": "2026-12-18",
+  "checkpoint_before": "Keski-Suomi / Toivakka / Ruoka-apu",
+  "status": "incomplete",
+  "public_site_design_changed": false,
+  "records": [
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "status": "unverified",
+      "service": "Jyväskylän seurakunnan Toivakan yhteisöruokailu/elintarvikeapu",
+      "organizer": "Jyväskylän seurakunta",
+      "place": null,
+      "regular_time": null,
+      "free": "Funding for community meals and diaconal food aid allocated €4,000 annually for 2027–2028; beneficiary-facing service details not confirmed",
+      "conditions": null,
+      "contacts": "Elina Sarlund, diakoni, 040 716 4221; Salomonin tie 8, Toivakka",
+      "source": "https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695 ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+      "notes": "Do not accept until recurring place/time and eligibility conditions are published or directly confirmed."
+    },
+    {
+      "municipality": "Toivakka",
+      "category": "Raha",
+      "status": "unverified",
+      "service": "Jyväskylän seurakunnan diakonia, tilapäinen taloudellinen apu",
+      "organizer": "Jyväskylän seurakunta",
+      "place": "Toivakan lähikirkkoalue, Salomonin tie 8",
+      "regular_time": "Appointment; no public regular service hours found",
+      "free": "Diakonia help described as free; financial assistance is situational and discretionary",
+      "conditions": "Urgent temporary need; financial situation assessed; not a recurring entitlement",
+      "contacts": "Elina Sarlund 040 716 4221",
+      "source": "https://www.jyvaskylanseurakunta.fi/diakonia-ja-auttaminen ; https://www.jyvaskylanseurakunta.fi/toivakan-lahikirkkoalue/yhteystiedot",
+      "notes": "Not accepted as regular recurring money benefit."
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Raha",
+      "status": "excluded_from_recurring",
+      "service": "Uuraisten seurakunnan diakonian kriisiapu",
+      "organizer": "Uuraisten seurakunta",
+      "place": "By appointment / possible home visit",
+      "regular_time": "Contact diaconal worker",
+      "free": "Discretionary assistance; no fee stated",
+      "conditions": "Acute unexpected crisis; generally one-off; not paid as cash or directly to bank account",
+      "contacts": "Henna Parhiala 040 869 8730; henna.parhiala@evl.fi",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "notes": "Valid helpful service but excluded from the dataset’s recurring service class."
+    },
+    {
+      "municipality": "Uurainen",
+      "category": "Ruoka-apu",
+      "status": "unverified",
+      "service": "Uuraisten seurakunnan ruoka-apu kriisitilanteissa / ESR+ aineellinen apu",
+      "organizer": "Uuraisten seurakunta",
+      "place": "Diakonia vastaanotto; location/time for recurring distribution not published",
+      "regular_time": null,
+      "free": "Temporary aid is offered; free status and repeat schedule of a specific distribution point not sufficiently specified",
+      "conditions": "Acute unforeseen need, case assessment; assistance generally one-off",
+      "contacts": "Henna Parhiala 040 869 8730",
+      "source": "https://www.uuraistenseurakunta.fi/ryhmat/diakonia",
+      "notes": "No recurring distribution record accepted."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Raha",
+      "status": "accepted_limited",
+      "service": "Diakonian aineellisen avun maksukortit / grocery gift cards",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Diakoniatoimisto",
+      "regular_time": "Walk-in Monday and Thursday 9–11 or appointment",
+      "free": "Discretionary material aid card; no cost to recipient described",
+      "conditions": "Small allocation; personal assessment of life and financial situation; possible grocery gift card a few times per year in severe need; not automatic entitlement",
+      "contacts": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat ; https://www.viitasaarenseurakunta.fi/apua-ja-tukea/diakonian-yhteystiedot",
+      "notes": "Accepted as limited discretionary material aid, not continuous income support."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Ruoka-apu",
+      "status": "accepted",
+      "service": "Takatasku / Eväsreppu food distribution",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Takatasku, parish hall basement, Pappilantie 6",
+      "regular_time": "Monday 9–10; Friday 9:30–11",
+      "free": "Donated surplus food and Friday breakfast free",
+      "conditions": "Open to those needing aid; supply depends on donations; bread distribution can also be requested from diaconal office",
+      "contacts": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "notes": "Existing record; confirmed from first-party source in this run."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Vaatteet",
+      "status": "accepted",
+      "service": "Takatasku ilmaiskirpputori",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Takatasku, parish hall basement, Pappilantie 6",
+      "regular_time": "Friday 9:30–11 alongside Eväsreppu; otherwise by agreement",
+      "free": "Clothes and shoes distributed free",
+      "conditions": "Availability donation-dependent; all ages",
+      "contacts": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "notes": "Same service entity as category Tavarat; avoid duplicate service."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Tavarat",
+      "status": "accepted",
+      "service": "Takatasku ilmaiskirpputori",
+      "organizer": "Viitasaaren seurakunta",
+      "place": "Takatasku; furniture from separate storage",
+      "regular_time": "Friday 9:30–11 alongside Eväsreppu; otherwise by agreement",
+      "free": "Household items and furniture for people in need free",
+      "conditions": "Donation-dependent availability",
+      "contacts": "Anneli Palonen 050 588 4906; Heidi Syvänen 050 588 4911",
+      "source": "https://www.viitasaarenseurakunta.fi/apua-ja-tukea/arjen-ongelmat",
+      "notes": "Same service entity as category Vaatteet; one service with two categories."
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Raha",
+      "status": "unverified",
+      "service": "Seurakunnan diakonian aineellinen kriisiapu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Diakonia appointment",
+      "regular_time": "Diakonia office duty hours vary; appointment advised",
+      "free": "Discretionary aid, no fee stated",
+      "conditions": "Unexpected life crisis; public source does not specify stable schedule or fixed eligibility; not a recurring entitlement",
+      "contacts": "Local diakonia contact via parish assistance page",
+      "source": "https://www.aanekoskenseurakunta.fi/apua-ja-tukea",
+      "notes": "Not accepted as recurring cash aid."
+    },
+    {
+      "municipality": "Keski-Suomi (regional)",
+      "category": "Asuminen",
+      "status": "accepted_regional_existing_no_duplicate",
+      "service": "Vanhustyön keskusliiton korjausneuvonta",
+      "organizer": "Vanhustyön keskusliitto",
+      "place": "Regional coverage; adviser based in Äänekoski",
+      "regular_time": "National phone weekdays 9–15; appointments as arranged",
+      "free": "Advice and repair-needs assessment free; repairs/materials not free",
+      "conditions": "Older people 65+ and other organizer-defined target groups; help with repair grant applications",
+      "contacts": "Jukka Lampi 0400 162 494; national 09 350 860 13",
+      "source": "https://vtkl.fi/kaytannon-ohjeita-iakkaille-ihmisille-koti-ja-puhelinmyyntiin/ ; https://vtkl.fi/wp-content/uploads/2024/11/VTKL_n_korjausneuvojat_eri_paikkakunnilla_syksy2024.pdf",
+      "notes": "Existing regional record; coverage confirmed, do not create municipality duplicates."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Ruoka-apu",
+      "status": "unverified",
+      "service": "Viitasaaren helluntaiseurakunnan ruoka-apu",
+      "organizer": "Viitasaaren helluntaiseurakunta",
+      "place": "Keskitie 26, 44500 Viitasaari",
+      "regular_time": "Keskiviikkoisin klo 10.30–12.30; kassatilauksen puhelinaika klo 9–10, nouto klo 12.30 mennessä",
+      "free": "Ruoka-apu jaetaan ylijäämä- ja lahjoitusruokana; järjestäjän sivu ei ilmaise maksuttomuutta eksplisiittisesti",
+      "conditions": "Ruokakassi tilataan puhelimitse ennen noutoa; hakijakriteerejä ei kuvattu",
+      "contacts": "Ruokajaon puhelin 0400 148 694; seurakunnan toimisto 040 066 4120, toimisto@viitasaarenhsrk.fi",
+      "source": "https://viitasaarenhsrk.fi/diakonia-ja-ruokajako/ ; https://viitasaarenhsrk.fi/yhteystiedot/",
+      "notes": "Ensisijainen lähde vahvistaa jakeluajan ja ylijäämä-/lahjoitusruoan. Jätetään vahvistamattomaksi maksuttomuuden eksplisiittisen vahvistuksen sekä avunsaajan ehtojen puuttuessa. Ei duplikaatti Viitasaaren seurakunnan Takataskulle: eri järjestäjä ja osoite."
+    }
+  ],
+  "exclusions": [
+    {
+      "service": "Uuraisten seurakunnan generally one-off discretionary crisis financial aid",
+      "reason": "Excluded from recurring money-aid service list; still retain as informational/one-off support."
+    },
+    {
+      "service": "Jyväskylän seurakunnan Toivakka funded meals until schedule/eligibility published",
+      "reason": "Not excluded permanently; unverified, do not count as accepted."
+    },
+    {
+      "service": "Toivakan seurakuntakodin Majakan maksuton keittopäivä 11.12.2026",
+      "reason": "Jyväskylän seurakunnan tapahtumasivu vahvistaa maksuttomuuden, mutta kyseessä oli yksittäinen, jo päättynyt tapahtuma; ei hyväksytä jatkuvaksi palveluksi.",
+      "source": "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-12-11/keittopaiva-seurakuntakodilla"
+    }
+  ],
+  "next_checkpoint": "Keski-Suomi / Toivakka / Ruoka-apu — edelleen selvitä 2027–2028 rahoitettujen yhteisöruokailujen jatkuvat ajat, paikka ja saantiehdot järjestäjän ensisijaisesta lähteestä tai suoraan vahvistettuna. Seuraavaksi täydentää Toivakan avoimet kategoriat; sitten Uurainen, Viitasaari ja Äänekoski. Maakunta keskeneräinen; älä siirry Etelä-Karjalaan.",
+  "public_design_changed": false
+}
