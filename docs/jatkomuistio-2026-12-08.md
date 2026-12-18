@@ -312,3 +312,32 @@ Muistion viimeisin täsmällinen jatkokohta oli **Keski-Suomi / Toivakka / Ruoka
 **Keski-Suomi / Toivakka / Ruoka-apu:** hanki järjestäjältä tai julkaistusta ensisijaisesta lähteestä rahoitettujen 2027–2028 yhteisöruokailujen/ruoka-avun säännölliset ajat, paikka ja saantiehdot. Sen jälkeen Toivakan avoimet kategoriat, Uurainen, Viitasaari ja Äänekoski avoimien kohtien täydennyksenä. Keski-Suomi on keskeneräinen; älä siirry Etelä-Karjalaan tai merkitse maakuntaa valmiiksi.
 
 Tarkistuspäivä: 17.12.2026. Julkisen sivuston ulkoasua ei muutettu.
+
+
+## Kartoituserä 18.12.2026 – Keski-Suomi
+
+### Aloituskohta
+Luin edellisen muistion ja viimeisimmän JSON-aineiston. Jatkokohta: **Keski-Suomi / Toivakka / Ruoka-apu**. Ahvenanmaalle/Brändöhön ei palattu.
+
+### Tämän erän tarkennukset
+- **Viitasaari / Ruoka-apu – uusi vahvistamaton havainto, eri järjestäjä kuin Takatasku.** Viitasaaren helluntaiseurakunnan oma diakonia- ja ruokajako-sivu kertoo ruoka-avusta keskiviikkoisin klo 10.30–12.30. Kassan tilaamisen puhelinaika keskiviikkona klo 9–10; nouto klo 12.30 mennessä. Jaetaan koulun ylijäämäruokaa ja kauppojen lahjoittamia elintarvikkeita. Osoite Keskitie 26, 44500 Viitasaari; ruokajaon puhelin 0400 148 694; toimisto 040 066 4120, toimisto@viitasaarenhsrk.fi. Maksuttomuutta ei sivulla sanota eksplisiittisesti eikä avunsaajan tarkkoja ehtoja kuvata, joten status jätettiin **vahvistamattomaksi**, ei hyväksytty. Ei duplikaatti seurakunnan Takatasku/Eväsreppu-palvelulle: eri järjestäjä, osoite ja jako.
+  Lähteet: https://viitasaarenhsrk.fi/diakonia-ja-ruokajako/ ; https://viitasaarenhsrk.fi/yhteystiedot/.
+- **Toivakka / Ruoka-apu – rahoituspäätöksen konkreettista aikataulua ei löytynyt.** Jyväskylän seurakunnan päätös 25.11.2026 myöntää 4 000 €/vuosi vuosiksi 2027–2028 yhteisöruokailuihin ja diakonia-avun elintarvikkeisiin Toivakassa sekä Joutsa-Leivonmäellä, mutta julkinen päätös ei yksilöi Toivakan paikkaa, toistuvaa kellonaikaa tai kelpoisuusehtoja. Edelleen **vahvistamaton**; diakoni Elina Sarlund 040 716 4221. Lähde: https://www.jyvaskylanseurakunta.fi/uutiset/-/news/217313695.
+- Jyväskylän seurakunnan Toivakan Majakan keittopäivä 11.12.2026 oli maksuton kaikille, mutta se oli kertaluonteinen, jo pidetty tapahtuma; **poissuljettu** jatkuvan palvelun rekisteristä. Lähde: https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-12-11/keittopaiva-seurakuntakodilla.
+- Jyväskylän seurakunnan ajantasainen ruoka-apusivu vahvistaa, että tilapäiseen ruoka-apuun ohjataan diakoniatyöntekijän tapaamiseen ja taloustilanteen arviointiin; seurakunnan yleiset yhteisöruokailut voivat olla edullisia tai maksuttomia, joten yksittäiset ateriat on tarkistettava erikseen. Toivakan rahoituspäätös ei vielä yksilöi palvelua. Lähteet: https://www.jyvaskylanseurakunta.fi/fi/apua-ja-tukea/diakoniasta-apua-arkeen/ruoka-apu ; https://www.jyvaskylanseurakunta.fi/yhteisoruokailut.
+- Viitasaaren kaupungin asumis-/elinympäristöpalveluiden ja kaupungintalon viralliset yhteystiedot tarkistettiin, mutta maksutonta asumisneuvontaa tai avunsaajapalvelua ei niiden perusteella vahvistettu. Yleinen kaupungin neuvonta ei ole asumisneuvontapalvelu. Lähteet: https://viitasaari.fi/kaupunki-ja-hallinto/organisaatio/elinympariston-ja-asumisen-palvelut/ ; https://viitasaari.fi/yhteystiedot-ja-asiointi/.
+
+### Luokittelu ja duplikaatit
+- Uusia hyväksyttyjä palveluja ei lisätty tällä ajolla.
+- Viitasaaren helluntaiseurakunnan ruoka-apu säilytetään erillisenä vahvistamattomana havaintona; järjestäjän sivu ei vahvista maksuttomuutta eksplisiittisesti.
+- Toivakan Majakan 11.12. keittopäivä poissuljettiin kertaluonteisena, vaikka se oli maksuton.
+- Toivakan 2027–2028 rahoituspäätös ei muutu hyväksytyksi palveluksi ennen kuin säännölliset ajat, paikka ja ehdot vahvistuvat.
+- Takatasku, Eväsreppu, maksukortit ja VTKL:n maakunnallinen korjausneuvonta säilyvät aiempina tietueina; ei kopioita.
+
+### Tallennettu aineisto
+- data/keski-suomi-toivakka-uurainen-viitasaari-aanekoski-2026-12-18.json
+
+### Seuraava tarkka jatkokohta
+**Keski-Suomi / Toivakka / Ruoka-apu.** Jatka ensisijaisesti järjestäjän yhteisöruokailujen/diakonia-elintarvikeavun 2027–2028 käytännön toteutuksen vahvistamisesta (paikka, toistuva aika, kohderyhmä/ehdot). Sen jälkeen Toivakan avoimet kategoriat, Uurainen, Viitasaari ja Äänekoski. Keski-Suomi pysyy keskeneräisenä; älä merkitse maakuntaa valmiiksi tai siirry Etelä-Karjalaan.
+
+Tarkistuspäivä: 18.12.2026. Julkisen sivuston ulkoasua ei muutettu.
