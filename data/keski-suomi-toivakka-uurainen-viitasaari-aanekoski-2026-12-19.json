@@ -1,0 +1,66 @@
+{
+  "checked": "2026-12-19",
+  "region": "Keski-Suomi",
+  "accepted": [],
+  "unconfirmed": [
+    {
+      "municipality": "Toivakka",
+      "category": "Ruoka-apu",
+      "name": "Majakan keittopäivä",
+      "organizer": "Jyväskylän seurakunta",
+      "address": "Salomonin tie 8, Toivakka",
+      "schedule": "16.10., 30.10., 27.11. ja 11.12.2026 klo 11; toistuvuus osoitettu, seuraava aika avoin",
+      "free": "maksuton kaikille, vapaaehtoinen maksu",
+      "contact": "0405227238 (suntio)",
+      "sources": [
+        "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-10-16/keittopaiva-seurakuntakodilla",
+        "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-10-30/keittopaiva-seurakuntakodilla",
+        "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-11-27/keittopaiva-seurakuntakodilla",
+        "https://www.jyvaskylanseurakunta.fi/tapahtumat/2026-12-11/keittopaiva-seurakuntakodilla",
+        "https://www.jyvaskylanseurakunta.fi/toivakan-seurakuntakoti"
+      ],
+      "note": "Korjaa aiempi kertaluonteisuusluokitus; 2027 aikataulu puuttuu."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Ruoka-apu",
+      "name": "Helluntaiseurakunnan ruokajako",
+      "address": "Keskitie 26",
+      "schedule": "ristiriita ke 10.30–12.30 / 10.30–13",
+      "contact": "0400 148 694 / 041 313 8853",
+      "sources": [
+        "https://viitasaarenhsrk.fi/diakonia-ja-ruokajako/",
+        "https://yhteyteen.fi/viitasaari/"
+      ],
+      "note": "maksuttomuus ja ajantasainen aika varmistettava; aiemman tietueen tarkennus"
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Ruoka-apu",
+      "name": "ViaDia Äänekoski",
+      "address": "Urheilukatu 2",
+      "free": "maksuton vähävaraisille",
+      "contact": "Nina Kallionvirta 050 470 9902",
+      "schedule": "järjestäjän lähteestä vahvistamatta",
+      "sources": [
+        "https://viadia.fi/yhdistykset/viadia-aanekoski-ry/",
+        "https://viadia.fi/ruoka-aputyo/",
+        "https://auttamisestaarkea.fi/kohde/ruoka-apu-aanekoski"
+      ]
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Ruoka-apu",
+      "name": "Suolahden Työttömät ry koulun hävikkiruoka",
+      "schedule": "kaupunki vahvistaa arkisin noudon koululta, asiakasjakelu vahvistamatta",
+      "contact": "kaupungin ruokapalvelupäällikkö 040 705 8460",
+      "sources": [
+        "https://app.aanekoski.fi/uutiset/osana-aanekosken-kaupungin-aktiivista-ilmasto-ja-ymparistotyota-koulujen-havikkiruoka-lahjoitetaan-sita-tarvitseville"
+      ],
+      "note": "asiakasjakelun paikka, aika, maksuttomuus ja ehdot avoinna"
+    }
+  ],
+  "excluded": [],
+  "next": "Keski-Suomi / Uurainen / Asuminen; Toivakan 2027 aikataulu avoimien jonoon. Sen jälkeen Viitasaari ja Äänekoski, myös ViaDia ja Suolahti.",
+  "limitations": "Ei koko rekisterin duplikaattivarmistusta; havainnot eivät ole uusia julkaistavia palveluita. Uuraisten haku ei tuottanut riittävää lähdettä."
+}
