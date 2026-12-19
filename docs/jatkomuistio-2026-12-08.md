@@ -341,3 +341,10 @@ Luin edellisen muistion ja viimeisimmän JSON-aineiston. Jatkokohta: **Keski-Suo
 **Keski-Suomi / Toivakka / Ruoka-apu.** Jatka ensisijaisesti järjestäjän yhteisöruokailujen/diakonia-elintarvikeavun 2027–2028 käytännön toteutuksen vahvistamisesta (paikka, toistuva aika, kohderyhmä/ehdot). Sen jälkeen Toivakan avoimet kategoriat, Uurainen, Viitasaari ja Äänekoski. Keski-Suomi pysyy keskeneräisenä; älä merkitse maakuntaa valmiiksi tai siirry Etelä-Karjalaan.
 
 Tarkistuspäivä: 18.12.2026. Julkisen sivuston ulkoasua ei muutettu.
+
+
+## Kartoituserä 19.12.2026
+Toivakan Majakan keittopäivä ei ole yksittäinen: järjestäjän ilmoitukset 16.10., 30.10., 27.11. ja 11.12. klo 11 vahvistavat toistuvuuden ja maksuttomuuden (vapaaehtoinen maksu). Korjataan aiempi poissulku vahvistamattomaksi jatkuvaksi palveluksi, koska 2027 aikataulu puuttuu. Viitasaaren helluntaiseurakunnan kahdessa omassa lähteessä on eri jakeluaika ja numero. Äänekosken ViaDia ja Suolahden Työttömät ry:n hävikkiruoka tarkennettu, asiakasjakelun tiedot avoinna. Uuraisten asumisneuvontaan ei löytynyt riittävää vahvistusta. Ei uusia hyväksyttyjä eikä julkisen sivun muutoksia. Aineisto: data/keski-suomi-toivakka-uurainen-viitasaari-aanekoski-2026-12-19.json. Koko rekisterin duplikaattivarmistus tekemättä.
+
+### Seuraava tarkka jatkokohta
+Keski-Suomi / Uurainen / Asuminen. Toivakan 2027 aikataulu jätetään avoimien asioiden jonoon, ei pysäytetä etenemistä siihen. Jatka Viitasaareen ja Äänekoskelle, erityisesti ViaDia ja Suolahti. Keski-Suomi keskeneräinen. Tarkistettu 19.12.2026.
