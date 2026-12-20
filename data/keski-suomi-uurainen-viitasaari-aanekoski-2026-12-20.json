@@ -1,0 +1,71 @@
+{
+  "checked": "2026-12-20",
+  "region": "Keski-Suomi",
+  "accepted": [
+    {
+      "id": "aanekoski-viadia-ruoka",
+      "operation": "update_or_insert",
+      "municipality": "Äänekoski",
+      "category": "Ruoka-apu",
+      "name": "ViaDia Äänekoski ry:n ruokajako",
+      "organizer": "ViaDia Äänekoski ry",
+      "address": "Urheilukatu 2 (edellisen erän osoite, ei uudelleen vahvistettu)",
+      "schedule": "tiistaisin klo 10, varaus samana päivänä klo 9.30 alkaen",
+      "free": true,
+      "conditions": "Erityisesti vähävaraisille äänekoskelaisille, lahjoitusruoan saatavuuden mukaan",
+      "phone": "045 783 83904",
+      "contact": "Nina Kallionvirta 050 470 9902",
+      "sources": [
+        "https://www.aanekoskenvapaaseurakunta.fi/viadia/",
+        "https://viadia.fi/ruoka-aputyo/"
+      ],
+      "publication_hold": "Varmista osoite ennen julkaisua"
+    }
+  ],
+  "unconfirmed": [
+    {
+      "municipality": "Uurainen",
+      "category": "Asuminen",
+      "note": "Uusi kohdennettu haku ei vahvistanut paikallista palvelua."
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Ruoka-apu",
+      "name": "ViaDia Viitasaari ry",
+      "address": "Isoahontie 4",
+      "phone": "050 037 8776",
+      "free": true,
+      "missing": "jakoaika ja paikalliset ehdot",
+      "sources": [
+        "https://viadia.fi/ruoka-aputyo/",
+        "https://viadia.fi/paikallisyhdistykset/"
+      ]
+    },
+    {
+      "municipality": "Viitasaari",
+      "category": "Ruoka-apu",
+      "name": "Helluntaiseurakunnan ruokajako",
+      "note": "Ristiriita keskiviikon päättymisajassa ja puhelimessa säilyy",
+      "sources": [
+        "https://viitasaarenhsrk.fi/diakonia-ja-ruokajako/",
+        "https://yhteyteen.fi/viitasaari/"
+      ]
+    },
+    {
+      "municipality": "Äänekoski",
+      "category": "Ruoka-apu",
+      "name": "ViaDia Suolahti ry",
+      "address": "Asemakatu 8",
+      "free": true,
+      "contact": "Maria Hotti 041 313 2951",
+      "missing": "järjestäjän ajantasainen jakoaika",
+      "sources": [
+        "https://viadia.fi/yhdistykset/viadia-suolahti-ry/",
+        "https://viadia.fi/ruoka-aputyo/"
+      ]
+    }
+  ],
+  "excluded": [],
+  "next": "Keski-Suomi / Äänekoski / Vaatteet; avoimet ruoka-apukohdat jonoon. Sen jälkeen seuraava vielä kartoittamaton maakunta aakkosjärjestyksessä, aiempi kattavuus tarkistettava.",
+  "limitations": "Ei koko rekisterin duplikaattivarmistusta; hyväksyntä koskee palvelun maksuttomuutta ja toistuvuutta, julkaisu odottaa osoitetta."
+}
