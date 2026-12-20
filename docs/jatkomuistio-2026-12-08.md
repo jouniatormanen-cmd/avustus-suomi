@@ -348,3 +348,10 @@ Toivakan Majakan keittopäivä ei ole yksittäinen: järjestäjän ilmoitukset 1
 
 ### Seuraava tarkka jatkokohta
 Keski-Suomi / Uurainen / Asuminen. Toivakan 2027 aikataulu jätetään avoimien asioiden jonoon, ei pysäytetä etenemistä siihen. Jatka Viitasaareen ja Äänekoskelle, erityisesti ViaDia ja Suolahti. Keski-Suomi keskeneräinen. Tarkistettu 19.12.2026.
+
+
+## Kartoituserä 20.12.2026
+Uurainen / Asuminen: ei uutta vahvistusta. Viitasaari: ViaDia maksuton ruoka-apu, aika avoin; helluntaiseurakunnan ristiriita säilyy. Äänekosken ViaDia: tiistaisin klo 10, varaus klo 9.30 alkaen 045 783 83904; maksuttomuus vahvistuu kattojärjestöltä. Osoite tarkistettava ennen julkaisua. Suolahden ViaDia maksuton, jakoaika avoin. Aineisto: data/keski-suomi-uurainen-viitasaari-aanekoski-2026-12-20.json. Ei päärekisterin tai ulkoasun muutoksia.
+
+### Seuraava tarkka jatkokohta
+Keski-Suomi / Äänekoski / Vaatteet, sitten Tavarat, Raha, Asuminen. Avoimet ruoka-apukohdat jonoon; maakunta keskeneräinen, mutta etene seuraavaan vielä kartoittamattomaan maakuntaan aakkosjärjestyksessä kattavuuden tarkistuksen jälkeen. Tarkistettu 20.12.2026.
