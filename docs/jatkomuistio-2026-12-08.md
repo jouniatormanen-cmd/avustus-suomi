@@ -355,3 +355,10 @@ Uurainen / Asuminen: ei uutta vahvistusta. Viitasaari: ViaDia maksuton ruoka-apu
 
 ### Seuraava tarkka jatkokohta
 Keski-Suomi / Äänekoski / Vaatteet, sitten Tavarat, Raha, Asuminen. Avoimet ruoka-apukohdat jonoon; maakunta keskeneräinen, mutta etene seuraavaan vielä kartoittamattomaan maakuntaan aakkosjärjestyksessä kattavuuden tarkistuksen jälkeen. Tarkistettu 20.12.2026.
+
+
+## Kartoituserä 21.12.2026
+Äänekosken vaate-, tavara-, raha- ja asumiskategoriat tarkennettu; diakonian paikalliset yhteystiedot korjattu, VTKL ei duplikaattia. Kymenlaakson alustava alueellinen seulonta: Kotikoodi ja Kotkan kaupungin asumisneuvonta hyväksytty aineistoon; muut havainnot eritelty. Koko repon duplikaatti- ja maakuntakattavuustarkistus kesken. Keski-Suomi ei valmis. Aineisto: data/keski-suomi-kymenlaakso-2026-12-21.json.
+
+### Seuraava tarkka jatkokohta
+Kymenlaakso / Hamina / Ruoka-apu; tarkista ensin aiempi maakuntakattavuus ja jatka kuusi kategoriaa järjestyksessä, sitten Iitti, Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti. Avoimet Keski-Suomen kohdat jäävät jonoon. Tarkistettu 21.12.2026. Ei ulkoasu- tai päärekisterimuutoksia.
