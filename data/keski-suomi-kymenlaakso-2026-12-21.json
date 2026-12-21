@@ -1,0 +1,201 @@
+{
+  "checked": "2026-12-21",
+  "start": "Keski-Suomi / Äänekoski / Vaatteet",
+  "next": "Kymenlaakso / Hamina / Ruoka-apu",
+  "coverage": "Kymenlaakson alustava alueellinen seulonta, aiempaa maakuntakattavuutta ei varmistettu kokonaan; kaikki kuusi kategoriaa eivät valmistuneet. Keski-Suomi keskeneräinen.",
+  "records": [
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Äänekoski"
+      ],
+      "categories": [
+        "Vaatteet",
+        "Tavarat",
+        "Raha"
+      ],
+      "name": "Diakonian aineellinen apu",
+      "organizer": "Äänekosken seurakunta",
+      "place": "Vellamontie 1 a; Suolahti Pajakatu 9; Konginkangas Kirkkotie 3 b; Sumiainen Kuoppatie 2",
+      "schedule": "Äänekoski ke/pe 9–11; Suolahti ti/to 10–12; Konginkangas ti/to 9–11; Sumiainen ma 10–12",
+      "contact": "Marjut Lahti 040 502 5481; Jaana Sikorski 045 657 7665; Jaana Muurikainen 050 400 6745; Susanna Halinen 040 726 3519",
+      "conditions": "Aineellinen kriisiapu; erillinen vaate/tavarajako ja jatkuva raha-apu eivät vahvistu",
+      "source": "https://www.aanekoskenseurakunta.fi/info-ja-asiointi/papit-ja-diakonit-tavattavissa",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "olemassa_oleva",
+      "municipalities": [
+        "Äänekoski"
+      ],
+      "categories": [
+        "Asuminen"
+      ],
+      "name": "VTKL korjausneuvonta",
+      "contact": "Jukka Lampi 0400 162 494, jukka.lampi@vtkl.fi",
+      "place": "Jouhikkokuja 6",
+      "conditions": "65+, neuvonta maksuton, remontti ei",
+      "source": "https://www.aanekoski.fi/asuminen-ja-ymparisto/asumisen-palvelut/korjaus-ja-energianneuvonta",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Hamina",
+        "Kotka",
+        "Miehikkälä",
+        "Pyhtää",
+        "Virolahti"
+      ],
+      "categories": [
+        "Asuminen"
+      ],
+      "name": "Kotikoodi",
+      "organizer": "Kaakkois-Suomen Sininauha ry",
+      "place": "Asiakkaan koti tai sovittu paikka palvelualueella",
+      "schedule": "Sopimuksen mukaan, ei kiinteää vastaanottoaikaa ilmoitettu",
+      "price": 0,
+      "conditions": "18–99-vuotiaat alueen asukkaat, suora yhteydenotto tai verkoston kautta; ei ilmoittautumista",
+      "contact": "Hamina, Miehikkälä, Virolahti 044 735 6239; Kotka, Pyhtää 044 763 9883",
+      "source": "https://perhekeskus.kymenhva.fi/ajankohtaista/palveluhakemisto/kotikoodi/",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Kotka"
+      ],
+      "categories": [
+        "Asuminen"
+      ],
+      "name": "Asumisneuvonta",
+      "organizer": "Kotkan kaupunki",
+      "place": "Kyminlinnantie 6, sisäänkäynti 3, 7. krs",
+      "schedule": "Ma 10–13 ilman ajanvarausta kaupungin oman sivun mukaan, muut ajat sovitusti",
+      "price": 0,
+      "conditions": "Kaikki kotkalaiset asumismuodosta riippumatta",
+      "contact": "040 124 3316, asumisneuvonta@kotka.fi",
+      "source": "https://www.kotka.fi/hyvinvointi-ja-tyo/hyvinvoinnin-edistaminen/asumisneuvonta/",
+      "note": "Hyvinvointialueen hakemistossa ristiriitainen aika; kaupungin oma sivu ensisijainen",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Hamina"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Sinisataman aamupala",
+      "organizer": "Kaakkois-Suomen Sininauha ry",
+      "place": "Isoympyräkatu 20",
+      "schedule": "Arkisin 9–11",
+      "price": 0,
+      "contact": "Järjestäjän oma yhteystieto tarkistettava",
+      "source": "https://haminanseurakunta.fi/talous-ja-ruoka-apua/",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Hamina"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Leipäkirkon ruokajako",
+      "organizer": "Haminan seurakunta ja Leipäkirkko",
+      "place": "Vallikatu 4",
+      "schedule": "Ma 16.30–17",
+      "contact": "05 210 3000, hamina.srk@evl.fi",
+      "conditions": "Maksuttomuus vahvistettava",
+      "source": "https://haminanseurakunta.fi/talous-ja-ruoka-apua/",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Kouvola"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Kipinän ruokakassit",
+      "organizer": "Kouvolan Kipinä",
+      "place": "Hallituskatu 11; Kauppakatu 5 A Kuusankoski",
+      "schedule": "Ma/pe 14.30 Kouvola; ti/to porrastetusti 11–13.45 Kuusankoski",
+      "contact": "ruokakassi@kouvolankipina.fi",
+      "conditions": "Yksi kassi viikossa/talous; maksuttomuus varmistettava",
+      "source": "https://kouvolankipina.fi/palvelut/ruokakassi/",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Kouvola"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Helluntaiseurakunnan ruokajako",
+      "organizer": "Kouvolan helluntaiseurakunta",
+      "place": "Kalevankatu 20",
+      "schedule": "Kuukausittain torstaisin, nykyinen aika tarkistettava",
+      "contact": "Henry Jokivuori 0500 652032",
+      "conditions": "Maksuttomuus ja ajantasaisuus avoinna",
+      "source": "https://kvlhelluntaisrk.fi/diakonia-ja-ystavapalvelu/",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Hamina",
+        "Iitti",
+        "Kotka",
+        "Kouvola",
+        "Miehikkälä",
+        "Virolahti"
+      ],
+      "categories": [
+        "Raha",
+        "Ruoka-apu"
+      ],
+      "name": "SPR aineellisen avun maksukortit",
+      "organizer": "Suomen Punainen Risti",
+      "schedule": "Joulukuu 2026–helmikuu 2027, paikalliset ajat avoinna",
+      "contact": "emmi-riika.seppala@redcross.fi",
+      "conditions": "40 euron kortti, rajallinen määrä, vähävaraisille; ei joululahjakortti; jatkuvuus paikallisesti avoin",
+      "source": "https://www.punainenristi.fi/hae-apua-ja-tukea/tukea-ruoka-avusta/",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "poissuljettu",
+      "municipalities": [
+        "Pyhtää"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Keskiviikon keitokset",
+      "organizer": "Pyhtään seurakunta",
+      "price": "5 euroa aikuisilta, alle 10-vuotiaat ilmaiseksi",
+      "source": "https://www.pyhtaanseurakunta.fi/tapahtumat/2026-11-04/keskiviikon-keitokset",
+      "checked": "2026-12-21"
+    },
+    {
+      "status": "poissuljettu",
+      "municipalities": [
+        "Pyhtää"
+      ],
+      "categories": [
+        "Raha"
+      ],
+      "name": "Jouluavustus",
+      "organizer": "Pyhtään seurakunta",
+      "conditions": "Kausittainen",
+      "source": "https://www.pyhtaanseurakunta.fi/apua-ja-tukea/diakoniatyo",
+      "checked": "2026-12-21"
+    }
+  ]
+}
