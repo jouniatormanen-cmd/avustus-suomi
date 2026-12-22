@@ -1,0 +1,178 @@
+{
+  "checked": "2026-12-22",
+  "start": "Kymenlaakso / Hamina / Ruoka-apu",
+  "next": "Kymenlaakso / Hamina / Kotiapu; jatka avoimet kategoriat ja Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti",
+  "coverage": "Kuuden kunnan alustava lähdeseulonta, ei kaikkia kategorioita. Iitti kuuluu Päijät-Hämeeseen 1.1.2021 alkaen.",
+  "geography_source": "https://paijat-hame.fi/paijat-hame/paijat-hame-2021/",
+  "records": [
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Hamina"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Sinisataman aamupala",
+      "organizer": "Kaakkois-Suomen Sininauha ry",
+      "place": "Isoympyräkatu 20 LH 10, Hamina",
+      "schedule": "ma–pe 9–10.30",
+      "price": 0,
+      "conditions": "Täysi-ikäisille, ei ilmoittautumista",
+      "contact": "040 867 0688, sanna.niemela@ks-sininauha.fi",
+      "source": "https://www.ks-sininauha.fi/toimipisteet/sinisatama/",
+      "additional_sources": [
+        "https://haminanseurakunta.fi/talous-ja-ruoka-apua/",
+        "https://perhekeskus.kymenhva.fi/ajankohtaista/palveluhakemisto/matalan-kynnyksen-kohtaamispaikka-sinisatama/"
+      ],
+      "note": "Korvaa 21.12. vahvistamattoman havainnon; järjestäjän lyhyempi aika ensisijainen",
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Hamina"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Leipäkirkon ruokajako",
+      "organizer": "Haminan ruoka-apu ry yhteistyössä Haminan seurakunnan kanssa",
+      "place": "Vallikatu 4, Hamina",
+      "schedule": "ma 16.30–17",
+      "price": 0,
+      "conditions": "Ruoka-apua tarvitseville, saatavuus lahjoitusten mukaan",
+      "contact": "040 089 4029, markku.ruokonen@gmail.com",
+      "source": "https://www.lahella.fi/organisation/3688627119",
+      "additional_sources": [
+        "https://haminanseurakunta.fi/talous-ja-ruoka-apua/"
+      ],
+      "note": "Korvaa 21.12. vahvistamattoman havainnon",
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Kouvola"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Kipinän ruokakassit – Kouvolan jakopiste",
+      "organizer": "Kouvolan Kipinä ry",
+      "place": "Hallituskatu 11, Brankkarin parkkipaikka",
+      "schedule": "ma ja pe 14.30; tilaus ke 9.30–9.45 seuraavalle viikolle",
+      "price": 0,
+      "conditions": "Vähävaraisille, yksi kassi viikossa/talous, ennakkotilaus tekstiviestillä tai WhatsAppilla",
+      "contact": "041 327 0860, ruokakassi@kouvolankipina.fi",
+      "source": "https://kouvolankipina.fi/palvelut/ruokakassi/",
+      "additional_sources": [
+        "https://hyvinvointia.kymenhva.fi/palveluhakemisto/ruoka-apua/",
+        "https://kouvolankipina.fi/joulu2026/"
+      ],
+      "note": "Korvaa aiemman vahvistamattoman tietueen Kouvolan jakopisteen osalta; poikkeustauko 31.12.–6.1., seuraava normaali jako 8.1.2027",
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Kouvola"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Kipinän ruokakassit – Kuusankosken jakopiste",
+      "organizer": "Kouvolan Kipinä ry",
+      "place": "Kauppakatu 5, A/C-ovi ristiriitainen",
+      "schedule": "ti/to porrastetusti; tilaus ke 12–12.15",
+      "price": 0,
+      "conditions": "Sama ruokakassipalvelu, yksi kassi/talous/viikko",
+      "contact": "041 327 0860",
+      "source": "https://kouvolankipina.fi/palvelut/ruokakassi/",
+      "additional_sources": [
+        "https://hyvinvointia.kymenhva.fi/palveluhakemisto/ruoka-apua/"
+      ],
+      "note": "Ovi ja kellonajat ristiriitaisia; ei erillistä hyväksyttyä palvelua",
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Kotka"
+      ],
+      "categories": [
+        "Ruoka-apu"
+      ],
+      "name": "Kotkan Vapaaseurakunnan ruoka-apu",
+      "organizer": "Kotkan Vapaaseurakunta / ViaDia",
+      "price": 0,
+      "conditions": "Vähävaraisille",
+      "contact": "0400 499 999 (kattojärjestö)",
+      "source": "https://auttamisestaarkea.fi/kohde/ruoka-apu-kotka",
+      "note": "Paikallinen osoite, aika ja yhteys puuttuvat",
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Pyhtää"
+      ],
+      "categories": [
+        "Raha",
+        "Ruoka-apu"
+      ],
+      "name": "Diakonian taloudellinen apu",
+      "organizer": "Pyhtään seurakunta",
+      "schedule": "ajanvaraus",
+      "conditions": "Kelan ja sosiaalitoimen päätökset sekä kuukauden tiliote; ensisijaisesti ruoka-apua",
+      "contact": "044 743 1105, anne.koskinen@evl.fi",
+      "source": "https://www.pyhtaanseurakunta.fi/apua-ja-tukea/diakoniatyo",
+      "note": "Jatkuvuus ja paikallinen jakelu avoinna",
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Hamina",
+        "Miehikkälä",
+        "Virolahti"
+      ],
+      "categories": [
+        "Raha"
+      ],
+      "name": "Diakonian taloudellinen apu",
+      "organizer": "Haminan seurakunta",
+      "place": "Pikkuympyräkatu 34 B, Hamina",
+      "schedule": "ma 13–14 ilman ajanvarausta; ajanvaraus ma/ti/to/pe 9–10",
+      "contact": "0440 999 443",
+      "conditions": "Tulo- ja menotositteet, akuutti hätä; jatkuvuus avoin",
+      "source": "https://haminanseurakunta.fi/diakoniatyon-vastaanotto/",
+      "additional_sources": [
+        "https://haminanseurakunta.fi/yhteystiedot-aukioloajat/"
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "status": "vahvistamaton",
+      "municipalities": [
+        "Hamina",
+        "Kotka",
+        "Kouvola",
+        "Miehikkälä",
+        "Pyhtää",
+        "Virolahti"
+      ],
+      "categories": [
+        "Ruoka-apu",
+        "Asuminen"
+      ],
+      "name": "Päiväkeskuspalvelu",
+      "organizer": "Kymenlaakson hyvinvointialue",
+      "price": 0,
+      "conditions": "Asunnottomille ja päihderiippuvaisille, ruokaa ja hygieniaa",
+      "source": "https://hyvinvointia.kymenhva.fi/palveluhakemisto/paivakeskuspalvelu/",
+      "note": "Toimipisteet, ajat ja yhteydet vielä yksilöitävä",
+      "checked": "2026-12-22"
+    }
+  ]
+}
