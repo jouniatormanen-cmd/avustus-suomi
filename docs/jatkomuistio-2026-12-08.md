@@ -362,3 +362,10 @@ Keski-Suomi / Äänekoski / Vaatteet, sitten Tavarat, Raha, Asuminen. Avoimet ru
 
 ### Seuraava tarkka jatkokohta
 Kymenlaakso / Hamina / Ruoka-apu; tarkista ensin aiempi maakuntakattavuus ja jatka kuusi kategoriaa järjestyksessä, sitten Iitti, Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti. Avoimet Keski-Suomen kohdat jäävät jonoon. Tarkistettu 21.12.2026. Ei ulkoasu- tai päärekisterimuutoksia.
+
+
+## Kartoituserä 22.12.2026
+Kymenlaakson kuuden kunnan alustava seulonta. Iitti kuuluu Päijät-Hämeeseen 1.1.2021 alkaen. Hyväksytty Sinisataman aamupala, Leipäkirkon ruokajako ja Kipinän Kouvolan jakopiste (aiempien vahvistamattomien tilalle). Viisi vahvistamatonta tietuetta. Aineisto: data/kymenlaakso-2026-12-22.json. Ei päärekisterin tai ulkoasun muutoksia. Koko repon duplikaatti- ja maakuntakattavuustarkistus kesken.
+
+### Seuraava tarkka jatkokohta
+Kymenlaakso / Hamina / Kotiapu, sitten Vaatteet, Tavarat, Raha, Asuminen; Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti. Avoimet ruoka-apukohdat täydennysjonoon. Iitti Päijät-Hämeen kohdalla. Keski-Suomi ja Kymenlaakso keskeneräisiä.
