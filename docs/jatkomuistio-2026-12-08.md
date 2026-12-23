@@ -369,3 +369,10 @@ Kymenlaakson kuuden kunnan alustava seulonta. Iitti kuuluu Päijät-Hämeeseen 1
 
 ### Seuraava tarkka jatkokohta
 Kymenlaakso / Hamina / Kotiapu, sitten Vaatteet, Tavarat, Raha, Asuminen; Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti. Avoimet ruoka-apukohdat täydennysjonoon. Iitti Päijät-Hämeen kohdalla. Keski-Suomi ja Kymenlaakso keskeneräisiä.
+
+
+## Kartoituserä 23.12.2026
+Kolme hyväksyttyä palvelukokonaisuutta: maakunnallinen maksuton lapsiperheiden oma kotipalvelu (palvelusetelin omavastuu pois), maakunnallinen maksuton lääkinnällinen apuvälinelainaus neljässä toimipisteessä, Kouvolan kaupungin asumisneuvonta. Goodwill Hamina poissuljettu maksullisena myymälänä. Aineisto: data/kymenlaakso-2026-12-23.json. Ei kaikkia kuntakategorioita tarkistettu; valtakunnallinen duplikaattitarkistus kesken. Ei päärekisteri- tai ulkoasumuutoksia.
+
+### Seuraava tarkka jatkokohta
+Kymenlaakso / Hamina / Vaatteet; avoimet paikalliset kategoriat, sitten Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti. Alueelliset kotiapu ja apuvälineet jo tarkistettu.
