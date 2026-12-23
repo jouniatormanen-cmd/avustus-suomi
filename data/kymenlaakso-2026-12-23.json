@@ -1,0 +1,127 @@
+{
+  "checked": "2026-12-23",
+  "start": "Kymenlaakso / Hamina / Kotiapu",
+  "next": "Kymenlaakso / Hamina / Vaatteet; avoimet paikalliset kategoriat, sitten Kotka, Kouvola, Miehikkälä, Pyhtää, Virolahti. Alueelliset kotiapu ja apuvälineet jo tarkistettu.",
+  "coverage": "Kaikki kuusi kuntaa alueellisten palvelujen osalta; ei kaikkia 36 kuntakategoriaa. Apuvälineet rajattu lääkinnällinen lainaus, ei yleinen tavarajako. Koko repon duplikaattitarkistus kesken.",
+  "records": [
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Hamina",
+        "Kotka",
+        "Kouvola",
+        "Miehikkälä",
+        "Pyhtää",
+        "Virolahti"
+      ],
+      "categories": [
+        "Kotiapu"
+      ],
+      "name": "Lapsiperheiden kotipalvelu",
+      "organizer": "Kymenlaakson hyvinvointialue",
+      "place": "Perheen koti",
+      "schedule": "Päätöksen mukaan; neuvonta ma–pe 9–14",
+      "price": 0,
+      "conditions": "Hyvinvointialueen oma palvelu, tarvearvio ja päätös; ei työstä tai opiskelusta johtuvaan tarpeeseen. Palvelusetelin mahdollinen omavastuu rajattu pois.",
+      "contact": "05 220 6000, valinta 4",
+      "source": "https://kymenhva.fi/palvelut-ja-ajanvaraus/lasten-ja-perheiden-palvelut/tukea-vanhemmuuteen/apua-lapsiperheen-kotiin/",
+      "additional_sources": [
+        "https://kymenhva.fi/wp-content/uploads/2026/01/Sosiaalipalvelujen-maksut-2026-.pdf#page=27",
+        "https://perhekeskus.kymenhva.fi/ajankohtaista/palveluhakemisto/lapsiperheiden-kotipalvelu/"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Hamina",
+        "Kotka",
+        "Kouvola",
+        "Miehikkälä",
+        "Pyhtää",
+        "Virolahti"
+      ],
+      "categories": [
+        "Tavarat"
+      ],
+      "name": "Maksuton apuvälinelainaus",
+      "organizer": "Kymenlaakson hyvinvointialue",
+      "price": 0,
+      "conditions": "Toimintakyvyn alentuminen, yksilöllinen tarvearvio; erityisvälineisiin ammattilaisen suositus. Lainaus, ei omaksi luovutus.",
+      "place": "Neljä toimipistettä",
+      "schedule": "Toimipisteittäin",
+      "contact": "05 220 2120 ma–pe 7–15; Virolahti 040 710 7290 arkisin 8–15",
+      "source": "https://kymenhva.fi/palvelut-ja-ajanvaraus/kuntoutus-ja-apuvalineet/apuvalineet/",
+      "locations": [
+        [
+          "Hamina",
+          "Reutsinkatu 3",
+          "ma–pe 8.30–11",
+          "https://kymenhva.fi/apuvalinelainaamo-hamina/"
+        ],
+        [
+          "Kotka",
+          "Jumalniementie 11",
+          "ma,ti,to,pe 9–15; ke 9–16",
+          "https://kymenhva.fi/apuvalinekeskus-kotka/"
+        ],
+        [
+          "Kouvola",
+          "Kouvolankatu 15",
+          "ma,ti,ke,pe 9–15; to 9–16",
+          "https://kymenhva.fi/apuvalinekeskus-kouvola/"
+        ],
+        [
+          "Virolahti",
+          "Rantatie 22",
+          "ma–pe 9–15 ajanvarauksella",
+          "https://kymenhva.fi/apuvalinelainaamo-virolahti/"
+        ]
+      ],
+      "additional_sources": [
+        "https://kymenhva.fi/uutiset/avokuntoutus-ja-apuvalinelainaamo-palvelevat-miehikkalalaisia-virolahdella-17-3-2025-alkaen/"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "status": "hyväksytty",
+      "municipalities": [
+        "Kouvola"
+      ],
+      "categories": [
+        "Asuminen"
+      ],
+      "name": "Kaupungin asumisneuvonta",
+      "organizer": "Kouvolan kaupunki",
+      "place": "Puhelin, sähköposti, tapaaminen sovittaessa",
+      "schedule": "Parhaiten aamupäivisin; tapaaminen sovittaessa",
+      "price": 0,
+      "conditions": "Kouvolassa asuvat ja sinne muuttavat, myös vuokranantajat; anonyymi asiointi mahdollista. Pilotti 2026–2027.",
+      "contact": "040 144 0423, asumisneuvonta@kouvola.fi",
+      "source": "https://www.kouvola.fi/asuminen-ja-ymparisto/asuminen/asumisneuvonta/",
+      "additional_sources": [
+        "https://www.kouvola.fi/ajankohtaiset/kouvolan-kaupungin-asumisneuvonta-auttaa-asumisen-pulmissa/",
+        "https://www.kouvola.fi/ajankohtaiset/asumisneuvonta-on-auttanut-jo-monia-kouvolalaisia-valttamaan-asunnottomuuden/"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "status": "poissuljettu",
+      "municipalities": [
+        "Hamina"
+      ],
+      "categories": [
+        "Vaatteet",
+        "Tavarat"
+      ],
+      "name": "Goodwill Hamina",
+      "organizer": "Goodwill",
+      "place": "Rautatienkatu 3",
+      "schedule": "ma–pe 10–18, la 10–15",
+      "contact": "044 777 0407",
+      "conditions": "Maksullinen myymälä, lahjoitusten vastaanotto ei ole ilmaisjakelua",
+      "source": "https://goodwill.fi/good-news/post?s=2026-08-26-goodwill-hamina-valoisa-ja-selkea-kierratysmyymala-keskustassa",
+      "checked": "2026-12-23"
+    }
+  ]
+}
